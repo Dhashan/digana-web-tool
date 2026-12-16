@@ -9,6 +9,14 @@ This final-year project is a web-based production planning and demand forecastin
 - **Frontend:** React + Chart.js
 - **Database:** PostgreSQL
 
+## Setup
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements-dev.txt
+```
+
 ## Folder layout
 
 ```text
