@@ -1,7 +1,7 @@
 """Data rules for the MILCO Digana product-month data.
 
-Every notebook and the FastAPI backend must load data through load_monthly(),
-so that both rules below are applied and checked in one place.
+Every notebook from 03 on and the FastAPI backend must load data through
+load_monthly(), so that both rules below are applied and checked in one place.
 
 Rule 1 - Damage is already counted inside Waste Units.
     Damaged units removed at the factory are recorded twice: in the production
@@ -13,8 +13,11 @@ Rule 2 - Values are at cost, not revenue.
     Every unit value is cost basis: 0.68 x the shop price (e.g. UHT Milk Full
     Cream 450 ml = Rs 153 against a Rs 225 shop price). sales_cost_rs is the cost
     of goods sold and waste_cost_rs is waste at cost. Neither may be labelled or
-    used as revenue, income or margin. Revenue can only be estimated, with
-    estimate_revenue(), and the result is always named *_est*.
+    used as revenue, income, profit or margin. Revenue can only be estimated,
+    with estimate_revenue(), and the result is always marked "_est".
+
+This module also holds the dataset's shape (MONTHS, N_PRODUCTS, ...) and its
+column names, so notebooks and tests import them instead of repeating them.
 """
 from __future__ import annotations
 
@@ -23,21 +26,69 @@ from pathlib import Path
 
 import pandas as pd
 
+# --- Dataset shape -----------------------------------------------------------
+
+MONTHS = ["January", "February", "March", "April", "May", "June",
+          "July", "August", "September", "October", "November", "December"]
+N_PRODUCTS = 24                   # products, identified by Product + Size
+N_MONTHS = 36                     # January 2023 to December 2025
+N_ROWS = N_PRODUCTS * N_MONTHS    # 864 product-months
+FIRST_DATE = "2023-01-01"
+LAST_DATE = "2025-12-01"
+N_PRODUCTS_WITH_LAB_DAMAGE = 6    # UHT, sterilised milk and yoghurt record lab sample and damage
+
+# --- Value basis (Rule 2) ----------------------------------------------------
+
 # Ratio of cost to shop price used for every unit value in the
 # 14 Dec 2026 cost-basis version of the dataset (unit value = 0.68 x shop price).
 COST_TO_SHOP_RATIO = 0.68
-VALUE_BASIS = "cost (0.68 x shop price)"
+VALUE_BASIS = f"cost ({COST_TO_SHOP_RATIO} x shop price)"
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_MONTHLY_PATH = "data/processed/unified_monthly_wide.csv"
+# --- Column names ------------------------------------------------------------
 
-# Rule 2: money columns are renamed so the cost basis is part of the name
+# Measure names in the unified dataset's "Long Format" sheet -> processed CSV columns
+LONG_MEASURE_TO_COLUMN = {
+    "Net Products": "net_products",
+    "Lab Sample": "lab_sample",
+    "Damage": "damage",
+    "Units Sold": "units_sold",
+    "Unit Value": "unit_value_rs",
+    "Sales Value": "sales_value_rs",
+    "Waste Units": "waste_units",
+    "Waste Value": "waste_value_rs",
+    "Expired Unsold Units": "expired_unsold_units",
+}
+# Column names in the unified dataset's "Monthly Product Table" sheet -> processed CSV columns
+MONTHLY_TABLE_TO_COLUMN = {
+    "Net Products": "net_products",
+    "Lab Sample": "lab_sample",
+    "Damage": "damage",
+    "Units Sold": "units_sold",
+    "Unit Value (Rs)": "unit_value_rs",
+    "Sales Value (Rs)": "sales_value_rs",
+    "Waste Units": "waste_units",
+    "Waste Value (Rs)": "waste_value_rs",
+    "Expired Unsold Units": "expired_unsold_units",
+}
+MEASURE_COLUMNS = list(LONG_MEASURE_TO_COLUMN.values())
+# Measures counted in units (whole numbers); lab_sample and damage may be NaN
+COUNT_COLUMNS = ["net_products", "lab_sample", "damage", "units_sold",
+                 "waste_units", "expired_unsold_units"]
+ID_COLUMNS = ["product_id", "date", "period_type", "Year", "Month", "Section", "Product", "Size"]
+# Every column the processed CSV must have (names as written by notebook 01)
+REQUIRED_COLUMNS = ID_COLUMNS + MEASURE_COLUMNS
+
+# Rule 2: money columns are renamed on loading so the cost basis is part of the name
 COST_COLUMN_RENAMES = {
     "unit_value_rs": "unit_cost_rs",
     "sales_value_rs": "sales_cost_rs",
     "waste_value_rs": "waste_cost_rs",
 }
-_REVENUE_WORDS = re.compile(r"revenue|income|margin", re.IGNORECASE)
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+DEFAULT_MONTHLY_PATH = "data/processed/unified_monthly_wide.csv"
+
+_REVENUE_WORDS = re.compile(r"revenue|income|margin|profit", re.IGNORECASE)
 
 
 def load_monthly(path: str | Path = DEFAULT_MONTHLY_PATH) -> pd.DataFrame:
@@ -45,22 +96,33 @@ def load_monthly(path: str | Path = DEFAULT_MONTHLY_PATH) -> pd.DataFrame:
 
     This is the approved way to load the data; don't use pd.read_csv directly.
 
+    - Checks that every column in REQUIRED_COLUMNS is present, including
+      lab_sample and damage, and raises a ValueError naming any that are missing.
     - Rule 2: renames unit_value_rs, sales_value_rs and waste_value_rs to
       unit_cost_rs, sales_cost_rs and waste_cost_rs, so the cost basis is in the
       column name, and stores df.attrs["value_basis"] = VALUE_BASIS.
-    - Rule 1 and Rule 2: calls validate_rules() before returning.
+    - Rule 1, Rule 2 and the date checks: calls validate_rules() before returning.
 
     A relative path is resolved against the project root, so this works from
-    notebooks/ as well as from the root.
+    notebooks/ as well as from the root. A missing file raises FileNotFoundError.
     """
     path = Path(path)
     if not path.is_absolute():
         path = PROJECT_ROOT / path
-    df = pd.read_csv(path, parse_dates=["date"])
+    if not path.exists():
+        raise FileNotFoundError(
+            f"{path} not found: run notebooks/01_reshape_unified.ipynb first to create it."
+        )
+    df = pd.read_csv(path)
 
-    missing = set(COST_COLUMN_RENAMES) - set(df.columns)
+    missing = [c for c in REQUIRED_COLUMNS if c not in df.columns]
     if missing:
-        raise ValueError(f"{path.name} is missing expected value columns: {sorted(missing)}")
+        raise ValueError(f"{path.name} is missing required column(s): {missing}")
+    try:
+        df["date"] = pd.to_datetime(df["date"], format="%Y-%m-%d")
+    except (ValueError, TypeError) as e:
+        raise ValueError(f"{path.name}: every date must be written as yyyy-mm-dd ({e})") from e
+
     df = df.rename(columns=COST_COLUMN_RENAMES)
     df.attrs["value_basis"] = VALUE_BASIS
 
@@ -68,31 +130,79 @@ def load_monthly(path: str | Path = DEFAULT_MONTHLY_PATH) -> pd.DataFrame:
     return df
 
 
+def check_waste_includes_damage(df: pd.DataFrame) -> None:
+    """Rule 1 check: raise ValueError if any row has waste_units below damage.
+
+    Damage is part of waste_units, so waste_units must be at least damage wherever
+    damage is recorded. Rows where damage is NaN (not recorded) are skipped.
+    """
+    recorded = df["damage"].notna()
+    below = (df["waste_units"] < df["damage"]).fillna(False).astype(bool)
+    bad = df[recorded & below]
+    if not bad.empty:
+        cols = [c for c in ("product_id", "date", "waste_units", "damage") if c in bad.columns]
+        raise ValueError(
+            f"Rule 1 broken: {len(bad)} row(s) have waste_units smaller than damage, so damage "
+            f"is not inside waste_units. Check the source data before totalling waste.\n"
+            f"{bad[cols].head(10).to_string()}"
+        )
+
+
+def _is_estimate(name) -> bool:
+    """True if "est" is a whole part of the column name, split on "_"."""
+    return "est" in str(name).lower().split("_")
+
+
+def _check_dates(df: pd.DataFrame) -> None:
+    """Every date is the 1st of a month from FIRST_DATE to LAST_DATE; no product-month twice."""
+    dates = df["date"]
+    if not pd.api.types.is_datetime64_any_dtype(dates):
+        raise ValueError(f"date must be a datetime column, not {dates.dtype}")
+
+    not_first = df[~(dates.dt.is_month_start & (dates == dates.dt.normalize()))]
+    if not not_first.empty:
+        raise ValueError(
+            f"{len(not_first)} date(s) are not the 1st of a month, e.g. "
+            f"{not_first['date'].head(5).astype(str).tolist()}"
+        )
+    out_of_range = df[(dates < pd.Timestamp(FIRST_DATE)) | (dates > pd.Timestamp(LAST_DATE))]
+    if not out_of_range.empty:
+        raise ValueError(
+            f"{len(out_of_range)} date(s) fall outside {FIRST_DATE} to {LAST_DATE}, e.g. "
+            f"{out_of_range['date'].head(5).astype(str).tolist()}"
+        )
+    if "product_id" in df.columns:
+        dups = df[df.duplicated(["product_id", "date"], keep=False)]
+        if not dups.empty:
+            raise ValueError(
+                f"{len(dups)} rows share a (product_id, date): a product-month appears twice, e.g.\n"
+                f"{dups[['product_id', 'date']].head(10).to_string()}"
+            )
+
+
 def validate_rules(df: pd.DataFrame, require_basis: bool = True) -> None:
     """Check that a DataFrame follows both data rules; raise ValueError if not.
 
-    - Rule 1: waste_units must be >= damage wherever damage is recorded. If not,
-      damage is not inside waste_units and Rule 1's assumption is broken.
-    - Rule 2: no column may be named as revenue, income or margin unless it is
-      marked as an estimate ("_est"). With require_basis=True (the default),
-      df.attrs["value_basis"] must also be set.
+    - Rule 1: waste_units must be >= damage wherever damage is recorded (see
+      check_waste_includes_damage). Runs when both columns are present.
+    - Rule 2: no column may be named as revenue, income, profit or margin unless
+      "est" is a whole part of its name (e.g. revenue_shop_est_rs). With
+      require_basis=True (the default), df.attrs["value_basis"] must also be set.
+    - Dates: when a date column is present, every date must be the 1st of a month
+      from FIRST_DATE to LAST_DATE, and no (product_id, date) may appear twice.
 
-    The waste and revenue-name checks always run. Pass require_basis=False for
-    derived tables: pandas operations such as merge, groupby and concat can drop
-    df.attrs, so the basis may be missing even though the values are still at
-    cost. Alternatively, call ensure_basis() on the derived table first.
+    The waste, revenue-name and date checks always run. Pass require_basis=False
+    for derived tables: pandas operations such as merge, groupby and concat can
+    drop df.attrs, so the basis may be missing even though the values are still
+    at cost. Alternatively, call ensure_basis() on the derived table first.
     """
     # Rule 1
     if {"waste_units", "damage"} <= set(df.columns):
-        recorded = df["damage"].notna()
-        bad = df[recorded & (df["waste_units"] < df["damage"])]
-        if not bad.empty:
-            cols = [c for c in ("product_id", "date", "waste_units", "damage") if c in bad.columns]
-            raise ValueError(
-                f"Rule 1 broken: {len(bad)} row(s) have waste_units smaller than damage, so damage "
-                f"is not inside waste_units. Check the source data before totalling waste.\n"
-                f"{bad[cols].head(10).to_string()}"
-            )
+        check_waste_includes_damage(df)
+
+    # Dates
+    if "date" in df.columns:
+        _check_dates(df)
 
     # Rule 2
     if require_basis and "value_basis" not in df.attrs:
@@ -102,12 +212,12 @@ def validate_rules(df: pd.DataFrame, require_basis: bool = True) -> None:
             f"{VALUE_BASIS!r}. For a table derived from loaded data, call ensure_basis(df) "
             "or validate_rules(df, require_basis=False)."
         )
-    revenue_cols = [c for c in df.columns if _REVENUE_WORDS.search(str(c)) and "_est" not in str(c)]
+    revenue_cols = [c for c in df.columns if _REVENUE_WORDS.search(str(c)) and not _is_estimate(c)]
     if revenue_cols:
         raise ValueError(
-            f"Rule 2: column(s) {revenue_cols} are named as revenue, income or margin, but values in "
-            f"this data are at {VALUE_BASIS}. Use estimate_revenue() for a revenue estimate, "
-            "or include '_est' in the name of an estimated column."
+            f"Rule 2: column(s) {revenue_cols} are named as revenue, income, profit or margin, but "
+            f"values in this data are at {VALUE_BASIS}. Use estimate_revenue() for a revenue "
+            "estimate, or mark an estimated column with a separate '_est' part (e.g. revenue_shop_est_rs)."
         )
 
 
@@ -140,16 +250,23 @@ def total_waste_units(df: pd.DataFrame, by: list[str] | str | None = None):
 def waste_breakdown(df: pd.DataFrame) -> pd.DataFrame:
     """Split waste into damage and other waste, without double counting.
 
-    Rule 1: damage is part of waste_units, so for rows where damage is recorded,
-    other_waste = waste_units - damage, and damage + other_waste adds back to
-    waste_units exactly. Rows without damage recorded (cheese and ice cream) are
-    left out. Use this for reports that show where waste came from.
+    Rule 1: damage is part of waste_units. The Rule 1 check runs first, then for
+    rows where damage is recorded, other_waste = waste_units - damage. A negative
+    other_waste raises ValueError. Rows without damage recorded (cheese and ice
+    cream) are left out. Use this for reports that show where waste came from.
     """
+    missing = [c for c in ("waste_units", "damage") if c not in df.columns]
+    if missing:
+        raise ValueError(f"waste_breakdown needs column(s) {missing}")
+    check_waste_includes_damage(df)
+
     recorded = df[df["damage"].notna()]
     id_cols = [c for c in ("product_id", "date", "Year", "Month", "Section") if c in recorded.columns]
     out = recorded[id_cols + ["waste_units", "damage"]].copy()
     out["other_waste"] = out["waste_units"] - out["damage"]
-    assert (out["damage"] + out["other_waste"] == out["waste_units"]).all(), "waste breakdown does not add up"
+    negative = out[out["other_waste"] < 0]
+    if not negative.empty:
+        raise ValueError(f"Rule 1 broken: {len(negative)} row(s) have negative other_waste")
     return out
 
 
@@ -163,7 +280,7 @@ def estimate_revenue(df: pd.DataFrame, price_basis: str = "shop") -> pd.DataFram
 
     Only price_basis="shop" is supported. Any other basis (e.g. "distributor")
     raises NotImplementedError, because no distributor ratio is confirmed for
-    the cost-basis data.
+    the cost-basis data. A table without sales_cost_rs raises ValueError.
 
     Returns a copy of df with the extra column revenue_shop_est_rs.
     """
@@ -171,6 +288,11 @@ def estimate_revenue(df: pd.DataFrame, price_basis: str = "shop") -> pd.DataFram
         raise NotImplementedError(
             f"price_basis={price_basis!r} is not supported: only the shop-price ratio "
             f"({COST_TO_SHOP_RATIO}) is confirmed for the cost-basis data."
+        )
+    if "sales_cost_rs" not in df.columns:
+        raise ValueError(
+            "estimate_revenue needs a sales_cost_rs column: load the data with load_monthly(), "
+            "which renames sales_value_rs to sales_cost_rs."
         )
     out = df.copy()
     out["revenue_shop_est_rs"] = (out["sales_cost_rs"] / COST_TO_SHOP_RATIO).round(2)

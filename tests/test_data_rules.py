@@ -1,4 +1,6 @@
-"""Tests for src/data_rules.py: Rule 1 (waste includes damage) and Rule 2 (values at cost)."""
+"""Tests for src/data_rules.py: Rule 1 (waste includes damage), Rule 2 (values at cost),
+the processed CSV's structure, and a code scan for waste and damage being added together."""
+import ast
 import json
 import re
 from pathlib import Path
@@ -7,7 +9,12 @@ import pandas as pd
 import pytest
 
 from src.data_rules import (
-    COST_TO_SHOP_RATIO,
+    COST_COLUMN_RENAMES,
+    FIRST_DATE,
+    N_MONTHS,
+    N_PRODUCTS_WITH_LAB_DAMAGE,
+    N_ROWS,
+    REQUIRED_COLUMNS,
     VALUE_BASIS,
     ensure_basis,
     estimate_revenue,
@@ -19,8 +26,6 @@ from src.data_rules import (
 
 ROOT = Path(__file__).resolve().parents[1]
 MONTHLY_CSV = ROOT / "data" / "processed" / "unified_monthly_wide.csv"
-OLD_COLUMNS = ["unit_value_rs", "sales_value_rs", "waste_value_rs"]
-NEW_COLUMNS = ["unit_cost_rs", "sales_cost_rs", "waste_cost_rs"]
 
 needs_csv = pytest.mark.skipif(
     not MONTHLY_CSV.exists(),
@@ -40,13 +45,46 @@ def make_df(waste_units, damage):
     return df
 
 
-# --- load_monthly ---------------------------------------------------------
+def small_monthly(**changes):
+    """Two valid product-month rows with every required column, as in the processed CSV.
+    Keyword arguments replace whole columns, e.g. date=["2023-01-15", "2023-02-01"]."""
+    df = pd.DataFrame({
+        "product_id": ["UHT Milk Full Cream 450 ml"] * 2,
+        "date": ["2023-01-01", "2023-02-01"],
+        "period_type": ["month"] * 2,
+        "Year": [2023, 2023],
+        "Month": ["January", "February"],
+        "Section": ["UHT Milk"] * 2,
+        "Product": ["UHT Milk Full Cream"] * 2,
+        "Size": ["450 ml"] * 2,
+        "net_products": [1000, 1100],
+        "lab_sample": [3, 4],
+        "damage": [10, 12],
+        "units_sold": [900, 950],
+        "unit_value_rs": [153.0, 153.0],
+        "sales_value_rs": [137700.0, 145350.0],
+        "waste_units": [15, 12],
+        "waste_value_rs": [2295.0, 1836.0],
+        "expired_unsold_units": [0, 0],
+    })
+    for col, values in changes.items():
+        df[col] = values
+    return df
+
+
+def write_csv(tmp_path, df):
+    path = tmp_path / "monthly.csv"
+    df.to_csv(path, index=False)
+    return path
+
+
+# --- load_monthly on the real processed CSV -------------------------------
 
 @needs_csv
 def test_load_monthly_rows_columns_and_basis():
     df = load_monthly()
-    assert len(df) == 864
-    for col in NEW_COLUMNS:
+    assert len(df) == N_ROWS
+    for col in COST_COLUMN_RENAMES.values():
         assert col in df.columns
     assert df.attrs["value_basis"] == VALUE_BASIS
     assert pd.api.types.is_datetime64_any_dtype(df["date"])
@@ -55,17 +93,63 @@ def test_load_monthly_rows_columns_and_basis():
 @needs_csv
 def test_load_monthly_removes_old_value_names():
     df = load_monthly()
-    assert not set(OLD_COLUMNS) & set(df.columns)
+    assert not set(COST_COLUMN_RENAMES) & set(df.columns)
+
+
+# --- load_monthly on small CSVs in tmp_path -------------------------------
+
+def test_load_monthly_accepts_valid_small_csv(tmp_path):
+    df = load_monthly(write_csv(tmp_path, small_monthly()))
+    assert len(df) == 2
+    assert df["date"].tolist() == [pd.Timestamp("2023-01-01"), pd.Timestamp("2023-02-01")]
+
+
+@pytest.mark.parametrize("column", ["damage", "lab_sample", "waste_units", "date", "sales_value_rs"])
+def test_load_monthly_rejects_missing_column(tmp_path, column):
+    path = write_csv(tmp_path, small_monthly().drop(columns=[column]))
+    with pytest.raises(ValueError, match=f"missing required column.*{column}"):
+        load_monthly(path)
+
+
+def test_load_monthly_rejects_waste_below_damage(tmp_path):
+    path = write_csv(tmp_path, small_monthly(waste_units=[5, 12]))
+    with pytest.raises(ValueError, match="Rule 1"):
+        load_monthly(path)
+
+
+def test_load_monthly_rejects_date_not_on_first(tmp_path):
+    path = write_csv(tmp_path, small_monthly(date=["2023-01-15", "2023-02-01"]))
+    with pytest.raises(ValueError, match="not the 1st of a month"):
+        load_monthly(path)
+
+
+def test_load_monthly_rejects_date_outside_range(tmp_path):
+    path = write_csv(tmp_path, small_monthly(date=["2022-12-01", "2023-02-01"]))
+    with pytest.raises(ValueError, match="outside"):
+        load_monthly(path)
+
+
+def test_load_monthly_rejects_duplicate_product_month(tmp_path):
+    path = write_csv(tmp_path, small_monthly(date=["2023-01-01", "2023-01-01"]))
+    with pytest.raises(ValueError, match="appears twice"):
+        load_monthly(path)
+
+
+def test_load_monthly_missing_file_says_how_to_create_it(tmp_path):
+    with pytest.raises(FileNotFoundError, match="run notebooks/01_reshape_unified.ipynb first"):
+        load_monthly(tmp_path / "does_not_exist.csv")
+
+
+def test_required_columns_include_lab_sample_and_damage():
+    assert {"lab_sample", "damage", "waste_units", "date", "product_id"} <= set(REQUIRED_COLUMNS)
 
 
 # --- Rule 1: waste includes damage ---------------------------------------
 
 def test_total_waste_units_sums_waste_only():
     df = make_df(waste_units=[100, 50, 30], damage=[40, 10, None])
-    total = total_waste_units(df)
-    assert total == df.waste_units.sum() == 180
-    double_counted = df.waste_units.sum() + df.damage.sum()
-    assert total != double_counted
+    assert total_waste_units(df) == 180          # waste_units alone
+    assert total_waste_units(df) != 180 + 50     # not waste_units plus damage
 
 
 def test_total_waste_units_by_group():
@@ -75,19 +159,29 @@ def test_total_waste_units_by_group():
     assert totals.to_dict() == {2023: 150, 2024: 30}
 
 
-def test_waste_breakdown_adds_back_exactly():
+def test_waste_breakdown_values():
     df = make_df(waste_units=[100, 50, 30], damage=[40, 50, None])
     out = waste_breakdown(df)
     assert len(out) == 2  # the row without damage is left out
-    assert (out["damage"] + out["other_waste"] == out["waste_units"]).all()
+    assert out["damage"].tolist() == [40, 50]
     assert out["other_waste"].tolist() == [60, 0]
+
+
+def test_waste_breakdown_rejects_waste_below_damage():
+    df = make_df(waste_units=[5], damage=[10])
+    with pytest.raises(ValueError, match="Rule 1"):
+        waste_breakdown(df)
+
+
+def test_waste_breakdown_needs_both_columns():
+    with pytest.raises(ValueError, match="needs column"):
+        waste_breakdown(pd.DataFrame({"waste_units": [1]}))
 
 
 @needs_csv
 def test_waste_breakdown_on_real_data():
     out = waste_breakdown(load_monthly())
-    assert len(out) == 216
-    assert (out["damage"] + out["other_waste"] == out["waste_units"]).all()
+    assert len(out) == N_PRODUCTS_WITH_LAB_DAMAGE * N_MONTHS
     assert (out["other_waste"] >= 0).all()
 
 
@@ -101,26 +195,42 @@ def test_validate_rules_ignores_missing_damage():
     validate_rules(make_df(waste_units=[100, 0], damage=[40, None]))
 
 
-# --- Rule 2: values at cost ----------------------------------------------
+# --- Dates ----------------------------------------------------------------
 
-def test_validate_rules_rejects_revenue_column():
+def test_validate_rules_rejects_non_datetime_date():
     df = make_df(waste_units=[100], damage=[40])
-    df["revenue"] = 1.0
-    with pytest.raises(ValueError, match="Rule 2"):
+    df["date"] = [FIRST_DATE]  # a string, not a datetime
+    with pytest.raises(ValueError, match="datetime"):
         validate_rules(df)
 
 
-@pytest.mark.parametrize("name", ["income_rs", "Gross_Margin", "net_revenue_rs"])
-def test_validate_rules_rejects_other_revenue_names(name):
+def test_validate_rules_skips_date_checks_without_date_column():
+    validate_rules(make_df(waste_units=[100], damage=[40]))
+
+
+# --- Rule 2: values at cost ----------------------------------------------
+
+@pytest.mark.parametrize("name", ["revenue", "income_rs", "Gross_Margin", "net_revenue_rs",
+                                  "gross_profit_rs", "profit"])
+def test_validate_rules_rejects_revenue_names(name):
     df = make_df(waste_units=[100], damage=[40])
     df[name] = 1.0
     with pytest.raises(ValueError, match="Rule 2"):
         validate_rules(df)
 
 
-def test_validate_rules_allows_estimated_revenue_column():
+@pytest.mark.parametrize("name", ["revenue_estimate", "revenueest", "revenue_rs_estd", "profit_test"])
+def test_validate_rules_rejects_misplaced_est(name):
     df = make_df(waste_units=[100], damage=[40])
-    df["revenue_shop_est_rs"] = 1.0
+    df[name] = 1.0
+    with pytest.raises(ValueError, match="Rule 2"):
+        validate_rules(df)
+
+
+@pytest.mark.parametrize("name", ["revenue_shop_est_rs", "profit_est"])
+def test_validate_rules_allows_estimate_columns(name):
+    df = make_df(waste_units=[100], damage=[40])
+    df[name] = 1.0
     validate_rules(df)
 
 
@@ -174,7 +284,6 @@ def test_estimate_revenue_shop():
     df = pd.DataFrame({"units_sold": [1], "sales_cost_rs": [153.0]})
     out = estimate_revenue(df)
     assert out["revenue_shop_est_rs"].iloc[0] == 225.0
-    assert 153 / COST_TO_SHOP_RATIO == pytest.approx(225.0)
     assert "revenue_shop_est_rs" not in df.columns  # input is not modified
 
 
@@ -184,8 +293,21 @@ def test_estimate_revenue_distributor_not_supported():
         estimate_revenue(df, price_basis="distributor")
 
 
+def test_estimate_revenue_needs_cost_column():
+    df = pd.DataFrame({"units_sold": [1], "sales_value_rs": [153.0]})  # e.g. read with pd.read_csv
+    with pytest.raises(ValueError, match="load_monthly"):
+        estimate_revenue(df)
+
+
 # --- Code scan: nobody adds waste and damage together ---------------------
 
+# Folders to scan. Add "backend" here once the FastAPI backend has its own folder.
+SCAN_DIRS = ["src", "notebooks"]
+# Files and folders allowed to name waste_units and damage together (where the rules live)
+ALLOWED_FILES = {"src/data_rules.py"}
+ALLOWED_DIRS = {"tests"}
+
+# Check 1, line by line: waste_units and damage joined by "+".
 # One operand: optional prefix (df. / df[" / wide[' ...), the column name,
 # optional closing bracket, and optional method calls such as .fillna(0) or .sum()
 _PREFIX = r"""(?:\w+\s*\.\s*|\w+\s*\[\s*["'])?"""
@@ -196,8 +318,56 @@ WASTE_PLUS_DAMAGE = re.compile(
     rf"\b{_WASTE}\s*\+\s*{_DAMAGE}|\b{_DAMAGE}\s*\+\s*{_WASTE}"
 )
 
-# data_rules.py's own assertion that the breakdown adds back to waste_units
-ALLOWED = {("data_rules.py", 'assert (out["damage"] + out["other_waste"] == out["waste_units"]).all()')}
+# Check 2, statement by statement: any statement that names both columns
+WASTE_NAME = re.compile(r"\bwaste_units\b|\bWaste Units\b")
+DAMAGE_NAME = re.compile(r"\bdamage\b|\bDamage\b")
+_BODY_FIELDS = {"body", "orelse", "finalbody", "handlers", "cases"}
+
+
+def statements_naming_both(source):
+    """Return (line, text) for every statement in source that names both waste and damage.
+
+    Parses whole files or notebook cells with ast, so a statement split over several
+    lines counts as one. Comments are ignored. For compound statements (if, for, def, ...)
+    only the header is checked; the statements inside are checked on their own.
+    """
+    # Notebook magics (%...) and shell commands (!...) are not Python
+    src = "\n".join("" if line.lstrip().startswith(("%", "!")) else line for line in source.splitlines())
+    try:
+        tree = ast.parse(src)
+    except SyntaxError:
+        # Can't split into statements: treat the whole text as one
+        return [(1, source)] if WASTE_NAME.search(source) and DAMAGE_NAME.search(source) else []
+
+    hits = []
+    for node in ast.walk(tree):
+        if not isinstance(node, ast.stmt):
+            continue
+        parts = []
+        for field, value in ast.iter_fields(node):
+            if field in _BODY_FIELDS:
+                continue
+            for item in value if isinstance(value, list) else [value]:
+                if isinstance(item, ast.AST):
+                    segment = ast.get_source_segment(src, item)
+                    if segment:
+                        parts.append(segment)
+        text = " ".join(parts)
+        if WASTE_NAME.search(text) and DAMAGE_NAME.search(text):
+            hits.append((node.lineno, " ".join(text.split())))
+    return hits
+
+
+MISSED_BEFORE = [
+    'df[["waste_units", "damage"]].sum(axis=1)',
+    'cols = ["waste_units", "damage"]',
+    'df["waste_units"].add(df["damage"], fill_value=0)',
+    "np.add(df.waste_units, df.damage)",
+    'df["waste_units"] += df["damage"]',
+    'total = (df["waste_units"]\n         + df["damage"])',
+    'mpt["Waste Units"] + mpt["Damage"]',
+    'df.groupby("Year")[["waste_units", "damage"]].sum().sum(axis=1)',
+]
 
 
 @pytest.mark.parametrize("line", [
@@ -211,45 +381,92 @@ ALLOWED = {("data_rules.py", 'assert (out["damage"] + out["other_waste"] == out[
     "df.waste_units.sum() + df.damage.sum()",
     "x = df.waste_units+df.damage",
 ])
-def test_scan_pattern_catches(line):
+def test_scan_line_pattern_catches(line):
     assert WASTE_PLUS_DAMAGE.search(line)
 
 
 @pytest.mark.parametrize("line", [
     'out["damage"] + out["other_waste"] == out["waste_units"]',
     'other = df["waste_units"] - df["damage"]',
-    'df["waste_units"] >= df["damage"]',
     "units_sold + waste_units",
     "lab_sample + damage",
 ])
-def test_scan_pattern_ignores(line):
+def test_scan_line_pattern_ignores(line):
     assert not WASTE_PLUS_DAMAGE.search(line)
 
 
-def _code_lines():
-    """Yield (file, line number, line) for every .py file in src/ and every notebook code cell."""
-    for path in sorted((ROOT / "src").rglob("*.py")):
-        for no, line in enumerate(path.read_text(encoding="utf-8").splitlines(), start=1):
-            yield path, f"line {no}", line
-    for path in sorted((ROOT / "notebooks").rglob("*.ipynb")):
-        if ".ipynb_checkpoints" in path.parts:
+@pytest.mark.parametrize("source", MISSED_BEFORE + [
+    "total = waste_units + damage",
+    "if df.waste_units.sum() > df.damage.sum():\n    pass",
+    'print(f"{df.waste_units.sum() + df.damage.sum()}")',
+    "def f():\n    return wide.waste_units + wide.damage",
+])
+def test_scan_statement_check_catches(source):
+    assert statements_naming_both(source), source
+
+
+@pytest.mark.parametrize("source", [
+    'total = df["waste_units"].sum()',
+    'lab = df[["lab_sample", "damage"]].count()',
+    "# a comment about waste_units and damage\nx = 1",
+    'breakdown = waste_breakdown(wide)\nprint(breakdown["other_waste"].min())',
+    'if df.waste_units.sum() > 0:\n    print(df.damage.sum())',  # different statements
+])
+def test_scan_statement_check_ignores(source):
+    assert not statements_naming_both(source), source
+
+
+def _sources():
+    """Yield (relative path, location, source) for each .py file and each notebook code cell."""
+    for folder in SCAN_DIRS:
+        base = ROOT / folder
+        if not base.exists():
             continue
-        nb = json.loads(path.read_text(encoding="utf-8"))
-        for cell_no, cell in enumerate(nb["cells"], start=1):
-            if cell["cell_type"] != "code":
+        for path in sorted(base.rglob("*.py")):
+            yield path.relative_to(ROOT).as_posix(), "", path.read_text(encoding="utf-8")
+        for path in sorted(base.rglob("*.ipynb")):
+            if ".ipynb_checkpoints" in path.parts:
                 continue
-            source = "".join(cell["source"]) if isinstance(cell["source"], list) else cell["source"]
-            for no, line in enumerate(source.splitlines(), start=1):
-                yield path, f"cell {cell_no}, line {no}", line
+            nb = json.loads(path.read_text(encoding="utf-8"))
+            for cell_no, cell in enumerate(nb["cells"], start=1):
+                if cell["cell_type"] == "code":
+                    source = "".join(cell["source"]) if isinstance(cell["source"], list) else cell["source"]
+                    yield path.relative_to(ROOT).as_posix(), f"cell {cell_no}, ", source
+
+
+def _allowed(rel_path):
+    return rel_path in ALLOWED_FILES or rel_path.split("/")[0] in ALLOWED_DIRS
+
+
+def test_scan_covers_src_and_notebooks():
+    scanned = {rel for rel, _, _ in _sources()}
+    assert "src/data_rules.py" in scanned
+    assert any(p.endswith(".ipynb") for p in scanned)
 
 
 def test_no_code_adds_waste_and_damage():
+    """Check 1: no line joins waste_units and damage with '+' (no file is exempt)."""
     hits = []
-    for path, where, line in _code_lines():
-        if (path.name, line.strip()) in ALLOWED:
-            continue
-        if WASTE_PLUS_DAMAGE.search(line):
-            hits.append(f"{path.relative_to(ROOT)}, {where}: {line.strip()}")
+    for rel, where, source in _sources():
+        for no, line in enumerate(source.splitlines(), start=1):
+            if WASTE_PLUS_DAMAGE.search(line):
+                hits.append(f"{rel}, {where}line {no}: {line.strip()}")
     for h in hits:
         print("waste + damage found:", h)
     assert not hits, "Rule 1: waste_units and damage added together:\n" + "\n".join(hits)
+
+
+def test_no_statement_names_waste_and_damage():
+    """Check 2: outside the allow-list, no statement names both waste and damage."""
+    hits = []
+    for rel, where, source in _sources():
+        if _allowed(rel):
+            continue
+        for no, text in statements_naming_both(source):
+            hits.append(f"{rel}, {where}line {no}: {text[:150]}")
+    for h in hits:
+        print("waste and damage in one statement:", h)
+    assert not hits, (
+        "Rule 1: statements name both waste_units and damage. Use total_waste_units() or "
+        "waste_breakdown() from src.data_rules instead:\n" + "\n".join(hits)
+    )
