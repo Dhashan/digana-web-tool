@@ -17,6 +17,15 @@ py -3.12 -m venv .venv
 pip install -r requirements-dev.txt
 ```
 
+## Data rules
+
+Both rules are enforced in `src/data_rules.py` and tested in `tests/test_data_rules.py`.
+
+1. **Damage is already counted inside Waste Units.** Damaged units are recorded both in the production Damage column and in the laboratory's waste records. Total waste is `waste_units` on its own: never add `damage` to it. Use `total_waste_units()` for totals and `waste_breakdown()` to show damage as part of waste.
+2. **Values are at cost, not revenue.** Every unit value is cost basis (0.68 × the shop price), so the value columns are named `unit_cost_rs`, `sales_cost_rs` and `waste_cost_rs`. They must not be labelled or used as revenue, income or margin. Revenue can only be estimated with `estimate_revenue()`, which gives `revenue_shop_est_rs`.
+
+Notebooks and the backend must load the data with `load_monthly()` from `src.data_rules`, not with `pd.read_csv`.
+
 ## Folder layout
 
 ```text
