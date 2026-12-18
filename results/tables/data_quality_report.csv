@@ -1,32 +1,34 @@
 check,result,detail
+"Years present are exactly 2023, 2024, 2025 in the wide table and every source",PASS,{}
 Sales: every month sheet has 24 product rows (rows 5–28),PASS,
 Sales: row 29 is 'Monthly Total' on all 36 sheets,PASS,36 Monthly Total rows found
 "Waste Records: one 'Year Total' row per file, as the last row",PASS,"Year=2023, excel_row=815; Year=2024, excel_row=824; Year=2025, excel_row=825"
 Waste Records: Date (Month) holds only month names,PASS,
-Unit Values: 24 products per year,PASS,
-Wide: no missing values outside lab_sample and damage,PASS,{}
-Wide: lab_sample and damage blank for exactly 18 products (all 36 months),PASS,18 fully blank products
-Wide: the 6 recording products have lab_sample and damage in all 36 months,PASS,
-"Sales: no blank Product, Size, Monthly Quantity or Unit Value in product rows",PASS,
-"Waste Records: no blank Section, Month, Product, Quantity or Reason",PASS,
-Unit Values: no blank unit values,PASS,
-Wide: no negative values in any numeric column,PASS,
-Wide: unit_value_rs > 0 and units_sold > 0 in every row,PASS,
-Sales: no negative Monthly Quantity or Unit Value,PASS,
-Waste Records: no negative Quantity,PASS,
-Unit Values: no negative unit values,PASS,
-"Wide: no duplicate (product_id, date)",PASS,
-"Sales: no duplicate (Product, Size) within a month sheet",PASS,
-Unit Values: no duplicate Product,PASS,
-Waste Records: fully identical rows,PASS,none found
+Unit Values: 24 products in each year's sheet,PASS,"{2023: 24, 2024: 24, 2025: 24}"
+1. Wide: no missing values outside lab_sample and damage,PASS,{}
+1. Wide: lab_sample and damage blank for exactly 18 products (all 36 months),PASS,18 fully blank products
+1. Wide: the 6 recording products have lab_sample and damage in all 36 months,PASS,
+"1. Sales: no blank Product, Size, Monthly Quantity or Unit Value in product rows",PASS,
+"1. Waste Records: no blank Section, Month, Product, Quantity or Reason",PASS,
+1. Unit Values: no blank unit values,PASS,
+1. Formula columns read as empty by pandas (recalculated in step 5),INFO,Sales Value (Rs): 864 of 864 empty; Waste Value (Rs): 2449 of 2449 empty
+2. Wide: no negative values in any numeric column,PASS,
+2. Wide: unit_value_rs > 0 and units_sold > 0 in every row,PASS,
+2. Sales: no negative Monthly Quantity or Unit Value,PASS,
+2. Waste Records: no negative Quantity,PASS,
+2. Unit Values: no negative unit values,PASS,
+2. Rule 1: waste is at least damage in every row that records damage,PASS,216 rows record damage; all waste is damage in 108 of them
+"3. Wide: no duplicate (product_id, date)",PASS,
+"3. Sales: no duplicate (Product, Size) within a month sheet",PASS,
+3. Unit Values: no duplicate Product,PASS,
+3. Waste Records: no fully identical rows,PASS,
+3. Waste Records: identical rows listed,INFO,none to list
 4a. Every wide product-month has exactly one Sales row (864 of 864),PASS,
 4a. units_sold = Sales Monthly Quantity (exact),PASS,0 mismatches: 
 4b. unit_value_rs = Sales Unit Value,PASS,0 mismatches: 
 4b. Unit Values sheet covers every wide product-month (864 of 864),PASS,
 4b. unit_value_rs = Waste file Unit Values,PASS,0 mismatches: 
-4b. Unit value changes (information),PASS,"3 price changes, at ['2025-04']: Set Yoghurt Flavoured 80 g Rs 54.4 → 47.6; Set Yoghurt Plain 80 g Rs 54.4 → 47.6; UHT Milk Full Cream 450 ml Rs 153 → 136"
-4f. Every Waste Records product matches one of the 24 product_ids,PASS,unmatched names: []
-4f. Waste Records Section agrees with the wide table,PASS,
+4b. Unit value changes,INFO,"3 price changes, at ['2025-04']: Set Yoghurt Flavoured 80 g Rs 54.4 → 47.6; Set Yoghurt Plain 80 g Rs 54.4 → 47.6; UHT Milk Full Cream 450 ml Rs 153 → 136"
 4c. waste_units = sum of Waste Records Quantity per product-month,PASS,0 mismatches: 
 4c. product-months with no waste records have waste_units = 0,PASS,
 4d. expired_unsold_units = Quantity with Reason 'Expired (unsold stock)',PASS,0 mismatches: 
@@ -34,6 +36,8 @@ Waste Records: fully identical rows,PASS,none found
 4e. 2024 totals: units_sold and waste_units equal the source files,PASS,"sales diff 0, waste diff 0"
 4e. 2025 totals: units_sold and waste_units equal the source files,PASS,"sales diff 0, waste diff 0"
 4e. Total totals: units_sold and waste_units equal the source files,PASS,"sales diff 0, waste diff 0"
+4f. Every Waste Records product matches one of the 24 product_ids,PASS,unmatched names: []
+4f. Waste Records Section agrees with the wide table,PASS,
 4. net_products against source,NOT CHECKED,production source files not loaded
 4. lab_sample against source,NOT CHECKED,production source files not loaded
 4. damage against source,NOT CHECKED,production source files not loaded
