@@ -1,0 +1,56 @@
+check,result,detail
+Sales: every month sheet has 24 product rows (rows 5–28),PASS,
+Sales: row 29 is 'Monthly Total' on all 36 sheets,PASS,36 Monthly Total rows found
+"Waste Records: one 'Year Total' row per file, as the last row",PASS,"Year=2023, excel_row=815; Year=2024, excel_row=824; Year=2025, excel_row=825"
+Waste Records: Date (Month) holds only month names,PASS,
+Unit Values: 24 products per year,PASS,
+Wide: no missing values outside lab_sample and damage,PASS,{}
+Wide: lab_sample and damage blank for exactly 18 products (all 36 months),PASS,18 fully blank products
+Wide: the 6 recording products have lab_sample and damage in all 36 months,PASS,
+"Sales: no blank Product, Size, Monthly Quantity or Unit Value in product rows",PASS,
+"Waste Records: no blank Section, Month, Product, Quantity or Reason",PASS,
+Unit Values: no blank unit values,PASS,
+Wide: no negative values in any numeric column,PASS,
+Wide: unit_value_rs > 0 and units_sold > 0 in every row,PASS,
+Sales: no negative Monthly Quantity or Unit Value,PASS,
+Waste Records: no negative Quantity,PASS,
+Unit Values: no negative unit values,PASS,
+"Wide: no duplicate (product_id, date)",PASS,
+"Sales: no duplicate (Product, Size) within a month sheet",PASS,
+Unit Values: no duplicate Product,PASS,
+Waste Records: fully identical rows,PASS,none found
+4a. Every wide product-month has exactly one Sales row (864 of 864),PASS,
+4a. units_sold = Sales Monthly Quantity (exact),PASS,0 mismatches: 
+4b. unit_value_rs = Sales Unit Value,PASS,0 mismatches: 
+4b. Unit Values sheet covers every wide product-month (864 of 864),PASS,
+4b. unit_value_rs = Waste file Unit Values,PASS,0 mismatches: 
+4b. Unit value changes (information),PASS,"3 price changes, at ['2025-04']: Set Yoghurt Flavoured 80 g Rs 54.4 → 47.6; Set Yoghurt Plain 80 g Rs 54.4 → 47.6; UHT Milk Full Cream 450 ml Rs 153 → 136"
+4f. Every Waste Records product matches one of the 24 product_ids,PASS,unmatched names: []
+4f. Waste Records Section agrees with the wide table,PASS,
+4c. waste_units = sum of Waste Records Quantity per product-month,PASS,0 mismatches: 
+4c. product-months with no waste records have waste_units = 0,PASS,
+4d. expired_unsold_units = Quantity with Reason 'Expired (unsold stock)',PASS,0 mismatches: 
+4e. 2023 totals: units_sold and waste_units equal the source files,PASS,"sales diff 0, waste diff 0"
+4e. 2024 totals: units_sold and waste_units equal the source files,PASS,"sales diff 0, waste diff 0"
+4e. 2025 totals: units_sold and waste_units equal the source files,PASS,"sales diff 0, waste diff 0"
+4e. Total totals: units_sold and waste_units equal the source files,PASS,"sales diff 0, waste diff 0"
+4. net_products against source,NOT CHECKED,production source files not loaded
+4. lab_sample against source,NOT CHECKED,production source files not loaded
+4. damage against source,NOT CHECKED,production source files not loaded
+5a. |sales_value_rs − units_sold × unit_value_rs| ≤ 0.01 (all 864 rows),PASS,0 rows over; max error 0.0000
+5a. |waste_value_rs − waste_units × unit_value_rs| ≤ 0.01 (all 864 rows),PASS,0 rows over; max error 0.0000
+5b. Every Waste Record finds its Unit Values entry,PASS,
+5b. Sum of recalculated Waste Values = waste_value_rs per product-month (±0.01),PASS,0 mismatches; max error 0.0000: 
+5c. Sales Value formula is '=C{r}*D{r}' on its own row (864 cells),PASS,0 cells break the pattern: 
+"5c. Waste Value formula starts with ""=F{r}*INDEX('Unit Values'"" (2449 cells)",PASS,0 cells break the pattern: 
+5c. Waste Value formula looks up its own row's Product (C{r}) and Month (B{r}),PASS,0 cells break the pattern: 
+5c. Formula cells counted match the records loaded with pandas,PASS,"openpyxl 2449, pandas 2449"
+6. Sales 2023 Notes sheet states the cost basis (0.68 × shop price),PASS,Notes don't mention cost basis / 0.68
+6. Sales 2024 Notes sheet states the cost basis (0.68 × shop price),PASS,Notes don't mention cost basis / 0.68
+6. Sales 2025 Notes sheet states the cost basis (0.68 × shop price),PASS,Notes don't mention cost basis / 0.68
+6. Waste 2023 Notes sheet states the cost basis (0.68 × shop price),PASS,Notes don't mention cost basis / 0.68
+6. Waste 2024 Notes sheet states the cost basis (0.68 × shop price),PASS,Notes don't mention cost basis / 0.68
+6. Waste 2025 Notes sheet states the cost basis (0.68 × shop price),PASS,Notes don't mention cost basis / 0.68
+6. Waste 2023 Unit Values title matches the values,WARNING,"label says factory price, values are cost basis (A1: 'Unit values (factory price) used for the Value column – 2023'; UHT 450 ml = Rs 153 = 0.68 × Rs 225)"
+6. Waste 2024 Unit Values title matches the values,WARNING,"label says factory price, values are cost basis (A1: 'Unit values (factory price) used for the Value column – 2024'; UHT 450 ml = Rs 153 = 0.68 × Rs 225)"
+6. Waste 2025 Unit Values title matches the values,WARNING,"label says factory price, values are cost basis (A1: 'Unit values (factory price) used for the Value column – 2025'; UHT 450 ml = Rs 153 = 0.68 × Rs 225)"
