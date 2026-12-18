@@ -15,7 +15,12 @@ This final-year project is a web-based production planning and demand forecastin
 py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements-dev.txt
+python -m ipykernel install --user --name digana-venv --display-name "Python (Digana .venv)"
 ```
+
+The notebooks use the "Python (Digana .venv)" kernel registered by the last command.
+
+Run notebooks/01_reshape_unified.ipynb before pytest; 4 tests skip until the CSV exists.
 
 ## Data rules
 
@@ -41,7 +46,13 @@ Digana Web Tool/
 │   ├── figures/      – charts saved for the report
 │   └── tables/       – result tables (CSV) saved for the report
 ├── models/           – saved trained models (joblib files)
-├── .gitignore
+├── tests/            – pytest tests for the data rules (test_data_rules.py)
+├── .gitattributes    – LF line endings for notebooks and Python files
+├── .gitignore        – keeps data, models, environments and caches out of Git
+├── pytest.ini        – pytest settings (test folder, import path)
+├── requirements.txt          – runtime packages, pinned
+├── requirements-dev.txt      – runtime + notebook and test packages
+├── requirements-lock.txt     – full pinned environment, to rebuild it exactly
 └── README.md
 ```
 

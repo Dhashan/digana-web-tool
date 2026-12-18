@@ -5,6 +5,8 @@ __pycache__/
 venv/
 .env
 .ipynb_checkpoints/
+.coverage
+htmlcov/
 
 # Node / React (frontend, added later)
 node_modules/
