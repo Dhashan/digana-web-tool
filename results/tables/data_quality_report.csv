@@ -5,6 +5,8 @@ Sales: row 29 is 'Monthly Total' on all 36 sheets,PASS,36 Monthly Total rows fou
 "Waste Records: one 'Year Total' row per file, as the last row",PASS,"Year=2023, excel_row=815; Year=2024, excel_row=824; Year=2025, excel_row=825"
 Waste Records: Date (Month) holds only month names,PASS,
 Unit Values: 24 products in each year's sheet,PASS,"{2023: 24, 2024: 24, 2025: 24}"
+"Production: all 15 sheets have the months January to December, in order, once each",PASS,
+Production: total rows dropped,INFO,"15 rows (2023 UHT Milk row 16, 2023 Sterilised Milk row 16, 2023 Yoghurt row 16, ...)"
 1. Wide: no missing values outside lab_sample and damage,PASS,{}
 1. Wide: lab_sample and damage blank for exactly 18 products (all 36 months),PASS,18 fully blank products
 1. Wide: the 6 recording products have lab_sample and damage in all 36 months,PASS,
@@ -12,17 +14,23 @@ Unit Values: 24 products in each year's sheet,PASS,"{2023: 24, 2024: 24, 2025: 2
 "1. Waste Records: no blank Section, Month, Product, Quantity or Reason",PASS,
 1. Unit Values: no blank unit values,PASS,
 1. Formula columns read as empty by pandas (recalculated in step 5),INFO,Sales Value (Rs): 864 of 864 empty; Waste Value (Rs): 2449 of 2449 empty
+1. Production: no blank Net Products (or cheese/ice cream quantity) in month rows,PASS,
+"1. Production: no blank Lab Sample or Damage in the UHT, sterilised milk and yoghurt sheets",PASS,
+1. Production: every Total cell holds a value or a formula,PASS,
 2. Wide: no negative values in any numeric column,PASS,
 2. Wide: unit_value_rs > 0 and units_sold > 0 in every row,PASS,
 2. Sales: no negative Monthly Quantity or Unit Value,PASS,
 2. Waste Records: no negative Quantity,PASS,
 2. Unit Values: no negative unit values,PASS,
+"2. Production: no negative Net Products, Lab Sample or Damage",PASS,
 2. Rule 1: waste is at least damage in every row that records damage,PASS,216 rows record damage; all waste is damage in 108 of them
 "3. Wide: no duplicate (product_id, date)",PASS,
 "3. Sales: no duplicate (Product, Size) within a month sheet",PASS,
 3. Unit Values: no duplicate Product,PASS,
 3. Waste Records: no fully identical rows,PASS,
 3. Waste Records: identical rows listed,INFO,none to list
+3. Production: no duplicate product block (within a sheet or across a year's sheets),PASS,
+3. Production: no duplicate month rows within a sheet,PASS,
 4a. Every wide product-month has exactly one Sales row (864 of 864),PASS,
 4a. units_sold = Sales Monthly Quantity (exact),PASS,0 mismatches: 
 4b. unit_value_rs = Sales Unit Value,PASS,0 mismatches: 
@@ -38,9 +46,20 @@ Unit Values: 24 products in each year's sheet,PASS,"{2023: 24, 2024: 24, 2025: 2
 4e. Total totals: units_sold and waste_units equal the source files,PASS,"sales diff 0, waste diff 0"
 4f. Every Waste Records product matches one of the 24 product_ids,PASS,unmatched names: []
 4f. Waste Records Section agrees with the wide table,PASS,
-4. net_products against source,NOT CHECKED,production source files not loaded
-4. lab_sample against source,NOT CHECKED,production source files not loaded
-4. damage against source,NOT CHECKED,production source files not loaded
+4g. Production product headers match all 24 product_ids in every year,PASS,
+4g. Every wide product-month has exactly one production row (864 of 864),PASS,
+4g. net_products = production Net Products (exact),PASS,0 mismatches: 
+4h. The 6 products with Lab Sample and Damage columns are the ones that record them in the wide table,PASS,production only: []; wide only: []
+4h. lab_sample = production Lab Sample (216 of 216),PASS,216 of 216 match: 
+4h. damage = production Damage (216 of 216),PASS,216 of 216 match: 
+"4h. lab_sample and damage are empty for the other 18 products, in the wide table and the production files",PASS,
+4i. Production Total = Net Products + Lab Sample + Damage on every block-sheet row (216 rows),PASS,0 rows: 
+4i. How the production Totals were read,INFO,"216 formulas with saved results, 0 formulas without saved results (recalculated), 0 typed-in numbers"
+4i. Each Total formula is =SUM over its own row's Net Products to Damage cells (216 cells),PASS,0 cells break the pattern: 
+4j. 2023 total net_products equals the production files,PASS,diff 0
+4j. 2024 total net_products equals the production files,PASS,diff 0
+4j. 2025 total net_products equals the production files,PASS,diff 0
+4j. Total total net_products equals the production files,PASS,diff 0
 5a. |sales_value_rs − units_sold × unit_value_rs| ≤ 0.01 (all 864 rows),PASS,0 rows over; max error 0.0000
 5a. |waste_value_rs − waste_units × unit_value_rs| ≤ 0.01 (all 864 rows),PASS,0 rows over; max error 0.0000
 5b. Every Waste Record finds its Unit Values entry,PASS,
