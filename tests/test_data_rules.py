@@ -9,6 +9,7 @@ import pytest
 from src.data_rules import (
     COST_TO_SHOP_RATIO,
     VALUE_BASIS,
+    ensure_basis,
     estimate_revenue,
     load_monthly,
     total_waste_units,
@@ -128,6 +129,45 @@ def test_validate_rules_requires_value_basis():
     df.attrs.clear()
     with pytest.raises(ValueError, match="value_basis"):
         validate_rules(df)
+
+
+def test_validate_rules_without_basis_requirement_allows_missing_basis():
+    df = make_df(waste_units=[100], damage=[40])
+    df.attrs.clear()
+    validate_rules(df, require_basis=False)
+
+
+def test_validate_rules_without_basis_requirement_still_checks_waste():
+    df = make_df(waste_units=[5], damage=[10])
+    df.attrs.clear()
+    with pytest.raises(ValueError, match="Rule 1"):
+        validate_rules(df, require_basis=False)
+
+
+def test_validate_rules_without_basis_requirement_still_checks_revenue_names():
+    df = make_df(waste_units=[100], damage=[40])
+    df.attrs.clear()
+    df["revenue"] = 1.0
+    with pytest.raises(ValueError, match="Rule 2"):
+        validate_rules(df, require_basis=False)
+
+
+def test_ensure_basis_sets_attribute_and_returns_same_df():
+    df = make_df(waste_units=[100], damage=[40])
+    df.attrs.clear()
+    out = ensure_basis(df)
+    assert out is df
+    assert df.attrs["value_basis"] == VALUE_BASIS
+    validate_rules(df)
+
+
+@needs_csv
+def test_derived_table_passes_after_ensure_basis():
+    df = load_monthly()
+    yearly = df.groupby("Year", as_index=False)[["units_sold", "waste_units", "sales_cost_rs"]].sum()
+    yearly.attrs.clear()  # derived tables may lose attrs
+    validate_rules(yearly, require_basis=False)
+    validate_rules(ensure_basis(yearly))
 
 
 def test_estimate_revenue_shop():

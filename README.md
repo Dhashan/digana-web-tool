@@ -26,6 +26,8 @@ Both rules are enforced in `src/data_rules.py` and tested in `tests/test_data_ru
 
 Notebooks and the backend must load the data with `load_monthly()` from `src.data_rules`, not with `pd.read_csv`.
 
+Exceptions: 01_reshape_unified.ipynb creates the processed CSV, and 02_data_quality.ipynb verifies that file against the raw sources, so both read files directly. Every notebook from 03 on loads data with load_monthly().
+
 ## Folder layout
 
 ```text

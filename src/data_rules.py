@@ -68,13 +68,19 @@ def load_monthly(path: str | Path = DEFAULT_MONTHLY_PATH) -> pd.DataFrame:
     return df
 
 
-def validate_rules(df: pd.DataFrame) -> None:
+def validate_rules(df: pd.DataFrame, require_basis: bool = True) -> None:
     """Check that a DataFrame follows both data rules; raise ValueError if not.
 
     - Rule 1: waste_units must be >= damage wherever damage is recorded. If not,
       damage is not inside waste_units and Rule 1's assumption is broken.
-    - Rule 2: df.attrs["value_basis"] must be set, and no column may be named
-      as revenue, income or margin unless it is marked as an estimate ("_est").
+    - Rule 2: no column may be named as revenue, income or margin unless it is
+      marked as an estimate ("_est"). With require_basis=True (the default),
+      df.attrs["value_basis"] must also be set.
+
+    The waste and revenue-name checks always run. Pass require_basis=False for
+    derived tables: pandas operations such as merge, groupby and concat can drop
+    df.attrs, so the basis may be missing even though the values are still at
+    cost. Alternatively, call ensure_basis() on the derived table first.
     """
     # Rule 1
     if {"waste_units", "damage"} <= set(df.columns):
@@ -89,11 +95,12 @@ def validate_rules(df: pd.DataFrame) -> None:
             )
 
     # Rule 2
-    if "value_basis" not in df.attrs:
+    if require_basis and "value_basis" not in df.attrs:
         raise ValueError(
             'Rule 2: df.attrs["value_basis"] is missing, so the value basis is unknown. '
             "Load the data with load_monthly(), which sets it to "
-            f"{VALUE_BASIS!r}."
+            f"{VALUE_BASIS!r}. For a table derived from loaded data, call ensure_basis(df) "
+            "or validate_rules(df, require_basis=False)."
         )
     revenue_cols = [c for c in df.columns if _REVENUE_WORDS.search(str(c)) and "_est" not in str(c)]
     if revenue_cols:
@@ -102,6 +109,18 @@ def validate_rules(df: pd.DataFrame) -> None:
             f"this data are at {VALUE_BASIS}. Use estimate_revenue() for a revenue estimate, "
             "or include '_est' in the name of an estimated column."
         )
+
+
+def ensure_basis(df: pd.DataFrame) -> pd.DataFrame:
+    """Mark a DataFrame's values as cost basis and return it.
+
+    Rule 2: sets df.attrs["value_basis"] = VALUE_BASIS. Use it on tables derived
+    from load_monthly() data, where pandas operations dropped df.attrs. Only use
+    it on data whose values are still at cost. The DataFrame is changed in place
+    and also returned, so it can be chained.
+    """
+    df.attrs["value_basis"] = VALUE_BASIS
+    return df
 
 
 def total_waste_units(df: pd.DataFrame, by: list[str] | str | None = None):
