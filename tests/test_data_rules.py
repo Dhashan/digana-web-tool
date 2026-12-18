@@ -9,13 +9,20 @@ import pandas as pd
 import pytest
 
 from src.data_rules import (
+    CLEAN_COLUMNS,
+    CLEAN_PATH,
     COST_COLUMN_RENAMES,
+    DATA_ORIGIN,
+    DATASET_VERSION,
     FIRST_DATE,
+    LOADED_COLUMNS,
     N_MONTHS,
+    N_PRODUCTS,
     N_PRODUCTS_WITH_LAB_DAMAGE,
     N_ROWS,
-    REQUIRED_COLUMNS,
     VALUE_BASIS,
+    WIDE_COLUMNS,
+    WIDE_PATH,
     ensure_basis,
     estimate_revenue,
     load_monthly,
@@ -25,11 +32,17 @@ from src.data_rules import (
 )
 
 ROOT = Path(__file__).resolve().parents[1]
-MONTHLY_CSV = ROOT / "data" / "processed" / "unified_monthly_wide.csv"
+CLEAN_CSV = ROOT / CLEAN_PATH
+WIDE_CSV = ROOT / WIDE_PATH
 
+# Tests on the real data skip, with the reason, when the file hasn't been made yet
 needs_csv = pytest.mark.skipif(
-    not MONTHLY_CSV.exists(),
-    reason="data/processed/unified_monthly_wide.csv not found: run notebooks/01_reshape_unified.ipynb first",
+    not CLEAN_CSV.exists(),
+    reason=f"{CLEAN_PATH} not found: run notebooks/01_reshape_unified.ipynb, then notebooks/03_clean_dataset.ipynb",
+)
+needs_wide_csv = pytest.mark.skipif(
+    not WIDE_CSV.exists(),
+    reason=f"{WIDE_PATH} not found: run notebooks/01_reshape_unified.ipynb first",
 )
 
 
@@ -46,7 +59,7 @@ def make_df(waste_units, damage):
 
 
 def small_monthly(**changes):
-    """Two valid product-month rows with every required column, as in the processed CSV.
+    """Two valid product-month rows with the intermediate file's columns (notebook 01's names).
     Keyword arguments replace whole columns, e.g. date=["2023-01-15", "2023-02-01"]."""
     df = pd.DataFrame({
         "product_id": ["UHT Milk Full Cream 450 ml"] * 2,
@@ -78,16 +91,46 @@ def write_csv(tmp_path, df):
     return path
 
 
-# --- load_monthly on the real processed CSV -------------------------------
+def small_clean(**changes):
+    """The same two rows with the clean file's column names, order and extra columns."""
+    df = small_monthly().rename(columns={"Year": "year", "Month": "month", "Section": "section",
+                                         "Product": "product", "Size": "size", **COST_COLUMN_RENAMES})
+    df["data_origin"] = DATA_ORIGIN
+    df["dataset_version"] = DATASET_VERSION
+    df = df[CLEAN_COLUMNS]
+    for col, values in changes.items():
+        df[col] = values
+    return df
+
+
+# --- load_monthly on the real processed files -----------------------------
 
 @needs_csv
 def test_load_monthly_rows_columns_and_basis():
-    df = load_monthly()
+    df = load_monthly()   # default: the clean file
     assert len(df) == N_ROWS
     for col in COST_COLUMN_RENAMES.values():
         assert col in df.columns
     assert df.attrs["value_basis"] == VALUE_BASIS
     assert pd.api.types.is_datetime64_any_dtype(df["date"])
+
+
+@needs_csv
+def test_clean_file_loads_with_origin_and_version():
+    df = load_monthly(CLEAN_PATH)
+    assert list(df.columns) == CLEAN_COLUMNS
+    assert len(df) == N_ROWS
+    assert df["product_id"].nunique() == N_PRODUCTS
+    assert (df["data_origin"] == "simulated").all()
+    assert (df["dataset_version"] == DATASET_VERSION).all()
+
+
+@needs_wide_csv
+def test_intermediate_file_loads_with_clean_names():
+    df = load_monthly(WIDE_PATH)
+    assert len(df) == N_ROWS
+    assert set(LOADED_COLUMNS) <= set(df.columns)
+    assert not {"Year", "Month", "Section", "Product", "Size"} & set(df.columns)
 
 
 @needs_csv
@@ -102,12 +145,34 @@ def test_load_monthly_accepts_valid_small_csv(tmp_path):
     df = load_monthly(write_csv(tmp_path, small_monthly()))
     assert len(df) == 2
     assert df["date"].tolist() == [pd.Timestamp("2023-01-01"), pd.Timestamp("2023-02-01")]
+    assert {"year", "section", "sales_cost_rs"} <= set(df.columns)   # old names renamed
 
 
-@pytest.mark.parametrize("column", ["damage", "lab_sample", "waste_units", "date", "sales_value_rs"])
-def test_load_monthly_rejects_missing_column(tmp_path, column):
-    path = write_csv(tmp_path, small_monthly().drop(columns=[column]))
-    with pytest.raises(ValueError, match=f"missing required column.*{column}"):
+def test_load_monthly_accepts_clean_small_csv_with_extra_columns(tmp_path):
+    df = load_monthly(write_csv(tmp_path, small_clean()))
+    assert list(df.columns) == CLEAN_COLUMNS
+    assert (df["data_origin"] == DATA_ORIGIN).all()
+
+
+def test_load_monthly_rejects_old_and_new_name_together(tmp_path):
+    path = write_csv(tmp_path, small_clean().assign(Year=2023))
+    with pytest.raises(ValueError, match="both the old and the new name"):
+        load_monthly(path)
+
+
+@pytest.mark.parametrize("dropped, reported", [
+    ("damage", "damage"), ("lab_sample", "lab_sample"), ("waste_units", "waste_units"),
+    ("date", "date"), ("sales_value_rs", "sales_cost_rs"), ("Year", "year"),
+])
+def test_load_monthly_rejects_missing_column(tmp_path, dropped, reported):
+    path = write_csv(tmp_path, small_monthly().drop(columns=[dropped]))
+    with pytest.raises(ValueError, match=f"missing required column.*{reported}"):
+        load_monthly(path)
+
+
+def test_load_monthly_rejects_missing_column_in_clean_file(tmp_path):
+    path = write_csv(tmp_path, small_clean().drop(columns=["damage"]))
+    with pytest.raises(ValueError, match="missing required column.*damage"):
         load_monthly(path)
 
 
@@ -136,12 +201,17 @@ def test_load_monthly_rejects_duplicate_product_month(tmp_path):
 
 
 def test_load_monthly_missing_file_says_how_to_create_it(tmp_path):
-    with pytest.raises(FileNotFoundError, match="run notebooks/01_reshape_unified.ipynb first"):
+    with pytest.raises(FileNotFoundError, match="01_reshape_unified.ipynb, then notebooks/03_clean_dataset.ipynb"):
         load_monthly(tmp_path / "does_not_exist.csv")
 
 
+def test_default_path_is_the_clean_file():
+    assert load_monthly.__defaults__[0] == CLEAN_PATH
+
+
 def test_required_columns_include_lab_sample_and_damage():
-    assert {"lab_sample", "damage", "waste_units", "date", "product_id"} <= set(REQUIRED_COLUMNS)
+    for columns in (WIDE_COLUMNS, LOADED_COLUMNS):
+        assert {"lab_sample", "damage", "waste_units", "date", "product_id"} <= set(columns)
 
 
 # --- Rule 1: waste includes damage ---------------------------------------
@@ -274,7 +344,7 @@ def test_ensure_basis_sets_attribute_and_returns_same_df():
 @needs_csv
 def test_derived_table_passes_after_ensure_basis():
     df = load_monthly()
-    yearly = df.groupby("Year", as_index=False)[["units_sold", "waste_units", "sales_cost_rs"]].sum()
+    yearly = df.groupby("year", as_index=False)[["units_sold", "waste_units", "sales_cost_rs"]].sum()
     yearly.attrs.clear()  # derived tables may lose attrs
     validate_rules(yearly, require_basis=False)
     validate_rules(ensure_basis(yearly))

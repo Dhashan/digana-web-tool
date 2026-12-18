@@ -75,8 +75,8 @@ MEASURE_COLUMNS = list(LONG_MEASURE_TO_COLUMN.values())
 COUNT_COLUMNS = ["net_products", "lab_sample", "damage", "units_sold",
                  "waste_units", "expired_unsold_units"]
 ID_COLUMNS = ["product_id", "date", "period_type", "Year", "Month", "Section", "Product", "Size"]
-# Every column the processed CSV must have (names as written by notebook 01)
-REQUIRED_COLUMNS = ID_COLUMNS + MEASURE_COLUMNS
+# Columns of the intermediate file written by notebook 01 (unified_monthly_wide.csv)
+WIDE_COLUMNS = ID_COLUMNS + MEASURE_COLUMNS
 
 # Rule 2: money columns are renamed on loading so the cost basis is part of the name
 COST_COLUMN_RENAMES = {
@@ -84,9 +84,37 @@ COST_COLUMN_RENAMES = {
     "sales_value_rs": "sales_cost_rs",
     "waste_value_rs": "waste_cost_rs",
 }
+# Old column names (intermediate file) -> names in the clean file. load_monthly() renames
+# each one only if it is present, so it reads both files.
+LEGACY_RENAMES = {
+    "Year": "year", "Month": "month", "Section": "section", "Product": "product", "Size": "size",
+    **COST_COLUMN_RENAMES,
+}
+
+# --- Clean dataset (notebook 03) -----------------------------------------------
+
+DATA_ORIGIN = "simulated"
+DATASET_VERSION = "unified_2023-2025_cost-basis_2026-12-14"
+# Columns of the clean file, in order
+CLEAN_COLUMNS = [
+    "date", "period_type", "year", "month", "section", "product", "size", "product_id",
+    *[COST_COLUMN_RENAMES.get(c, c) for c in MEASURE_COLUMNS],
+    "data_origin", "dataset_version",
+]
+# Columns load_monthly() requires (after renaming); data_origin and dataset_version are optional
+LOADED_COLUMNS = [c for c in CLEAN_COLUMNS if c not in ("data_origin", "dataset_version")]
+
+# Wording used in the data dictionary, kept here with the rules it describes
+VALUE_BASIS_NOTE = (
+    f"All money values are at cost: {COST_TO_SHOP_RATIO} × the shop price (e.g. UHT Milk Full Cream "
+    "450 ml: Rs 153 cost vs Rs 225 shop). They are not revenue, income, profit or margin."
+)
+RULE_1_NOTE = "damage is already included in waste_units; never add them together."
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_MONTHLY_PATH = "data/processed/unified_monthly_wide.csv"
+WIDE_PATH = "data/processed/unified_monthly_wide.csv"     # intermediate, made by notebook 01
+CLEAN_PATH = "data/processed/digana_monthly_clean.csv"    # final clean file, made by notebook 03
+DEFAULT_MONTHLY_PATH = CLEAN_PATH
 
 _REVENUE_WORDS = re.compile(r"revenue|income|margin|profit", re.IGNORECASE)
 
@@ -95,12 +123,18 @@ def load_monthly(path: str | Path = DEFAULT_MONTHLY_PATH) -> pd.DataFrame:
     """Load the product-month table with both data rules applied.
 
     This is the approved way to load the data; don't use pd.read_csv directly.
+    The default is the clean file made by notebook 03 (CLEAN_PATH). It also reads
+    the intermediate file made by notebook 01 (WIDE_PATH), and returns the same
+    column names for both.
 
-    - Checks that every column in REQUIRED_COLUMNS is present, including
-      lab_sample and damage, and raises a ValueError naming any that are missing.
-    - Rule 2: renames unit_value_rs, sales_value_rs and waste_value_rs to
-      unit_cost_rs, sales_cost_rs and waste_cost_rs, so the cost basis is in the
-      column name, and stores df.attrs["value_basis"] = VALUE_BASIS.
+    - Renames old column names to the clean ones (LEGACY_RENAMES), each only if
+      it is present: Year -> year and so on, and, for Rule 2, unit_value_rs,
+      sales_value_rs and waste_value_rs -> unit_cost_rs, sales_cost_rs and
+      waste_cost_rs, so the cost basis is in the column name.
+    - Checks that every column in LOADED_COLUMNS is present, including lab_sample
+      and damage, and raises a ValueError naming any that are missing. Extra
+      columns, such as data_origin and dataset_version, are kept.
+    - Stores df.attrs["value_basis"] = VALUE_BASIS (Rule 2).
     - Rule 1, Rule 2 and the date checks: calls validate_rules() before returning.
 
     A relative path is resolved against the project root, so this works from
@@ -111,11 +145,17 @@ def load_monthly(path: str | Path = DEFAULT_MONTHLY_PATH) -> pd.DataFrame:
         path = PROJECT_ROOT / path
     if not path.exists():
         raise FileNotFoundError(
-            f"{path} not found: run notebooks/01_reshape_unified.ipynb first to create it."
+            f"{path} not found: create it by running notebooks/01_reshape_unified.ipynb, "
+            "then notebooks/03_clean_dataset.ipynb."
         )
     df = pd.read_csv(path)
 
-    missing = [c for c in REQUIRED_COLUMNS if c not in df.columns]
+    clashes = [f"{old}/{new}" for old, new in LEGACY_RENAMES.items() if old in df.columns and new in df.columns]
+    if clashes:
+        raise ValueError(f"{path.name} has both the old and the new name for column(s): {clashes}")
+    df = df.rename(columns={old: new for old, new in LEGACY_RENAMES.items() if old in df.columns})
+
+    missing = [c for c in LOADED_COLUMNS if c not in df.columns]
     if missing:
         raise ValueError(f"{path.name} is missing required column(s): {missing}")
     try:
@@ -123,7 +163,6 @@ def load_monthly(path: str | Path = DEFAULT_MONTHLY_PATH) -> pd.DataFrame:
     except (ValueError, TypeError) as e:
         raise ValueError(f"{path.name}: every date must be written as yyyy-mm-dd ({e})") from e
 
-    df = df.rename(columns=COST_COLUMN_RENAMES)
     df.attrs["value_basis"] = VALUE_BASIS
 
     validate_rules(df)

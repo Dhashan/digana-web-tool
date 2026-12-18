@@ -20,7 +20,7 @@ python -m ipykernel install --user --name digana-venv --display-name "Python (Di
 
 The notebooks use the "Python (Digana .venv)" kernel registered by the last command.
 
-Run notebooks/01_reshape_unified.ipynb before pytest; 4 tests skip until the CSV exists.
+Run notebooks/01_reshape_unified.ipynb and then notebooks/03_clean_dataset.ipynb before pytest; 6 tests skip until the processed CSV files exist.
 
 ## Data rules
 
@@ -40,6 +40,9 @@ Digana Web Tool/
 ├── data/
 │   ├── raw/          – original dataset files exactly as received (never edited)
 │   └── processed/    – cleaned and aggregated data produced by notebooks or scripts
+│       └── digana_monthly_clean.csv – final clean dataset (notebook 03; load with load_monthly())
+├── docs/
+│   └── data_dictionary.md – data dictionary for the clean dataset (also as .csv)
 ├── notebooks/        – Jupyter notebooks (exploration, RO1 model comparison)
 ├── src/              – Python source code (data loading, forecasting, later the FastAPI backend)
 ├── results/
