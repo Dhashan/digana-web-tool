@@ -1,0 +1,25 @@
+product_id,section,mean_ratio,min_ratio,min_ratio_month,max_ratio,max_ratio_month,months_above_1_10,events_above_1_10,months_below_0_90,events_below_0_90,months_above_1_00,mean_waste_rate_pct,mean_waste_rate_excl_expired_pct,expired_share_of_waste_pct,mean_ratio_excl_events,mean_waste_rate_excl_events_pct
+UHT Milk Chocolate 180 ml,UHT Milk,1.0026,0.9558,2025-12,1.0616,2024-10,0,0,0,0,18,0.8441,0.8441,0.0,1.0026,0.8441
+UHT Milk Full Cream 450 ml,UHT Milk,1.0075,0.9544,2023-02,1.1905,2024-10,1,1,0,0,19,0.8832,0.8832,0.0,1.0011,0.8767
+UHT Milk Vanilla 180 ml,UHT Milk,1.006,0.9535,2024-11,1.0609,2024-02,0,0,0,0,20,0.7653,0.7653,0.0,1.006,0.7653
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,1.0081,0.9524,2023-02,1.0636,2024-06,0,0,0,0,21,0.5967,0.5967,0.0,1.0081,0.5967
+Set Yoghurt Flavoured 80 g,Yoghurt,1.0364,1.0068,2023-06,1.1494,2024-11,3,3,0,0,36,4.1123,0.6913,83.1229,1.0271,3.3148
+Set Yoghurt Plain 80 g,Yoghurt,1.0383,1.0059,2023-12,1.1628,2024-11,3,3,0,0,36,4.3126,0.7325,82.9414,1.0277,3.4244
+Cheese Spread 170 g,Processed Cheese,1.0081,0.9558,2023-05,1.0624,2024-10,0,0,0,0,20,0.4581,0.4581,0.0,1.0081,0.4581
+Processed Cheese 1 kg,Processed Cheese,1.0035,0.9539,2024-06,1.0627,2024-05,0,0,0,0,17,0.4697,0.4697,0.0,1.0035,0.4697
+Processed Cheese 100 g,Processed Cheese,1.0027,0.9525,2024-04,1.0621,2023-07,0,0,0,0,17,0.4789,0.4789,0.0,1.0027,0.4789
+Processed Cheese 200 g,Processed Cheese,1.0115,0.9576,2025-04,1.0551,2025-06,0,0,0,0,24,0.4578,0.4578,0.0,1.0115,0.4578
+Processed Cheese 50 g,Processed Cheese,1.0103,0.9599,2025-10,1.0616,2024-04,0,0,0,0,22,0.4374,0.4374,0.0,1.0103,0.4374
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,1.0134,0.9527,2024-05,1.25,2025-11,1,1,0,0,20,0.4019,0.4019,0.0,1.0061,0.4018
+Coffee Ice Cream 1 L,Ice Cream,1.0021,0.9537,2023-03,1.0636,2025-11,0,0,0,0,16,0.4237,0.4237,0.0,1.0021,0.4237
+Fruit & Nut Ice Cream 2 L,Ice Cream,1.0041,0.9552,2025-06,1.0637,2023-05,0,0,0,0,20,0.4079,0.4079,0.0,1.0041,0.4079
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,1.0001,0.9532,2025-03,1.0631,2025-08,0,0,0,0,16,0.4103,0.4103,0.0,1.0001,0.4103
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,1.013,0.9545,2024-05,1.2499,2025-11,1,1,0,0,21,0.3895,0.3895,0.0,1.0063,0.3899
+Passion Fruit Ice Cream 500 ml,Ice Cream,1.011,0.9565,2023-06,1.0611,2024-08,0,0,0,0,23,0.3862,0.3862,0.0,1.011,0.3862
+Plastic Container (Chocolate) 1 L,Ice Cream,1.0112,0.9527,2025-01,1.0611,2025-06,0,0,0,0,22,0.4086,0.4086,0.0,1.0112,0.4086
+Plastic Container (Chocolate) 4 L,Ice Cream,1.0069,0.955,2024-08,1.0618,2023-11,0,0,0,0,19,0.3989,0.3989,0.0,1.0069,0.3989
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,1.0099,0.9568,2024-04,1.0607,2023-02,0,0,0,0,24,0.3875,0.3875,0.0,1.0099,0.3875
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,1.0008,0.957,2025-08,1.0603,2024-01,0,0,0,0,14,0.4265,0.4265,0.0,1.0008,0.4265
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,1.0033,0.9535,2024-12,1.0609,2023-12,0,0,0,0,18,0.3835,0.3835,0.0,1.0033,0.3835
+Real Strawberry Ice Cream 500 ml,Ice Cream,0.9995,0.9534,2025-08,1.062,2023-05,0,0,0,0,18,0.4165,0.4165,0.0,0.9995,0.4165
+Real Wood Apple Ice Cream 500 ml,Ice Cream,0.9997,0.9551,2025-12,1.0624,2024-02,0,0,0,0,19,0.3809,0.3809,0.0,0.9997,0.3809
