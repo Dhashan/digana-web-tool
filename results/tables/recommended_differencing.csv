@@ -1,25 +1,25 @@
-product_id,section,Fs,seasonal_reliability,D,d,adf_p_after_D,kpss_p_after_D,case_after_D,case_final,conflict,short,d_raw,raw_log_agree,notes
-UHT Milk Chocolate 180 ml,UHT Milk,0.911,stable,1,0,0.358,> 0.10,inconclusive,inconclusive,True,False,0,True,"KPSS finds no need to difference, but ADF can't reject a unit root (p = 0.358): compare with d = 1; automatic KPSS lag is 14 for 24 points, so the test is unreliable"
-UHT Milk Full Cream 450 ml,UHT Milk,0.939,stable,1,0,0.003,> 0.10,stationary,stationary,False,False,0,True,
-UHT Milk Vanilla 180 ml,UHT Milk,0.844,moderate,1,1,0.763,0.048,non-stationary,stationary,False,True,1,True,"short (23 points): compare with D = 1, d = 0"
-Sterilised Milk Flavoured 250 ml,Sterilised Milk,0.069,not seasonal,0,0,< 0.001,> 0.10,stationary,stationary,False,False,0,True,"not seasonal in notebook 05, so D = 0"
-Set Yoghurt Flavoured 80 g,Yoghurt,0.381,not seasonal,0,1,< 0.001,0.042,ambiguous,stationary,True,False,1,True,"not seasonal in notebook 05, so D = 0; Fs is 0.76 with the test events replaced, which would give D = 1: compare both; KPSS says difference, ADF (p < 0.001) says stationary; a fixed KPSS lag of 3 gives d = 0 (p 0.054)"
-Set Yoghurt Plain 80 g,Yoghurt,0.567,stable,0,0,< 0.001,> 0.10,stationary,stationary,False,False,0,True,"Fs is below 0.64 although notebook 05 labels the pattern stable; Fs is 0.79 with the test events replaced, which would give D = 1: compare both"
-Cheese Spread 170 g,Processed Cheese,0.943,stable,1,0,0.002,0.083,stationary,stationary,False,False,0,True,
-Processed Cheese 1 kg,Processed Cheese,0.955,stable,1,0,< 0.001,0.058,stationary,stationary,False,False,1,False,"raw units give d = 1 (KPSS p 0.058 log, 0.042 raw); automatic KPSS lag is 20 for 24 points, so the test is unreliable"
-Processed Cheese 100 g,Processed Cheese,0.957,stable,1,1,0.023,0.030,ambiguous,stationary,True,True,1,True,"short (23 points): compare with D = 1, d = 0; KPSS says difference, ADF (p 0.023) says stationary"
-Processed Cheese 200 g,Processed Cheese,0.923,moderate,1,0,< 0.001,> 0.10,stationary,stationary,False,False,0,True,
-Processed Cheese 50 g,Processed Cheese,0.914,stable,1,0,0.003,> 0.10,stationary,stationary,False,False,0,True,
-Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,0.948,stable,1,0,0.001,> 0.10,stationary,stationary,False,False,0,True,
-Coffee Ice Cream 1 L,Ice Cream,0.982,stable,1,1,0.005,0.040,ambiguous,stationary,True,True,1,True,"short (23 points): compare with D = 1, d = 0; KPSS says difference, ADF (p 0.005) says stationary"
-Fruit & Nut Ice Cream 2 L,Ice Cream,0.942,stable,1,1,0.059,0.030,non-stationary,stationary,False,True,1,True,"short (23 points): compare with D = 1, d = 0"
-Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,0.973,stable,1,0,< 0.001,> 0.10,stationary,stationary,False,False,0,True,
-Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,0.93,moderate,1,1,0.029,0.012,ambiguous,ambiguous,True,True,1,True,"short (23 points): compare with D = 1, d = 0; KPSS says difference, ADF (p 0.029) says stationary; KPSS still rejects after d = 1 (p = 0.047)"
-Passion Fruit Ice Cream 500 ml,Ice Cream,0.937,stable,1,0,0.001,> 0.10,stationary,stationary,False,False,0,True,
-Plastic Container (Chocolate) 1 L,Ice Cream,0.929,moderate,1,0,0.007,> 0.10,stationary,stationary,False,False,0,True,
-Plastic Container (Chocolate) 4 L,Ice Cream,0.929,moderate,1,0,< 0.001,> 0.10,stationary,stationary,False,False,0,True,
-Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,0.955,stable,1,0,0.0505,0.082,inconclusive,inconclusive,True,False,0,True,"KPSS finds no need to difference, but ADF can't reject a unit root (p = 0.0505): compare with d = 1; a fixed KPSS lag of 2 gives d = 1 (p 0.0498)"
-Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,0.968,stable,1,0,< 0.001,> 0.10,stationary,stationary,False,False,0,True,
-Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,0.931,stable,1,0,< 0.001,> 0.10,stationary,stationary,False,False,0,True,
-Real Strawberry Ice Cream 500 ml,Ice Cream,0.834,moderate,1,0,< 0.001,0.090,stationary,stationary,False,False,0,True,
-Real Wood Apple Ice Cream 500 ml,Ice Cream,0.949,stable,1,0,0.297,> 0.10,inconclusive,inconclusive,True,False,0,True,"KPSS finds no need to difference, but ADF can't reject a unit root (p = 0.297): compare with d = 1"
+product_id,section,Fs,Fs_nb05,seasonal_reliability_nb05,D,d,candidate_orders,adf_p_after_D,kpss_p_after_D,case_after_D,case_final,conflict,short,lag1_acf_both,over_differenced,D_raw,d_raw,raw_log_agree,kpss_auto_lags,kpss_auto_p,d_auto_lag,notes
+UHT Milk Chocolate 180 ml,UHT Milk,0.928,0.911,stable,1,0,"(0, 1)",0.358,> 0.10,inconclusive,inconclusive,True,False,,False,1,0,True,14,> 0.10,0,"KPSS finds no need to difference, but ADF can't reject a unit root (p = 0.358)"
+UHT Milk Full Cream 450 ml,UHT Milk,0.909,0.939,stable,1,0,"(0, 1)",0.003,> 0.10,stationary,stationary,False,False,,False,1,0,True,0,> 0.10,0,
+UHT Milk Vanilla 180 ml,UHT Milk,0.911,0.844,moderate,1,1,"(1, 1); (0, 1)",0.763,0.024,non-stationary,stationary,False,True,-0.594,True,1,1,True,3,0.048,1,short (23 points); possible over-differencing (lag-1 autocorrelation -0.59)
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,0.118,0.069,not seasonal,0,0,"(0, 0)",< 0.001,> 0.10,stationary,stationary,False,False,,False,0,0,True,1,> 0.10,0,seasonal strength is below the threshold
+Set Yoghurt Flavoured 80 g,Yoghurt,0.763,0.381,not seasonal,1,0,"(0, 1); (0, 0)",< 0.001,> 0.10,stationary,stationary,False,False,,False,1,0,True,2,> 0.10,0,"D was 0 with notebook 05's Fs (0.38, test events included)"
+Set Yoghurt Plain 80 g,Yoghurt,0.78,0.567,stable,1,0,"(0, 1); (0, 0)",< 0.001,> 0.10,stationary,stationary,False,False,,False,1,0,True,3,> 0.10,0,"D was 0 with notebook 05's Fs (0.57, test events included)"
+Cheese Spread 170 g,Processed Cheese,0.949,0.943,stable,1,0,"(0, 1)",0.002,0.097,stationary,stationary,False,False,,False,1,0,True,1,0.083,0,
+Processed Cheese 1 kg,Processed Cheese,0.942,0.955,stable,1,0,"(0, 1)",< 0.001,> 0.10,stationary,stationary,False,False,,False,1,0,True,20,0.058,0,
+Processed Cheese 100 g,Processed Cheese,0.954,0.957,stable,1,1,"(1, 1); (0, 1)",0.023,0.030,ambiguous,stationary,True,True,-0.395,False,1,1,True,2,0.030,1,"short (23 points); KPSS says difference, ADF (p 0.023) says stationary"
+Processed Cheese 200 g,Processed Cheese,0.925,0.923,moderate,1,0,"(0, 1)",< 0.001,> 0.10,stationary,stationary,False,False,,False,1,0,True,1,> 0.10,0,
+Processed Cheese 50 g,Processed Cheese,0.891,0.914,stable,1,0,"(0, 1)",0.003,> 0.10,stationary,stationary,False,False,,False,1,0,True,2,> 0.10,0,
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,0.958,0.948,stable,1,0,"(0, 1)",0.001,> 0.10,stationary,stationary,False,False,,False,1,0,True,3,> 0.10,0,
+Coffee Ice Cream 1 L,Ice Cream,0.983,0.982,stable,1,1,"(1, 1); (0, 1)",0.005,0.040,ambiguous,stationary,True,True,-0.502,True,1,1,True,2,0.040,1,"short (23 points); possible over-differencing (lag-1 autocorrelation -0.50); KPSS says difference, ADF (p 0.005) says stationary"
+Fruit & Nut Ice Cream 2 L,Ice Cream,0.966,0.942,stable,1,1,"(1, 1); (0, 1)",0.059,0.030,non-stationary,stationary,False,True,-0.278,False,1,1,True,2,0.030,1,short (23 points)
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,0.976,0.973,stable,1,0,"(0, 1)",< 0.001,> 0.10,stationary,stationary,False,False,,False,1,0,True,2,> 0.10,0,
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,0.962,0.93,moderate,1,1,"(1, 1); (0, 1)",0.029,0.012,ambiguous,stationary,True,True,-0.437,False,1,1,True,2,0.012,1,"short (23 points); KPSS says difference, ADF (p 0.029) says stationary"
+Passion Fruit Ice Cream 500 ml,Ice Cream,0.933,0.937,stable,1,0,"(0, 1)",0.001,> 0.10,stationary,stationary,False,False,,False,1,0,True,0,> 0.10,0,
+Plastic Container (Chocolate) 1 L,Ice Cream,0.961,0.929,moderate,1,0,"(0, 1)",0.007,> 0.10,stationary,stationary,False,False,,False,1,0,True,2,> 0.10,0,
+Plastic Container (Chocolate) 4 L,Ice Cream,0.944,0.929,moderate,1,0,"(0, 1)",< 0.001,> 0.10,stationary,stationary,False,False,,False,1,0,True,0,> 0.10,0,
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,0.949,0.955,stable,1,1,"(1, 1); (0, 1)",0.0505,0.0498,non-stationary,stationary,False,True,-0.449,False,1,1,True,3,0.082,0,short (23 points); the automatic KPSS lag (3) gives d = 0 (p 0.082)
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,0.961,0.968,stable,1,0,"(0, 1)",< 0.001,> 0.10,stationary,stationary,False,False,,False,1,0,True,2,> 0.10,0,
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,0.954,0.931,stable,1,0,"(0, 1)",< 0.001,> 0.10,stationary,stationary,False,False,,False,1,0,True,5,> 0.10,0,
+Real Strawberry Ice Cream 500 ml,Ice Cream,0.869,0.834,moderate,1,0,"(0, 1)",< 0.001,> 0.10,stationary,stationary,False,False,,False,1,0,True,6,0.090,0,
+Real Wood Apple Ice Cream 500 ml,Ice Cream,0.959,0.949,stable,1,0,"(0, 1)",0.297,> 0.10,inconclusive,inconclusive,True,False,,False,1,0,True,3,> 0.10,0,"KPSS finds no need to difference, but ADF can't reject a unit root (p = 0.297)"
