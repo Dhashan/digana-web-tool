@@ -1,25 +1,25 @@
-product_id,section,C1_result,C1_index_pct,C1_years_met,C1_sensitivity,C2_result,C2_index_pct,C2_years_met,C2_sensitivity,C3_result,C3_index_pct,C3_years_met,C3_sensitivity,C4_result,C4_index_pct,C4_years_met,C4_sensitivity,march_index_pct,november_index_pct,seasonal_reliability_nb05,note,n_claims_supported
-UHT Milk Chocolate 180 ml,UHT Milk,YES,19.52,3,robust,YES,19.2,3,robust,YES,15.54,3,robust,YES,-20.48,3,robust,1.3,-25.21,stable,,4
-UHT Milk Full Cream 450 ml,UHT Milk,YES,28.03,3,robust,YES,11.93,3,robust,YES,16.15,3,robust,YES,-16.72,3,robust,-2.06,-20.41,stable,,4
-UHT Milk Vanilla 180 ml,UHT Milk,YES,16.06,3,robust,YES,12.09,3,robust,YES,24.43,3,robust,YES,-16.33,3,robust,-3.42,-14.15,moderate,,4
-Sterilised Milk Flavoured 250 ml,Sterilised Milk,NO,-30.71,1,robust,NO,1.54,1,robust,NO,-30.28,1,robust,NO,42.18,1,robust,-63.37,41.6,not seasonal,not seasonal (Fs < noise threshold),0
-Set Yoghurt Flavoured 80 g,Yoghurt,NO,1.12,0,robust,NO,3.4,0,threshold-dependent,NO,1.97,0,robust,NO,-2.92,0,robust,-0.12,-2.75,not seasonal,not seasonal (Fs < noise threshold),0
-Set Yoghurt Plain 80 g,Yoghurt,YES,6.44,3,threshold-dependent,NO,0.94,0,robust,YES,5.06,2,threshold-dependent,NO,-3.85,0,threshold-dependent,2.94,-4.0,stable,,2
-Cheese Spread 170 g,Processed Cheese,YES,21.65,3,robust,YES,15.71,3,robust,YES,16.18,3,robust,YES,-19.39,3,robust,-2.49,-22.76,stable,,4
-Processed Cheese 1 kg,Processed Cheese,YES,21.21,3,robust,YES,17.79,3,robust,YES,16.18,3,robust,YES,-19.11,3,robust,-2.39,-20.62,stable,,4
-Processed Cheese 100 g,Processed Cheese,YES,28.97,3,robust,YES,14.31,3,robust,YES,16.24,3,robust,YES,-21.42,3,robust,3.4,-23.74,stable,,4
-Processed Cheese 200 g,Processed Cheese,YES,34.52,3,robust,YES,14.18,3,robust,YES,15.64,3,robust,YES,-22.19,3,robust,1.28,-24.42,moderate,,4
-Processed Cheese 50 g,Processed Cheese,YES,17.4,3,robust,YES,13.95,3,robust,YES,14.38,3,robust,YES,-15.21,3,robust,1.29,-17.76,stable,,4
-Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,YES,31.91,3,robust,YES,13.13,3,robust,YES,15.53,3,robust,YES,-26.1,3,robust,11.67,-28.6,stable,,4
-Coffee Ice Cream 1 L,Ice Cream,YES,29.34,3,robust,YES,17.6,3,robust,YES,12.59,3,robust,YES,-33.53,3,robust,13.16,-36.74,stable,,4
-Fruit & Nut Ice Cream 2 L,Ice Cream,YES,25.48,3,robust,YES,20.03,3,robust,YES,16.59,3,robust,YES,-29.85,3,robust,7.33,-33.27,stable,,4
-Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,YES,30.52,3,robust,YES,12.8,3,robust,YES,10.41,3,robust,YES,-28.76,3,robust,20.87,-32.67,stable,,4
-Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,YES,24.12,3,robust,YES,15.66,3,robust,YES,16.56,3,robust,YES,-28.6,3,robust,16.49,-31.48,moderate,,4
-Passion Fruit Ice Cream 500 ml,Ice Cream,YES,25.18,3,robust,YES,14.73,3,robust,YES,16.93,3,robust,YES,-22.57,3,robust,11.48,-23.85,stable,,4
-Plastic Container (Chocolate) 1 L,Ice Cream,YES,26.53,3,robust,YES,18.83,3,robust,YES,10.87,3,robust,YES,-27.32,3,robust,11.85,-30.41,moderate,,4
-Plastic Container (Chocolate) 4 L,Ice Cream,YES,27.32,3,robust,YES,12.56,3,robust,YES,17.31,3,robust,YES,-28.72,3,robust,7.26,-33.21,moderate,,4
-Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,YES,34.31,3,robust,YES,17.21,3,robust,YES,13.17,3,robust,YES,-30.48,3,robust,12.29,-31.58,stable,,4
-Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,YES,26.96,3,robust,YES,12.13,3,robust,YES,13.59,3,robust,YES,-27.66,3,robust,12.18,-29.77,stable,,4
-Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,YES,28.49,3,robust,YES,16.69,3,robust,YES,18.55,2,robust,YES,-27.86,3,robust,9.72,-31.28,stable,,4
-Real Strawberry Ice Cream 500 ml,Ice Cream,YES,32.16,3,robust,YES,5.68,3,threshold-dependent,YES,21.06,2,robust,YES,-29.45,3,robust,17.2,-29.11,moderate,,4
-Real Wood Apple Ice Cream 500 ml,Ice Cream,YES,26.82,3,robust,YES,12.96,3,robust,YES,18.45,3,robust,YES,-27.09,3,robust,14.1,-29.88,stable,,4
+product_id,section,C1_result,C1_index_pct,C1_years_met,C1_sensitivity,C2_result,C2_index_pct,C2_years_met,C2_sensitivity,C3_result,C3_index_pct,C3_years_met,C3_sensitivity,C4_result,C4_index_pct,C4_years_met,C4_sensitivity,C2b_result,C2b_index_pct,C2b_years_met,C2b_sensitivity,C2b_rise_pp,march_index_pct,november_index_pct,seasonal_reliability_nb05,note,n_claims_supported
+UHT Milk Chocolate 180 ml,UHT Milk,YES,19.52,3,robust,YES,19.2,3,robust,YES,15.54,3,robust,YES,-20.48,3,robust,YES,25.49,2,robust,5.98,1.3,-25.21,stable,,4
+UHT Milk Full Cream 450 ml,UHT Milk,YES,28.03,3,robust,YES,11.93,3,robust,YES,16.15,3,robust,YES,-16.72,3,robust,NO,17.39,0,robust,-10.64,-2.06,-20.41,stable,,4
+UHT Milk Vanilla 180 ml,UHT Milk,YES,16.06,3,robust,YES,12.09,3,robust,YES,24.43,3,robust,YES,-16.33,3,robust,NO,12.75,1,robust,-1.33,-3.42,-14.15,moderate,,4
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,NO,-30.71,1,robust,NO,1.54,1,robust,NO,-30.28,1,robust,NO,42.18,1,robust,YES,32.61,3,robust,62.14,-63.37,41.6,not seasonal,not seasonal (Fs < noise threshold),0
+Set Yoghurt Flavoured 80 g,Yoghurt,NO,1.12,0,robust,NO,3.4,0,threshold-dependent,NO,1.97,0,robust,NO,-2.92,0,robust,NO,4.26,1,threshold-dependent,3.14,-0.12,-2.75,not seasonal,not seasonal (Fs < noise threshold),0
+Set Yoghurt Plain 80 g,Yoghurt,YES,6.44,3,threshold-dependent,NO,0.94,0,robust,YES,5.06,2,threshold-dependent,NO,-3.85,0,threshold-dependent,NO,0.99,0,robust,0.1,2.94,-4.0,stable,,2
+Cheese Spread 170 g,Processed Cheese,YES,21.65,3,robust,YES,15.71,3,robust,YES,16.18,3,robust,YES,-19.39,3,robust,NO,19.6,1,robust,-2.05,-2.49,-22.76,stable,,4
+Processed Cheese 1 kg,Processed Cheese,YES,21.21,3,robust,YES,17.79,3,robust,YES,16.18,3,robust,YES,-19.11,3,robust,NO,23.09,1,robust,1.88,-2.39,-20.62,stable,,4
+Processed Cheese 100 g,Processed Cheese,YES,28.97,3,robust,YES,14.31,3,robust,YES,16.24,3,robust,YES,-21.42,3,robust,NO,17.4,1,robust,-6.2,3.4,-23.74,stable,,4
+Processed Cheese 200 g,Processed Cheese,YES,34.52,3,robust,YES,14.18,3,robust,YES,15.64,3,robust,YES,-22.19,3,robust,NO,15.27,1,robust,-2.2,1.28,-24.42,moderate,,4
+Processed Cheese 50 g,Processed Cheese,YES,17.4,3,robust,YES,13.95,3,robust,YES,14.38,3,robust,YES,-15.21,3,robust,YES,19.29,2,robust,1.89,1.29,-17.76,stable,,4
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,YES,31.91,3,robust,YES,13.13,3,robust,YES,15.53,3,robust,YES,-26.1,3,robust,NO,22.93,0,robust,-8.98,11.67,-28.6,stable,,4
+Coffee Ice Cream 1 L,Ice Cream,YES,29.34,3,robust,YES,17.6,3,robust,YES,12.59,3,robust,YES,-33.53,3,robust,NO,28.07,2,robust,-1.27,13.16,-36.74,stable,,4
+Fruit & Nut Ice Cream 2 L,Ice Cream,YES,25.48,3,robust,YES,20.03,3,robust,YES,16.59,3,robust,YES,-29.85,3,robust,NO,23.69,0,robust,-1.78,7.33,-33.27,stable,,4
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,YES,30.52,3,robust,YES,12.8,3,robust,YES,10.41,3,robust,YES,-28.76,3,robust,NO,16.47,0,robust,-7.34,20.87,-32.67,stable,,4
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,YES,24.12,3,robust,YES,15.66,3,robust,YES,16.56,3,robust,YES,-28.6,3,robust,NO,20.34,1,robust,-3.78,16.49,-31.48,moderate,,4
+Passion Fruit Ice Cream 500 ml,Ice Cream,YES,25.18,3,robust,YES,14.73,3,robust,YES,16.93,3,robust,YES,-22.57,3,robust,NO,22.16,1,robust,-3.02,11.48,-23.85,stable,,4
+Plastic Container (Chocolate) 1 L,Ice Cream,YES,26.53,3,robust,YES,18.83,3,robust,YES,10.87,3,robust,YES,-27.32,3,robust,NO,28.67,1,robust,2.14,11.85,-30.41,moderate,,4
+Plastic Container (Chocolate) 4 L,Ice Cream,YES,27.32,3,robust,YES,12.56,3,robust,YES,17.31,3,robust,YES,-28.72,3,robust,NO,15.92,1,robust,-6.73,7.26,-33.21,moderate,,4
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,YES,34.31,3,robust,YES,17.21,3,robust,YES,13.17,3,robust,YES,-30.48,3,robust,NO,23.81,0,robust,-10.49,12.29,-31.58,stable,,4
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,YES,26.96,3,robust,YES,12.13,3,robust,YES,13.59,3,robust,YES,-27.66,3,robust,NO,16.75,0,robust,-9.24,12.18,-29.77,stable,,4
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,YES,28.49,3,robust,YES,16.69,3,robust,YES,18.55,2,robust,YES,-27.86,3,robust,NO,25.2,1,robust,-3.29,9.72,-31.28,stable,,4
+Real Strawberry Ice Cream 500 ml,Ice Cream,YES,32.16,3,robust,YES,5.68,3,threshold-dependent,YES,21.06,2,robust,YES,-29.45,3,robust,NO,10.68,0,robust,-10.0,17.2,-29.11,moderate,,4
+Real Wood Apple Ice Cream 500 ml,Ice Cream,YES,26.82,3,robust,YES,12.96,3,robust,YES,18.45,3,robust,YES,-27.09,3,robust,NO,16.76,0,robust,-7.61,14.1,-29.88,stable,,4
