@@ -359,141 +359,141 @@ step,model,condition,reference,windows,statistic,value,verdict
 2f,SARIMA,short-V2b,short-clean,10,amplification (one window),0.871764,
 2f,SARIMA,short-V2b,short-clean,11,amplification (one window),0.736123,
 2f,SARIMA,short-V2b,short-clean,12,amplification (one window),1.512791,
-2a,HW-selected,short-clean,long-clean,2-12,mase_ratio_median,1.021845,
-2a,HW-selected,short-clean,long-clean,2-12,mase_ratio_min,0.54844,
-2a,HW-selected,short-clean,long-clean,2-12,mase_ratio_max,1.433571,
-2a,HW-selected,short-clean,long-clean,2-12,mape_diff_median,0.014697,
-2a,HW-selected,short-clean,long-clean,2-12,mape_diff_min,-0.308371,
-2a,HW-selected,short-clean,long-clean,2-12,mape_diff_max,0.315927,
-2a,HW-selected,short-clean,long-clean,2-12,n_worse_mase,6.0,
-2a,HW-selected,short-clean,long-clean,2-12,n_worse_mape,6.0,
+2a,HW-selected,short-clean,long-clean,2-12,mase_ratio_median,1.128514,
+2a,HW-selected,short-clean,long-clean,2-12,mase_ratio_min,0.508932,
+2a,HW-selected,short-clean,long-clean,2-12,mase_ratio_max,1.94419,
+2a,HW-selected,short-clean,long-clean,2-12,mape_diff_median,0.097827,
+2a,HW-selected,short-clean,long-clean,2-12,mape_diff_min,-0.307123,
+2a,HW-selected,short-clean,long-clean,2-12,mape_diff_max,0.739195,
+2a,HW-selected,short-clean,long-clean,2-12,n_worse_mase,7.0,
+2a,HW-selected,short-clean,long-clean,2-12,n_worse_mape,7.0,
 2a,HW-selected,short-clean,long-clean,2-12,n_windows,11.0,
-2b,HW-selected,long-V2a,long-clean,2-12,mase_ratio_median,1.189762,
-2b,HW-selected,long-V2a,long-clean,2-12,mase_ratio_min,0.960239,
-2b,HW-selected,long-V2a,long-clean,2-12,mase_ratio_max,1.824643,
-2b,HW-selected,long-V2a,long-clean,2-12,mape_diff_median,0.158832,
-2b,HW-selected,long-V2a,long-clean,2-12,mape_diff_min,-0.030857,
-2b,HW-selected,long-V2a,long-clean,2-12,mape_diff_max,1.06204,
+2b,HW-selected,long-V2a,long-clean,2-12,mase_ratio_median,1.208071,
+2b,HW-selected,long-V2a,long-clean,2-12,mase_ratio_min,0.959866,
+2b,HW-selected,long-V2a,long-clean,2-12,mase_ratio_max,1.71246,
+2b,HW-selected,long-V2a,long-clean,2-12,mape_diff_median,0.167021,
+2b,HW-selected,long-V2a,long-clean,2-12,mape_diff_min,-0.031108,
+2b,HW-selected,long-V2a,long-clean,2-12,mape_diff_max,0.915842,
 2b,HW-selected,long-V2a,long-clean,2-12,n_worse_mase,10.0,
 2b,HW-selected,long-V2a,long-clean,2-12,n_worse_mape,10.0,
 2b,HW-selected,long-V2a,long-clean,2-12,n_windows,11.0,
-2c,HW-selected,short-V2a,short-clean,1-12,mase_ratio_median,1.558116,
-2c,HW-selected,short-V2a,short-clean,1-12,mase_ratio_min,0.98408,
-2c,HW-selected,short-V2a,short-clean,1-12,mase_ratio_max,3.520383,
-2c,HW-selected,short-V2a,short-clean,1-12,mape_diff_median,0.4771,
-2c,HW-selected,short-V2a,short-clean,1-12,mape_diff_min,-0.005291,
-2c,HW-selected,short-V2a,short-clean,1-12,mape_diff_max,1.256331,
+2c,HW-selected,short-V2a,short-clean,1-12,mase_ratio_median,1.539633,
+2c,HW-selected,short-V2a,short-clean,1-12,mase_ratio_min,0.964879,
+2c,HW-selected,short-V2a,short-clean,1-12,mase_ratio_max,4.525986,
+2c,HW-selected,short-V2a,short-clean,1-12,mape_diff_median,0.504507,
+2c,HW-selected,short-V2a,short-clean,1-12,mape_diff_min,-0.061361,
+2c,HW-selected,short-V2a,short-clean,1-12,mape_diff_max,1.11631,
 2c,HW-selected,short-V2a,short-clean,1-12,n_worse_mase,11.0,
-2c,HW-selected,short-V2a,short-clean,1-12,n_worse_mape,11.0,
+2c,HW-selected,short-V2a,short-clean,1-12,n_worse_mape,10.0,
 2c,HW-selected,short-V2a,short-clean,1-12,n_windows,12.0,
-2d,HW-selected,short-V2a,long-clean,2-12,mase_ratio_median,1.848309,
-2d,HW-selected,short-V2a,long-clean,2-12,mase_ratio_min,1.207813,
-2d,HW-selected,short-V2a,long-clean,2-12,mase_ratio_max,2.122369,
-2d,HW-selected,short-V2a,long-clean,2-12,mape_diff_median,0.566455,
-2d,HW-selected,short-V2a,long-clean,2-12,mape_diff_min,0.193294,
-2d,HW-selected,short-V2a,long-clean,2-12,mape_diff_max,1.287601,
+2d,HW-selected,short-V2a,long-clean,2-12,mase_ratio_median,1.945599,
+2d,HW-selected,short-V2a,long-clean,2-12,mase_ratio_min,1.177058,
+2d,HW-selected,short-V2a,long-clean,2-12,mase_ratio_max,2.30342,
+2d,HW-selected,short-V2a,long-clean,2-12,mape_diff_median,0.677834,
+2d,HW-selected,short-V2a,long-clean,2-12,mape_diff_min,0.174588,
+2d,HW-selected,short-V2a,long-clean,2-12,mape_diff_max,1.425175,
 2d,HW-selected,short-V2a,long-clean,2-12,n_worse_mase,11.0,
 2d,HW-selected,short-V2a,long-clean,2-12,n_worse_mape,11.0,
 2d,HW-selected,short-V2a,long-clean,2-12,n_windows,11.0,
-2e,HW-selected,short-V2a,short-clean,1-12,amplification_median,0.657849,
-2e,HW-selected,short-V2a,short-clean,1-12,amplification_min,-0.004787,
-2e,HW-selected,short-V2a,short-clean,1-12,amplification_max,1.286257,
-2e,HW-selected,short-V2a,short-clean,1-12,amplification_n_worse,11.0,
+2e,HW-selected,short-V2a,short-clean,1-12,amplification_median,0.673359,
+2e,HW-selected,short-V2a,short-clean,1-12,amplification_min,-0.081969,
+2e,HW-selected,short-V2a,short-clean,1-12,amplification_max,1.39915,
+2e,HW-selected,short-V2a,short-clean,1-12,amplification_n_worse,10.0,
 2e,HW-selected,short-V2a,short-clean,1-12,amplification_n_above_1,3.0,
 2e,HW-selected,short-V2a,short-clean,1-12,amplification_n_windows,12.0,
-2e,HW-selected,short-V2a,short-clean,1,amplification (one window),-0.004787,
-2e,HW-selected,short-V2a,short-clean,2,amplification (one window),0.256609,
-2e,HW-selected,short-V2a,short-clean,3,amplification (one window),1.177083,
-2e,HW-selected,short-V2a,short-clean,4,amplification (one window),0.376144,
-2e,HW-selected,short-V2a,short-clean,5,amplification (one window),0.697411,
-2e,HW-selected,short-V2a,short-clean,6,amplification (one window),0.382452,
-2e,HW-selected,short-V2a,short-clean,7,amplification (one window),0.884084,
-2e,HW-selected,short-V2a,short-clean,8,amplification (one window),1.286257,
-2e,HW-selected,short-V2a,short-clean,9,amplification (one window),0.618288,
-2e,HW-selected,short-V2a,short-clean,10,amplification (one window),0.435102,
-2e,HW-selected,short-V2a,short-clean,11,amplification (one window),0.965246,
-2e,HW-selected,short-V2a,short-clean,12,amplification (one window),1.090157,
-2f,HW-selected,short-V2a,short-clean,1-12,amplification_median,0.589566,
-2f,HW-selected,short-V2a,short-clean,1-12,amplification_min,-0.021049,
-2f,HW-selected,short-V2a,short-clean,1-12,amplification_max,1.38995,
+2e,HW-selected,short-V2a,short-clean,1,amplification (one window),-0.028784,
+2e,HW-selected,short-V2a,short-clean,2,amplification (one window),0.793463,
+2e,HW-selected,short-V2a,short-clean,3,amplification (one window),1.045895,
+2e,HW-selected,short-V2a,short-clean,4,amplification (one window),0.416988,
+2e,HW-selected,short-V2a,short-clean,5,amplification (one window),0.697695,
+2e,HW-selected,short-V2a,short-clean,6,amplification (one window),0.449749,
+2e,HW-selected,short-V2a,short-clean,7,amplification (one window),1.066362,
+2e,HW-selected,short-V2a,short-clean,8,amplification (one window),0.649024,
+2e,HW-selected,short-V2a,short-clean,9,amplification (one window),-0.081969,
+2e,HW-selected,short-V2a,short-clean,10,amplification (one window),0.404617,
+2e,HW-selected,short-V2a,short-clean,11,amplification (one window),0.880224,
+2e,HW-selected,short-V2a,short-clean,12,amplification (one window),1.39915,
+2f,HW-selected,short-V2a,short-clean,1-12,amplification_median,0.563633,
+2f,HW-selected,short-V2a,short-clean,1-12,amplification_min,-0.047362,
+2f,HW-selected,short-V2a,short-clean,1-12,amplification_max,1.422786,
 2f,HW-selected,short-V2a,short-clean,1-12,amplification_n_worse,11.0,
-2f,HW-selected,short-V2a,short-clean,1-12,amplification_n_above_1,4.0,
+2f,HW-selected,short-V2a,short-clean,1-12,amplification_n_above_1,3.0,
 2f,HW-selected,short-V2a,short-clean,1-12,amplification_n_windows,12.0,
-2f,HW-selected,short-V2a,short-clean,1,amplification (one window),-0.021049,
-2f,HW-selected,short-V2a,short-clean,2,amplification (one window),0.184258,
-2f,HW-selected,short-V2a,short-clean,3,amplification (one window),1.38995,
-2f,HW-selected,short-V2a,short-clean,4,amplification (one window),0.473583,
-2f,HW-selected,short-V2a,short-clean,5,amplification (one window),0.464219,
-2f,HW-selected,short-V2a,short-clean,6,amplification (one window),0.375731,
-2f,HW-selected,short-V2a,short-clean,7,amplification (one window),0.930574,
-2f,HW-selected,short-V2a,short-clean,8,amplification (one window),1.374934,
-2f,HW-selected,short-V2a,short-clean,9,amplification (one window),0.70555,
-2f,HW-selected,short-V2a,short-clean,10,amplification (one window),0.393165,
-2f,HW-selected,short-V2a,short-clean,11,amplification (one window),1.053032,
-2f,HW-selected,short-V2a,short-clean,12,amplification (one window),1.096387,
-2b,HW-selected,long-V2b,long-clean,2-12,mase_ratio_median,1.601344,
-2b,HW-selected,long-V2b,long-clean,2-12,mase_ratio_min,0.989886,
-2b,HW-selected,long-V2b,long-clean,2-12,mase_ratio_max,1.990894,
-2b,HW-selected,long-V2b,long-clean,2-12,mape_diff_median,0.529599,
-2b,HW-selected,long-V2b,long-clean,2-12,mape_diff_min,-0.01905,
-2b,HW-selected,long-V2b,long-clean,2-12,mape_diff_max,0.80627,
+2f,HW-selected,short-V2a,short-clean,1,amplification (one window),-0.047362,
+2f,HW-selected,short-V2a,short-clean,2,amplification (one window),0.606225,
+2f,HW-selected,short-V2a,short-clean,3,amplification (one window),1.224259,
+2f,HW-selected,short-V2a,short-clean,4,amplification (one window),0.521041,
+2f,HW-selected,short-V2a,short-clean,5,amplification (one window),0.468112,
+2f,HW-selected,short-V2a,short-clean,6,amplification (one window),0.406958,
+2f,HW-selected,short-V2a,short-clean,7,amplification (one window),1.129869,
+2f,HW-selected,short-V2a,short-clean,8,amplification (one window),0.683489,
+2f,HW-selected,short-V2a,short-clean,9,amplification (one window),0.022266,
+2f,HW-selected,short-V2a,short-clean,10,amplification (one window),0.355006,
+2f,HW-selected,short-V2a,short-clean,11,amplification (one window),0.963173,
+2f,HW-selected,short-V2a,short-clean,12,amplification (one window),1.422786,
+2b,HW-selected,long-V2b,long-clean,2-12,mase_ratio_median,1.561207,
+2b,HW-selected,long-V2b,long-clean,2-12,mase_ratio_min,0.982324,
+2b,HW-selected,long-V2b,long-clean,2-12,mase_ratio_max,1.922552,
+2b,HW-selected,long-V2b,long-clean,2-12,mape_diff_median,0.470567,
+2b,HW-selected,long-V2b,long-clean,2-12,mape_diff_min,-0.025245,
+2b,HW-selected,long-V2b,long-clean,2-12,mape_diff_max,0.710182,
 2b,HW-selected,long-V2b,long-clean,2-12,n_worse_mase,10.0,
 2b,HW-selected,long-V2b,long-clean,2-12,n_worse_mape,10.0,
 2b,HW-selected,long-V2b,long-clean,2-12,n_windows,11.0,
-2c,HW-selected,short-V2b,short-clean,1-12,mase_ratio_median,1.800212,
-2c,HW-selected,short-V2b,short-clean,1-12,mase_ratio_min,1.089227,
-2c,HW-selected,short-V2b,short-clean,1-12,mase_ratio_max,5.672865,
-2c,HW-selected,short-V2b,short-clean,1-12,mape_diff_median,0.726877,
-2c,HW-selected,short-V2b,short-clean,1-12,mape_diff_min,0.162314,
-2c,HW-selected,short-V2b,short-clean,1-12,mape_diff_max,1.523999,
+2c,HW-selected,short-V2b,short-clean,1-12,mase_ratio_median,1.752459,
+2c,HW-selected,short-V2b,short-clean,1-12,mase_ratio_min,1.048419,
+2c,HW-selected,short-V2b,short-clean,1-12,mase_ratio_max,6.157648,
+2c,HW-selected,short-V2b,short-clean,1-12,mape_diff_median,0.660115,
+2c,HW-selected,short-V2b,short-clean,1-12,mape_diff_min,0.076462,
+2c,HW-selected,short-V2b,short-clean,1-12,mape_diff_max,1.560873,
 2c,HW-selected,short-V2b,short-clean,1-12,n_worse_mase,12.0,
 2c,HW-selected,short-V2b,short-clean,1-12,n_worse_mape,12.0,
 2c,HW-selected,short-V2b,short-clean,1-12,n_windows,12.0,
-2d,HW-selected,short-V2b,long-clean,2-12,mase_ratio_median,1.93468,
-2d,HW-selected,short-V2b,long-clean,2-12,mase_ratio_min,1.118194,
-2d,HW-selected,short-V2b,long-clean,2-12,mase_ratio_max,3.111225,
-2d,HW-selected,short-V2b,long-clean,2-12,mape_diff_median,0.82795,
-2d,HW-selected,short-V2b,long-clean,2-12,mape_diff_min,0.090241,
-2d,HW-selected,short-V2b,long-clean,2-12,mape_diff_max,1.241482,
+2d,HW-selected,short-V2b,long-clean,2-12,mase_ratio_median,1.907249,
+2d,HW-selected,short-V2b,long-clean,2-12,mase_ratio_min,1.117981,
+2d,HW-selected,short-V2b,long-clean,2-12,mase_ratio_max,3.133825,
+2d,HW-selected,short-V2b,long-clean,2-12,mape_diff_median,0.838362,
+2d,HW-selected,short-V2b,long-clean,2-12,mape_diff_min,0.090069,
+2d,HW-selected,short-V2b,long-clean,2-12,mape_diff_max,1.255408,
 2d,HW-selected,short-V2b,long-clean,2-12,n_worse_mase,11.0,
 2d,HW-selected,short-V2b,long-clean,2-12,n_worse_mape,11.0,
 2d,HW-selected,short-V2b,long-clean,2-12,n_windows,11.0,
-2e,HW-selected,short-V2b,short-clean,1-12,amplification_median,0.579425,
-2e,HW-selected,short-V2b,short-clean,1-12,amplification_min,0.12516,
-2e,HW-selected,short-V2b,short-clean,1-12,amplification_max,1.114742,
+2e,HW-selected,short-V2b,short-clean,1-12,amplification_median,0.585359,
+2e,HW-selected,short-V2b,short-clean,1-12,amplification_min,0.067132,
+2e,HW-selected,short-V2b,short-clean,1-12,amplification_max,1.141713,
 2e,HW-selected,short-V2b,short-clean,1-12,amplification_n_worse,12.0,
-2e,HW-selected,short-V2b,short-clean,1-12,amplification_n_above_1,2.0,
+2e,HW-selected,short-V2b,short-clean,1-12,amplification_n_above_1,1.0,
 2e,HW-selected,short-V2b,short-clean,1-12,amplification_n_windows,12.0,
-2e,HW-selected,short-V2b,short-clean,1,amplification (one window),0.12516,
-2e,HW-selected,short-V2b,short-clean,2,amplification (one window),0.451256,
-2e,HW-selected,short-V2b,short-clean,3,amplification (one window),1.056237,
-2e,HW-selected,short-V2b,short-clean,4,amplification (one window),0.692058,
-2e,HW-selected,short-V2b,short-clean,5,amplification (one window),0.475691,
-2e,HW-selected,short-V2b,short-clean,6,amplification (one window),0.520136,
-2e,HW-selected,short-V2b,short-clean,7,amplification (one window),0.22517,
-2e,HW-selected,short-V2b,short-clean,8,amplification (one window),0.878206,
-2e,HW-selected,short-V2b,short-clean,9,amplification (one window),0.664077,
-2e,HW-selected,short-V2b,short-clean,10,amplification (one window),0.638715,
-2e,HW-selected,short-V2b,short-clean,11,amplification (one window),0.495558,
-2e,HW-selected,short-V2b,short-clean,12,amplification (one window),1.114742,
-2f,HW-selected,short-V2b,short-clean,1-12,amplification_median,0.638378,
-2f,HW-selected,short-V2b,short-clean,1-12,amplification_min,0.101143,
-2f,HW-selected,short-V2b,short-clean,1-12,amplification_max,1.184179,
+2e,HW-selected,short-V2b,short-clean,1,amplification (one window),0.072049,
+2e,HW-selected,short-V2b,short-clean,2,amplification (one window),0.730323,
+2e,HW-selected,short-V2b,short-clean,3,amplification (one window),0.726427,
+2e,HW-selected,short-V2b,short-clean,4,amplification (one window),0.64058,
+2e,HW-selected,short-V2b,short-clean,5,amplification (one window),0.530138,
+2e,HW-selected,short-V2b,short-clean,6,amplification (one window),0.520384,
+2e,HW-selected,short-V2b,short-clean,7,amplification (one window),0.224368,
+2e,HW-selected,short-V2b,short-clean,8,amplification (one window),0.672089,
+2e,HW-selected,short-V2b,short-clean,9,amplification (one window),0.067132,
+2e,HW-selected,short-V2b,short-clean,10,amplification (one window),0.705018,
+2e,HW-selected,short-V2b,short-clean,11,amplification (one window),0.513077,
+2e,HW-selected,short-V2b,short-clean,12,amplification (one window),1.141713,
+2f,HW-selected,short-V2b,short-clean,1-12,amplification_median,0.626155,
+2f,HW-selected,short-V2b,short-clean,1-12,amplification_min,0.055981,
+2f,HW-selected,short-V2b,short-clean,1-12,amplification_max,1.212404,
 2f,HW-selected,short-V2b,short-clean,1-12,amplification_n_worse,12.0,
 2f,HW-selected,short-V2b,short-clean,1-12,amplification_n_above_1,1.0,
 2f,HW-selected,short-V2b,short-clean,1-12,amplification_n_windows,12.0,
-2f,HW-selected,short-V2b,short-clean,1,amplification (one window),0.101143,
-2f,HW-selected,short-V2b,short-clean,2,amplification (one window),0.417313,
-2f,HW-selected,short-V2b,short-clean,3,amplification (one window),0.981154,
-2f,HW-selected,short-V2b,short-clean,4,amplification (one window),0.658059,
-2f,HW-selected,short-V2b,short-clean,5,amplification (one window),0.736717,
-2f,HW-selected,short-V2b,short-clean,6,amplification (one window),0.270978,
-2f,HW-selected,short-V2b,short-clean,7,amplification (one window),0.35073,
-2f,HW-selected,short-V2b,short-clean,8,amplification (one window),0.68848,
-2f,HW-selected,short-V2b,short-clean,9,amplification (one window),0.618697,
-2f,HW-selected,short-V2b,short-clean,10,amplification (one window),0.58044,
-2f,HW-selected,short-V2b,short-clean,11,amplification (one window),0.802469,
-2f,HW-selected,short-V2b,short-clean,12,amplification (one window),1.184179,
+2f,HW-selected,short-V2b,short-clean,1,amplification (one window),0.055981,
+2f,HW-selected,short-V2b,short-clean,2,amplification (one window),0.675763,
+2f,HW-selected,short-V2b,short-clean,3,amplification (one window),0.659203,
+2f,HW-selected,short-V2b,short-clean,4,amplification (one window),0.602981,
+2f,HW-selected,short-V2b,short-clean,5,amplification (one window),0.833969,
+2f,HW-selected,short-V2b,short-clean,6,amplification (one window),0.271105,
+2f,HW-selected,short-V2b,short-clean,7,amplification (one window),0.352162,
+2f,HW-selected,short-V2b,short-clean,8,amplification (one window),0.520365,
+2f,HW-selected,short-V2b,short-clean,9,amplification (one window),0.09496,
+2f,HW-selected,short-V2b,short-clean,10,amplification (one window),0.649329,
+2f,HW-selected,short-V2b,short-clean,11,amplification (one window),0.821046,
+2f,HW-selected,short-V2b,short-clean,12,amplification (one window),1.212404,
 2a,Prophet,short-clean,long-clean,2-12,mase_ratio_median,0.974933,
 2a,Prophet,short-clean,long-clean,2-12,mase_ratio_min,0.728907,
 2a,Prophet,short-clean,long-clean,2-12,mase_ratio_max,1.238009,
@@ -725,54 +725,54 @@ step,model,condition,reference,windows,statistic,value,verdict
 3 band,SARIMA,short-V2b,clean values,1-12,n_outside_band,0.0,inside band with margin
 3 band,SARIMA,short-V2b,clean values,1-12,share_outside_band_pct,0.0,inside band with margin
 3 band,SARIMA,short-V2b,clean values,1-12,band_margin_points,5.413164,inside band with margin
-3 band,HW-selected,long-clean,clean values,1-12,p50_abs_pct,0.647614,inside band with margin
-3 band,HW-selected,long-clean,clean values,1-12,p90_abs_pct,1.897845,inside band with margin
-3 band,HW-selected,long-clean,clean values,1-12,p95_abs_pct,2.232005,inside band with margin
-3 band,HW-selected,long-clean,clean values,1-12,max_abs_pct,4.743641,inside band with margin
-3 band,HW-selected,long-clean,clean values,1-12,half_width80_pct,1.002884,inside band with margin
+3 band,HW-selected,long-clean,clean values,1-12,p50_abs_pct,0.625273,inside band with margin
+3 band,HW-selected,long-clean,clean values,1-12,p90_abs_pct,1.898261,inside band with margin
+3 band,HW-selected,long-clean,clean values,1-12,p95_abs_pct,2.231821,inside band with margin
+3 band,HW-selected,long-clean,clean values,1-12,max_abs_pct,4.746471,inside band with margin
+3 band,HW-selected,long-clean,clean values,1-12,half_width80_pct,0.997986,inside band with margin
 3 band,HW-selected,long-clean,clean values,1-12,n_outside_band,0.0,inside band with margin
 3 band,HW-selected,long-clean,clean values,1-12,share_outside_band_pct,0.0,inside band with margin
-3 band,HW-selected,long-clean,clean values,1-12,band_margin_points,7.767995,inside band with margin
-3 band,HW-selected,long-V2a,clean values,1-12,p50_abs_pct,0.920498,inside band with margin
-3 band,HW-selected,long-V2a,clean values,1-12,p90_abs_pct,2.416398,inside band with margin
-3 band,HW-selected,long-V2a,clean values,1-12,p95_abs_pct,2.92536,inside band with margin
-3 band,HW-selected,long-V2a,clean values,1-12,max_abs_pct,5.339702,inside band with margin
-3 band,HW-selected,long-V2a,clean values,1-12,half_width80_pct,1.685432,inside band with margin
+3 band,HW-selected,long-clean,clean values,1-12,band_margin_points,7.768179,inside band with margin
+3 band,HW-selected,long-V2a,clean values,1-12,p50_abs_pct,0.91971,inside band with margin
+3 band,HW-selected,long-V2a,clean values,1-12,p90_abs_pct,2.391495,inside band with margin
+3 band,HW-selected,long-V2a,clean values,1-12,p95_abs_pct,2.736743,inside band with margin
+3 band,HW-selected,long-V2a,clean values,1-12,max_abs_pct,5.339968,inside band with margin
+3 band,HW-selected,long-V2a,clean values,1-12,half_width80_pct,1.682179,inside band with margin
 3 band,HW-selected,long-V2a,clean values,1-12,n_outside_band,0.0,inside band with margin
 3 band,HW-selected,long-V2a,clean values,1-12,share_outside_band_pct,0.0,inside band with margin
-3 band,HW-selected,long-V2a,clean values,1-12,band_margin_points,7.07464,inside band with margin
-3 band,HW-selected,long-V2b,clean values,1-12,p50_abs_pct,1.213134,inside band with margin
-3 band,HW-selected,long-V2b,clean values,1-12,p90_abs_pct,2.785067,inside band with margin
-3 band,HW-selected,long-V2b,clean values,1-12,p95_abs_pct,3.20418,inside band with margin
-3 band,HW-selected,long-V2b,clean values,1-12,max_abs_pct,4.367519,inside band with margin
-3 band,HW-selected,long-V2b,clean values,1-12,half_width80_pct,1.95239,inside band with margin
+3 band,HW-selected,long-V2a,clean values,1-12,band_margin_points,7.263257,inside band with margin
+3 band,HW-selected,long-V2b,clean values,1-12,p50_abs_pct,1.126744,inside band with margin
+3 band,HW-selected,long-V2b,clean values,1-12,p90_abs_pct,2.61118,inside band with margin
+3 band,HW-selected,long-V2b,clean values,1-12,p95_abs_pct,3.050764,inside band with margin
+3 band,HW-selected,long-V2b,clean values,1-12,max_abs_pct,4.368578,inside band with margin
+3 band,HW-selected,long-V2b,clean values,1-12,half_width80_pct,1.951143,inside band with margin
 3 band,HW-selected,long-V2b,clean values,1-12,n_outside_band,0.0,inside band with margin
 3 band,HW-selected,long-V2b,clean values,1-12,share_outside_band_pct,0.0,inside band with margin
-3 band,HW-selected,long-V2b,clean values,1-12,band_margin_points,6.79582,inside band with margin
-3 band,HW-selected,short-clean,clean values,1-12,p50_abs_pct,0.641568,inside band with margin
-3 band,HW-selected,short-clean,clean values,1-12,p90_abs_pct,2.00304,inside band with margin
-3 band,HW-selected,short-clean,clean values,1-12,p95_abs_pct,2.733351,inside band with margin
-3 band,HW-selected,short-clean,clean values,1-12,max_abs_pct,4.743641,inside band with margin
-3 band,HW-selected,short-clean,clean values,1-12,half_width80_pct,0.720654,inside band with margin
+3 band,HW-selected,long-V2b,clean values,1-12,band_margin_points,6.949236,inside band with margin
+3 band,HW-selected,short-clean,clean values,1-12,p50_abs_pct,0.64883,inside band with margin
+3 band,HW-selected,short-clean,clean values,1-12,p90_abs_pct,2.121613,inside band with margin
+3 band,HW-selected,short-clean,clean values,1-12,p95_abs_pct,2.873784,inside band with margin
+3 band,HW-selected,short-clean,clean values,1-12,max_abs_pct,6.023699,inside band with margin
+3 band,HW-selected,short-clean,clean values,1-12,half_width80_pct,0.721638,inside band with margin
 3 band,HW-selected,short-clean,clean values,1-12,n_outside_band,0.0,inside band with margin
 3 band,HW-selected,short-clean,clean values,1-12,share_outside_band_pct,0.0,inside band with margin
-3 band,HW-selected,short-clean,clean values,1-12,band_margin_points,7.266649,inside band with margin
-3 band,HW-selected,short-V2a,clean values,1-12,p50_abs_pct,1.181337,inside band with margin
-3 band,HW-selected,short-V2a,clean values,1-12,p90_abs_pct,3.033558,inside band with margin
-3 band,HW-selected,short-V2a,clean values,1-12,p95_abs_pct,3.622393,inside band with margin
-3 band,HW-selected,short-V2a,clean values,1-12,max_abs_pct,5.550436,inside band with margin
-3 band,HW-selected,short-V2a,clean values,1-12,half_width80_pct,1.369797,inside band with margin
+3 band,HW-selected,short-clean,clean values,1-12,band_margin_points,7.126216,inside band with margin
+3 band,HW-selected,short-V2a,clean values,1-12,p50_abs_pct,1.181417,inside band with margin
+3 band,HW-selected,short-V2a,clean values,1-12,p90_abs_pct,3.052632,inside band with margin
+3 band,HW-selected,short-V2a,clean values,1-12,p95_abs_pct,3.813221,inside band with margin
+3 band,HW-selected,short-V2a,clean values,1-12,max_abs_pct,5.551318,inside band with margin
+3 band,HW-selected,short-V2a,clean values,1-12,half_width80_pct,1.357319,inside band with margin
 3 band,HW-selected,short-V2a,clean values,1-12,n_outside_band,0.0,inside band with margin
 3 band,HW-selected,short-V2a,clean values,1-12,share_outside_band_pct,0.0,inside band with margin
-3 band,HW-selected,short-V2a,clean values,1-12,band_margin_points,6.377607,inside band with margin
-3 band,HW-selected,short-V2b,clean values,1-12,p50_abs_pct,1.311533,inside band with margin
-3 band,HW-selected,short-V2b,clean values,1-12,p90_abs_pct,3.529412,inside band with margin
-3 band,HW-selected,short-V2b,clean values,1-12,p95_abs_pct,4.112713,inside band with margin
-3 band,HW-selected,short-V2b,clean values,1-12,max_abs_pct,5.027719,inside band with margin
-3 band,HW-selected,short-V2b,clean values,1-12,half_width80_pct,1.637582,inside band with margin
+3 band,HW-selected,short-V2a,clean values,1-12,band_margin_points,6.186779,inside band with margin
+3 band,HW-selected,short-V2b,clean values,1-12,p50_abs_pct,1.30756,inside band with margin
+3 band,HW-selected,short-V2b,clean values,1-12,p90_abs_pct,3.323823,inside band with margin
+3 band,HW-selected,short-V2b,clean values,1-12,p95_abs_pct,3.996926,inside band with margin
+3 band,HW-selected,short-V2b,clean values,1-12,max_abs_pct,5.028213,inside band with margin
+3 band,HW-selected,short-V2b,clean values,1-12,half_width80_pct,1.613787,inside band with margin
 3 band,HW-selected,short-V2b,clean values,1-12,n_outside_band,0.0,inside band with margin
 3 band,HW-selected,short-V2b,clean values,1-12,share_outside_band_pct,0.0,inside band with margin
-3 band,HW-selected,short-V2b,clean values,1-12,band_margin_points,5.887287,inside band with margin
+3 band,HW-selected,short-V2b,clean values,1-12,band_margin_points,6.003074,inside band with margin
 3 band,Prophet,long-clean,clean values,1-12,p50_abs_pct,2.018019,inside band
 3 band,Prophet,long-clean,clean values,1-12,p90_abs_pct,4.973026,inside band
 3 band,Prophet,long-clean,clean values,1-12,p95_abs_pct,6.188523,inside band
