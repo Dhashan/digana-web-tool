@@ -137,15 +137,25 @@ def log_scale_aicc(res, n, d, D):
     return float(res.aicc) - 2 * (n - d - D * M) * np.log(SARIMA_SCALE)
 
 
-def fit_sarima(y_log, order, seasonal, trend):
-    model = SARIMAX(y_log, order=order, seasonal_order=seasonal, trend=trend,
+def fit_sarima(y_log, order, seasonal, trend, exog=None):
+    model = SARIMAX(y_log, exog=exog, order=order, seasonal_order=seasonal, trend=trend,
                     enforce_stationarity=True, enforce_invertibility=True)
     return model.fit(disp=False, maxiter=SARIMA_MAXITER, cov_type="none")
 
 
-def sarima(train, d, D, h=1, levels=LEVELS):
-    """SARIMA on log(train) with fixed d and D; the other orders and the constant are chosen by AICc."""
+def sarima(train, d, D, h=1, levels=LEVELS, exog=None):
+    """SARIMA on log(train) with fixed d and D; the other orders and the constant are chosen by AICc.
+
+    exog: an optional Series covering the training and forecast months. The model is then a
+    regression on it with SARIMA errors (protocol 13.3).
+    """
     y = check_train(train)
+    past = future = None
+    if exog is not None:
+        missing = y.index.union(future_index(y, h)).difference(exog.index)
+        if len(missing):
+            raise ValueError(f"exog doesn't cover {len(missing)} of the training and forecast months")
+        past, future = exog.loc[y.index].astype(float), exog.loc[future_index(y, h)].astype(float)
     work, centre = to_working_scale(np.log(y), d, D)
     events, best = [], None
     for spec in sarima_grid(d, D):
@@ -153,7 +163,7 @@ def sarima(train, d, D, h=1, levels=LEVELS):
         with warnings.catch_warnings():
             warnings.simplefilter("ignore")          # convergence is read from mle_retvals and logged below
             try:
-                res = fit_sarima(work, *spec)
+                res = fit_sarima(work, *spec, exog=past)
                 converged, root, aicc = bool(res.mle_retvals["converged"]), smallest_root(res), log_scale_aicc(res, len(y), d, D)
             except Exception as error:               # any failed fit is logged and dropped
                 events.append(("failure", f"{label}: {type(error).__name__}: {error}"))
@@ -170,7 +180,7 @@ def sarima(train, d, D, h=1, levels=LEVELS):
         return fall_back("SARIMA", y, h, levels, events, "no usable model in the order search")
     aicc, label, res = best
     try:
-        prediction = res.get_forecast(h)
+        prediction = res.get_forecast(h, exog=future)
         log_mean = np.asarray(prediction.predicted_mean) / SARIMA_SCALE + centre
         bounds = {lv: tuple(np.exp(np.asarray(prediction.conf_int(alpha=1 - lv)) / SARIMA_SCALE + centre).T) for lv in levels}
         table = forecast_table(future_index(y, h), np.exp(log_mean), bounds)

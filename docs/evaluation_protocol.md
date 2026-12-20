@@ -1,8 +1,8 @@
-# Forecast evaluation protocol (RO1 / RQ1) – versions 1.0 and 1.1
+# Forecast evaluation protocol (RO1 / RQ1) – versions 1.0, 1.1 and 1.2
 
-> Master copy: the Evaluation protocol tab of the Experiment Log (Google Sheets). Locked v1.0 and v1.1 on 19 Dec 2026, before any model was fitted.
+> Master copy: the Evaluation protocol tab of the Experiment Log (Google Sheets). Locked v1.0 and v1.1 on 19 Dec 2026, before any model was fitted. Locked v1.2 on 21 Dec 2026 (see section 11 for what had already been run).
 >
-> This file is an exact transcription of that tab (exported 20 Dec 2026). Only Markdown formatting was added; the wording is unchanged.
+> This file is an exact transcription of that tab (sections 1–12 exported 20 Dec 2026; section 13 added 21 Dec 2026). Only Markdown formatting was added; the wording is unchanged.
 
 Written and locked on 19 Dec 2026, before any forecasting model was fitted. No setting below may be changed after seeing test results. Any change needs a new version (1.1, …) with the date and reason recorded in section 11, and results under both versions must be reported. SIMULATED DATA.
 
@@ -84,6 +84,7 @@ Each entry is: **ID Item.** Pre-registered setting.
 |---|---|---|
 | v1.0 | 19 Dec 2026 | Protocol written and locked before any model was fitted. |
 | v1.1 | 19 Dec 2026 | Section 12 added (RQ4 experiment on the reference series), after the data versions were built (notebook 09 @ a9886f0) and before any model was fitted on them. Sections 1–11 unchanged. |
+| v1.2 | 21 Dec 2026 | Section 13 added (festival regressor ablation), after RUN-014 and RUN-015 and before any SARIMA-festival or Prophet-May–June model was fitted. The Prophet comparison in 13.2 uses RUN-014 forecasts whose results were already reported (stated in 13.2). Sections 1–12 unchanged. |
 
 ## 12. RQ4 experiment (v1.1)
 
@@ -97,3 +98,14 @@ Each entry is: **ID Item.** Pre-registered setting.
 - **12.8 Main result for RQ4.** The median MASE ratio of short-rounded (V4a, V4b) vs long-clean, per model, with its range over windows. This is the expected accuracy cost of monthly, rounded, 3-year records like Digana's, relative to long, exact records.
 - **12.9 Outputs.** results/tables/metrics_rq4_windows.csv (window × condition × model × metric) and metrics_rq4_summary.csv; each run logged in the Runs tab with protocol version 1.1.
 - **12.10 Fixed now.** Rounding schemes, windows, split, conditions, models, MASE denominator and summary statistics above may not change after results are seen; any change = v1.2 with the reason.
+
+## 13. Festival regressor ablation (v1.2)
+
+- **13.1 Question.** Does adding the section 8.2 festival regressor (1 in April and December, 0 otherwise; interview theme T6) lower the one-step MASE of Prophet and SARIMA on the Digana data? Sections 1–10 apply unless stated here. The RQ1 ranking and the default model (sections 9.1 and 9.5) don't change, whatever the result.
+- **13.2 Prophet.** Prophet (with the regressor, 8.2) against Prophet-no-regressor (8.3), both from the saved forecasts of RUN-014 (commit 7894fff), all 24 products, no refitting. Section 8.2 doesn't state the regressor's prior scale; RUN-014 used Prophet's default, 10. This comparison is not blind: RUN-014 had already reported both medians and the number of products improved (22 of 24) before this section was written. It is therefore confirmatory in form only, and will be reported as such.
+- **13.3 SARIMA.** SARIMA-festival = regression with SARIMA errors: the same log scale, order grid, constant, AICc selection, fallback and recommended (d, D) as section 6, plus the festival dummy as an exogenous variable. Compared with the saved primary SARIMA forecasts of RUN-014. Same rolling origins as RQ1 (sections 2.1–2.3). Fitted only for products where the dummy is identifiable, that is, where the dummy after the product's own differencing (d, D) over the first 24 months is neither all zeros nor constant. With D = 1 the dummy is the same every year, so seasonal differencing removes it completely. Checked before any fitting: 1 of 24 products is identifiable (Sterilised Milk Flavoured 250 ml, d = 0, D = 0). The other 23 are recorded as “not identifiable under seasonal differencing”, which is itself a result.
+- **13.4 Metrics.** Primary: the MASE ratio (with ÷ without) per product at h = 1, then the median over products and the number of products improved (ratio < 1). Secondary: the same at h = 3; the mean scaled error (as in 3.4) in the festival target months (April and December 2025) and in the other ten months, at h = 1; and the pooled 80% coverage.
+- **13.5 Decision rule (fixed now).** The regressor “helps” a model if all three hold at h = 1: the median MASE ratio is below 1; at least 16 of the products tested improve; and a two-sided paired Wilcoxon signed-rank test on the per-product MASE values gives p < 0.05. Otherwise: “no evidence it helps”. If fewer than 6 products are identifiable for SARIMA, its result is descriptive only, with no test and no verdict. Secondary metrics don't change the verdict.
+- **13.6 Secondary sensitivity (descriptive, no decision).** Prophet-May–June: the same Prophet settings with one festival dummy that is 1 in April, May, June and December (the interview Dansal claim, which RUN-008 found weak). Fitted for all 24 products at the same rolling origins, compared with Prophet (8.2) using the metrics in 13.4. No test.
+- **13.7 Cautions.** The data is simulated, so a festival effect may be there by construction. At monthly resolution the festival months are the same every year, so the dummy can't be separated from ordinary April and December seasonality: a gain for Prophet may only show that three Fourier terms are too smooth for sharp single-month peaks. There are only 2 festival test months per product. A “no evidence” or “not identifiable” result is consistent with the seasonal terms already capturing festivals that fall in fixed months; it doesn't show that the festivals don't matter.
+- **13.8 Outputs.** results/tables/ablation_festival.csv, ablation_festival_summary.csv and fit_log_ablation.csv; results/figures/fig_ablation_festival.png; docs/festival_ablation.md; notebook 14. The run is logged in the Runs tab with protocol version 1.2.

@@ -137,6 +137,48 @@ def test_sarima_drops_models_on_the_unit_circle(train, monkeypatch):
     assert [kind for kind, _ in f.info["warnings"]].count("non-stationary or non-invertible") == 2
 
 
+def test_sarima_exog_none_changes_nothing(train, monkeypatch):
+    monkeypatch.setattr(models, "sarima_grid", small_grid)
+    before, after = models.sarima(train, 0, 1, h=3), models.sarima(train, 0, 1, h=3, exog=None)
+    pd.testing.assert_frame_equal(before.table, after.table)
+    assert before.info["choice"] == after.info["choice"] and before.info["aicc"] == after.info["aicc"]
+
+
+def festival_dummy(index):
+    return pd.Series(index.month.isin([4, 12]).astype(float), index=index, name="festival")
+
+
+def test_sarima_exog_finds_a_known_effect(monkeypatch):
+    """White noise on the log scale with +0.30 in April and December: the dummy must be estimated and used in the forecast."""
+    index = pd.date_range("2020-01-01", periods=48, freq="MS")
+    dummy = festival_dummy(index)
+    y = pd.Series(np.exp(6 + 0.30 * dummy + np.random.default_rng(5).normal(0, 0.02, 48)), index=index)
+    train = y.iloc[:39]                                                # to March: the next month is April
+    grid = [((0, 0, 0), (0, 0, 0, 12), "c")]
+    monkeypatch.setattr(models, "sarima_grid", lambda d, D: grid)
+    work, _ = models.to_working_scale(np.log(train), 0, 0)
+    fit = models.fit_sarima(work, *grid[0], exog=dummy.loc[train.index])
+    assert fit.params["festival"] / models.SARIMA_SCALE == pytest.approx(0.30, abs=0.03)
+    with_dummy, without = models.sarima(train, 0, 0, exog=dummy), models.sarima(train, 0, 0)
+    assert with_dummy.info["aicc"] < without.info["aicc"]
+    assert with_dummy.table["point"].iloc[0] == pytest.approx(np.exp(6.30), rel=0.03)
+    assert without.table["point"].iloc[0] < np.exp(6.15)
+
+
+def test_sarima_exog_must_cover_the_forecast_months(train):
+    with pytest.raises(ValueError, match="cover"):
+        models.sarima(train, 0, 0, h=2, exog=festival_dummy(train.index))
+
+
+def test_sarima_exog_failure_falls_back(train, monkeypatch):
+    def fail(*args, **kwargs):
+        raise RuntimeError("forced failure")
+
+    monkeypatch.setattr(models, "fit_sarima", fail)
+    index = train.index.append(models.future_index(train, 1))
+    assert models.sarima(train, 0, 0, exog=festival_dummy(index)).info["fallback"] is True
+
+
 # ---------------------------------------------------------------- every model
 
 @pytest.fixture(scope="module")
