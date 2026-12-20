@@ -1,0 +1,1057 @@
+product,section,focus,model,horizon,scoring,n,mae,rmse,mape,mase,coverage80_pct,width80_pct,coverage95_pct,width95_pct,n_fallback,best_model
+Set Yoghurt Plain 80 g,Yoghurt,True,seasonal naive,1,all months,12,28507.75,42525.40938,3.387761,1.109362,83.333333,10.56605,83.333333,16.159378,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,HW-selected,1,all months,12,29461.391887,41103.736568,3.521922,1.142058,66.666667,5.981214,66.666667,9.147477,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,SARIMA,1,all months,12,32994.686708,53082.42954,3.898295,1.277371,66.666667,8.578019,75.0,13.126997,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,Prophet,1,all months,12,25824.73646,34114.59306,3.072295,0.997497,75.0,6.886063,83.333333,10.493977,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,HW-additive,1,all months,12,29461.391887,41103.736568,3.521922,1.142058,66.666667,5.981214,66.666667,9.147477,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,HW-multiplicative,1,all months,12,29640.449121,40981.835954,3.542628,1.148494,66.666667,6.633577,66.666667,10.046052,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,SARIMA-alt,1,all months,12,27294.429101,35357.240376,3.172199,1.0447,75.0,10.33578,91.666667,15.816981,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,Prophet-no-regressor,1,all months,12,27912.271778,35121.661282,3.284998,1.064326,75.0,9.140924,91.666667,13.930625,0,Prophet
+UHT Milk Full Cream 450 ml,UHT Milk,True,seasonal naive,1,all months,12,12279.0,16467.88175,7.760733,1.087335,75.0,24.160704,91.666667,36.950609,0,HW-selected
+UHT Milk Full Cream 450 ml,UHT Milk,True,HW-selected,1,all months,12,8116.778224,10148.454353,5.076994,0.720164,75.0,8.93142,83.333333,13.557217,0,HW-selected
+UHT Milk Full Cream 450 ml,UHT Milk,True,SARIMA,1,all months,12,8996.43318,11451.332032,5.699355,0.797408,66.666667,13.421449,83.333333,20.550418,0,HW-selected
+UHT Milk Full Cream 450 ml,UHT Milk,True,Prophet,1,all months,12,9279.911059,10742.717657,5.748507,0.81647,41.666667,9.352285,75.0,14.255595,0,HW-selected
+UHT Milk Full Cream 450 ml,UHT Milk,True,HW-additive,1,all months,12,7297.558697,9110.110467,4.638599,0.643702,83.333333,8.231756,83.333333,12.589384,0,HW-selected
+UHT Milk Full Cream 450 ml,UHT Milk,True,HW-multiplicative,1,all months,12,8114.240652,10200.854517,5.135212,0.720732,66.666667,9.331221,83.333333,14.131429,0,HW-selected
+UHT Milk Full Cream 450 ml,UHT Milk,True,Prophet-no-regressor,1,all months,12,13618.264007,15624.861472,8.609593,1.184505,41.666667,14.939483,75.0,22.76545,0,HW-selected
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,seasonal naive,1,all months,12,13705.666667,21409.392744,31.317447,0.887077,75.0,159.928229,83.333333,244.589119,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,HW-selected,1,all months,12,17150.727214,22015.997752,38.550805,1.099415,58.333333,72.086823,83.333333,109.628609,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,SARIMA,1,all months,12,21438.959391,24563.590538,47.463564,1.349478,50.0,100.760547,91.666667,169.022354,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,Prophet,1,all months,12,17073.242165,20533.072294,44.362181,1.082992,50.0,90.999979,66.666667,138.65958,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,HW-additive,1,all months,12,15803.054209,20607.951924,36.412173,1.007741,66.666667,86.77117,83.333333,132.705052,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,HW-multiplicative,1,all months,12,17322.05797,22063.611021,38.689416,1.108748,66.666667,82.819912,83.333333,125.424498,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,Prophet-no-regressor,1,all months,12,18120.603942,21152.139616,48.761115,1.153117,50.0,97.595936,83.333333,148.707373,0,seasonal naive
+Processed Cheese 100 g,Processed Cheese,True,seasonal naive,1,all months,12,1989.75,2372.909624,5.748769,0.612615,100.0,28.685297,100.0,43.870375,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,HW-selected,1,all months,12,1140.851419,1688.628158,3.913612,0.367534,75.0,8.686496,75.0,13.155042,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,SARIMA,1,all months,12,1472.711332,1816.678008,4.797633,0.460252,91.666667,15.790342,91.666667,24.18581,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,Prophet,1,all months,12,1635.044939,2000.638886,5.257887,0.509376,50.0,9.671833,75.0,14.737385,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,HW-additive,1,all months,12,1449.657512,2052.313535,5.015618,0.465921,66.666667,7.685043,75.0,11.753259,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,HW-multiplicative,1,all months,12,1140.851419,1688.628158,3.913612,0.367534,75.0,8.686496,75.0,13.155042,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,SARIMA-alt,1,all months,12,1839.677715,2209.078943,5.88218,0.584195,66.666667,12.451131,75.0,19.062638,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,Prophet-no-regressor,1,all months,12,2192.442928,2524.840913,6.882469,0.698308,58.333333,15.062484,91.666667,22.952885,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,seasonal naive,1,all months,12,11682.833333,13639.461524,7.187936,0.936616,83.333333,23.38334,100.0,35.761733,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,HW-selected,1,all months,12,5740.964841,6477.915123,3.570163,0.456395,50.0,6.82756,75.0,10.388477,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,SARIMA,1,all months,12,5956.183457,7442.017303,3.688487,0.472573,66.666667,11.311856,91.666667,17.313632,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,Prophet,1,all months,12,7411.862959,8832.927998,4.479338,0.592524,58.333333,10.185015,75.0,15.519158,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,HW-additive,1,all months,12,5317.472242,5778.520497,3.272459,0.421155,58.333333,6.482822,83.333333,9.914621,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,HW-multiplicative,1,all months,12,4621.7367,5967.926367,2.892167,0.366682,66.666667,7.304252,75.0,11.061738,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,Prophet-no-regressor,1,all months,12,9828.121318,12332.921143,6.247969,0.782786,66.666667,14.326134,83.333333,21.829409,0,HW-selected
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,seasonal naive,1,all months,12,230.333333,296.563372,5.731481,0.537745,100.0,31.677766,100.0,48.446963,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,HW-selected,1,all months,12,285.008895,353.044969,6.891388,0.684572,33.333333,8.60453,50.0,13.03091,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,SARIMA,1,all months,12,336.128125,395.544775,8.291784,0.796595,50.0,13.660764,83.333333,20.916937,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,Prophet,1,all months,12,390.608052,492.364009,9.794084,0.921959,58.333333,12.851472,58.333333,19.586425,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,HW-additive,1,all months,12,250.014156,324.749445,6.412236,0.610038,41.666667,8.581077,66.666667,13.123624,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,HW-multiplicative,1,all months,12,285.008895,353.044969,6.891388,0.684572,33.333333,8.60453,50.0,13.03091,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,SARIMA-alt,1,all months,12,328.759498,383.207385,8.587834,0.798189,33.333333,10.314264,66.666667,15.78818,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,Prophet-no-regressor,1,all months,12,420.043929,566.642247,10.831166,1.010338,41.666667,14.88677,50.0,22.676636,0,seasonal naive
+Cheese Spread 170 g,Processed Cheese,False,seasonal naive,1,all months,12,465.75,541.206446,5.322086,0.772003,91.666667,22.220081,100.0,33.982681,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,HW-selected,1,all months,12,379.168005,493.412861,4.383898,0.61129,58.333333,8.202796,58.333333,12.44777,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,SARIMA,1,all months,12,472.611021,614.477839,5.561989,0.759644,66.666667,12.913771,75.0,19.770257,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,Prophet,1,all months,12,332.247275,406.346305,3.986526,0.533386,58.333333,8.914796,83.333333,13.593908,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,HW-additive,1,all months,12,320.384951,453.237204,3.750441,0.515485,58.333333,7.803839,66.666667,11.934943,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,HW-multiplicative,1,all months,12,391.156336,487.333461,4.549579,0.630096,58.333333,8.523971,58.333333,12.90891,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,Prophet-no-regressor,1,all months,12,553.190944,717.926013,6.291608,0.901979,58.333333,14.169008,75.0,21.59201,0,Prophet
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,seasonal naive,1,all months,12,350.166667,397.929014,8.648172,1.110881,75.0,22.584275,91.666667,34.539668,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,HW-selected,1,all months,12,211.188358,285.093804,6.052755,0.666528,50.0,5.74375,58.333333,8.784308,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,SARIMA,1,all months,12,286.474144,371.578894,7.545269,0.901964,58.333333,11.819902,66.666667,18.092167,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,Prophet,1,all months,12,206.160123,292.282221,5.646008,0.653528,50.0,8.600029,66.666667,13.100342,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,HW-additive,1,all months,12,211.188358,285.093804,6.052755,0.666528,50.0,5.74375,58.333333,8.784308,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,HW-multiplicative,1,all months,12,211.638166,269.447744,5.787098,0.667287,50.0,7.443072,66.666667,11.27197,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,Prophet-no-regressor,1,all months,12,279.936181,401.687064,7.53622,0.886793,58.333333,11.408249,66.666667,17.378594,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,seasonal naive,1,all months,12,264.0,311.239725,5.620749,0.682162,91.666667,25.24819,100.0,38.613775,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,HW-selected,1,all months,12,139.650617,170.412564,3.316966,0.363062,50.0,6.034876,83.333333,9.229547,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,SARIMA,1,all months,12,207.77404,246.433062,4.641255,0.539232,75.0,13.862565,91.666667,21.225475,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,Prophet,1,all months,12,208.674169,269.703225,4.67025,0.548294,66.666667,12.487158,91.666667,19.025407,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,HW-additive,1,all months,12,139.650617,170.412564,3.316966,0.363062,50.0,6.034876,83.333333,9.229547,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,HW-multiplicative,1,all months,12,154.225403,194.505676,3.486692,0.404838,50.0,7.706417,75.0,11.670786,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,SARIMA-alt,1,all months,12,167.439192,219.703569,3.81803,0.438378,58.333333,12.395644,91.666667,18.974338,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,Prophet-no-regressor,1,all months,12,223.000772,295.23469,5.248082,0.591058,66.666667,13.908542,91.666667,21.191392,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,seasonal naive,1,all months,12,154.75,177.771623,4.948703,0.499281,100.0,31.24225,100.0,47.780898,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,HW-selected,1,all months,12,131.685498,170.237402,4.241938,0.43181,58.333333,9.099595,75.0,13.780649,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,SARIMA,1,all months,12,143.057611,174.353731,4.548344,0.465987,83.333333,17.298238,100.0,26.49947,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,Prophet,1,all months,12,167.242868,215.779397,5.299723,0.537894,50.0,9.460268,75.0,14.454849,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,HW-additive,1,all months,12,155.130835,174.320793,5.127061,0.510714,41.666667,9.818537,83.333333,15.016157,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,HW-multiplicative,1,all months,12,131.685498,170.237402,4.241938,0.43181,58.333333,9.099595,75.0,13.780649,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,SARIMA-alt,1,all months,12,166.657145,207.040949,5.194923,0.540804,75.0,13.593038,75.0,20.811001,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,Prophet-no-regressor,1,all months,12,242.679282,272.806642,7.936295,0.807063,33.333333,14.789488,75.0,22.533312,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,seasonal naive,1,all months,12,364.416667,395.227044,6.83322,0.98211,91.666667,21.804668,100.0,33.347362,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,HW-selected,1,all months,12,219.156331,271.913452,4.11547,0.587172,58.333333,9.736116,91.666667,14.744612,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,SARIMA,1,all months,12,269.754181,371.114807,4.768654,0.71914,75.0,13.11469,91.666667,20.082033,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,Prophet,1,all months,12,307.323657,395.895101,5.358371,0.812913,50.0,13.484228,66.666667,20.548984,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,HW-additive,1,all months,12,187.864439,250.120851,3.498358,0.502823,75.0,9.474498,83.333333,14.489995,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,HW-multiplicative,1,all months,12,219.156331,271.913452,4.11547,0.587172,58.333333,9.736116,91.666667,14.744612,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,Prophet-no-regressor,1,all months,12,316.925477,435.494972,6.00861,0.84376,75.0,17.484367,83.333333,26.646311,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,seasonal naive,1,all months,12,599.5,793.834051,6.693204,0.833122,83.333333,27.953368,91.666667,42.750987,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,HW-selected,1,all months,12,432.706397,610.363535,4.961102,0.583868,66.666667,10.27471,66.666667,15.569439,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,SARIMA,1,all months,12,564.451862,665.670908,6.277143,0.757807,75.0,18.04186,100.0,27.640995,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,Prophet,1,all months,12,445.771891,681.293844,4.734861,0.597911,75.0,13.394925,83.333333,20.414074,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,HW-additive,1,all months,12,407.765965,549.828656,4.538828,0.548503,58.333333,9.692406,75.0,14.823255,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,HW-multiplicative,1,all months,12,421.675914,590.576684,4.862598,0.567513,66.666667,10.483019,66.666667,15.87574,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,Prophet-no-regressor,1,all months,12,609.827278,841.841695,6.5391,0.823486,75.0,15.923253,91.666667,24.267279,0,HW-selected
+Plastic Container (Chocolate) 4 L,Ice Cream,False,seasonal naive,1,all months,12,120.166667,146.710031,7.059678,0.817561,91.666667,27.467756,100.0,42.008308,0,seasonal naive
+Plastic Container (Chocolate) 4 L,Ice Cream,False,HW-selected,1,all months,12,130.264143,168.537729,7.301553,0.884444,33.333333,10.066892,58.333333,15.245548,0,seasonal naive
+Plastic Container (Chocolate) 4 L,Ice Cream,False,SARIMA,1,all months,12,145.003487,188.881285,8.109243,0.990233,58.333333,16.298266,66.666667,24.963957,0,seasonal naive
+Plastic Container (Chocolate) 4 L,Ice Cream,False,Prophet,1,all months,12,125.606306,157.465816,7.263431,0.848254,58.333333,12.589265,66.666667,19.179164,0,seasonal naive
+Plastic Container (Chocolate) 4 L,Ice Cream,False,HW-additive,1,all months,12,102.316801,153.198225,5.890574,0.693657,66.666667,10.233078,75.0,15.650142,0,seasonal naive
+Plastic Container (Chocolate) 4 L,Ice Cream,False,HW-multiplicative,1,all months,12,130.264143,168.537729,7.301553,0.884444,33.333333,10.066892,58.333333,15.245548,0,seasonal naive
+Plastic Container (Chocolate) 4 L,Ice Cream,False,Prophet-no-regressor,1,all months,12,151.694066,165.053537,9.313057,1.015552,41.666667,16.595605,83.333333,25.285326,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,seasonal naive,1,all months,12,651.166667,867.093421,4.231995,0.433126,100.0,29.653021,100.0,45.350381,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,HW-selected,1,all months,12,1047.601417,1333.929749,6.5836,0.657532,50.0,9.166075,66.666667,13.946919,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,SARIMA,1,all months,12,943.528238,1272.408239,5.838092,0.588002,66.666667,14.42319,83.333333,22.094495,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,Prophet,1,all months,12,1194.226891,1483.615456,7.199774,0.719086,58.333333,11.928216,58.333333,18.187759,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,HW-additive,1,all months,12,1054.444134,1275.207598,6.583415,0.65648,41.666667,9.187467,66.666667,14.051018,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,HW-multiplicative,1,all months,12,1265.092907,1827.434282,7.621876,0.81417,50.0,10.336646,66.666667,15.65407,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,SARIMA-alt,1,all months,12,1433.839903,1797.326555,8.596802,0.868044,50.0,16.332981,83.333333,25.016474,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,Prophet-no-regressor,1,all months,12,1094.206697,1474.193186,6.8393,0.654374,83.333333,16.258415,91.666667,24.776257,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,seasonal naive,1,all months,12,237.166667,265.403152,6.920246,0.920274,83.333333,22.117472,100.0,33.825754,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,HW-selected,1,all months,12,104.953378,142.675458,2.953427,0.396425,66.666667,6.589735,75.0,10.07813,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,SARIMA,1,all months,12,131.984244,171.422928,3.889691,0.495349,83.333333,15.06401,100.0,23.067018,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,Prophet,1,all months,12,144.954447,175.296182,4.119122,0.553297,50.0,9.804197,83.333333,14.940382,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,HW-additive,1,all months,12,104.953378,142.675458,2.953427,0.396425,66.666667,6.589735,75.0,10.07813,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,HW-multiplicative,1,all months,12,130.656727,160.967304,3.901217,0.495327,66.666667,8.461317,83.333333,12.814025,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,Prophet-no-regressor,1,all months,12,227.481818,266.545594,6.521353,0.8736,50.0,13.063795,83.333333,19.907525,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,seasonal naive,1,all months,12,1912.916667,2272.748501,8.339873,0.924124,75.0,28.986287,100.0,44.330701,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,HW-selected,1,all months,12,1251.151951,1662.672055,5.274675,0.596824,50.0,9.995005,58.333333,15.13668,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,SARIMA,1,all months,12,1242.248497,1480.947579,5.298094,0.591883,75.0,16.908378,100.0,25.899353,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,Prophet,1,all months,12,1497.963212,1996.11365,6.111469,0.719001,58.333333,11.964324,58.333333,18.228671,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,HW-additive,1,all months,12,1193.215128,1407.724978,5.168897,0.569524,66.666667,9.567656,66.666667,14.632467,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,HW-multiplicative,1,all months,12,1251.151951,1662.672055,5.274675,0.596824,50.0,9.995005,58.333333,15.13668,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,Prophet-no-regressor,1,all months,12,1707.915658,2154.257732,7.35381,0.820455,58.333333,14.192699,66.666667,21.625015,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,seasonal naive,1,all months,12,279.333333,321.473431,8.154712,1.012584,75.0,23.892819,91.666667,36.540914,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,HW-selected,1,all months,12,111.001453,143.157901,3.480639,0.40049,75.0,6.737099,75.0,10.219478,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,SARIMA,1,all months,12,128.326101,160.962384,3.854229,0.462769,66.666667,11.227392,91.666667,17.18314,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,Prophet,1,all months,12,165.863085,178.200295,5.068287,0.597561,58.333333,9.363913,83.333333,14.269146,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,HW-additive,1,all months,12,109.94567,137.645235,3.341199,0.40021,58.333333,6.392571,75.0,9.776594,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,HW-multiplicative,1,all months,12,114.764816,145.529695,3.549484,0.413582,75.0,6.921936,75.0,10.48275,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,Prophet-no-regressor,1,all months,12,189.379426,232.528013,5.809762,0.66612,66.666667,12.77635,75.0,19.469947,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,seasonal naive,1,all months,12,2164.166667,2505.526292,8.010371,1.008279,75.0,24.936202,100.0,38.13663,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,HW-selected,1,all months,12,1025.39759,1463.395486,3.697637,0.47042,75.0,9.131908,75.0,13.829585,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,SARIMA,1,all months,12,1345.801476,1648.891997,5.142422,0.61728,83.333333,14.281718,91.666667,21.86707,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,Prophet,1,all months,12,1169.166047,1355.002934,4.378424,0.539817,41.666667,9.719753,83.333333,14.810957,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,HW-additive,1,all months,12,1239.075301,1647.882297,4.525183,0.568479,66.666667,9.299192,83.333333,14.221888,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,HW-multiplicative,1,all months,12,1025.39759,1463.395486,3.697637,0.47042,75.0,9.131908,75.0,13.829585,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,Prophet-no-regressor,1,all months,12,2124.682393,2531.310103,7.901161,0.983336,50.0,15.812802,66.666667,24.09592,0,HW-selected
+Processed Cheese 50 g,Processed Cheese,False,seasonal naive,1,all months,12,3499.333333,4166.598753,7.540126,0.926861,91.666667,24.714516,91.666667,37.79759,0,HW-selected
+Processed Cheese 50 g,Processed Cheese,False,HW-selected,1,all months,12,1935.726267,2464.37644,4.459064,0.507328,41.666667,6.353131,66.666667,9.716276,0,HW-selected
+Processed Cheese 50 g,Processed Cheese,False,SARIMA,1,all months,12,2169.227079,2598.734317,4.966353,0.569223,75.0,12.646008,83.333333,19.358341,0,HW-selected
+Processed Cheese 50 g,Processed Cheese,False,Prophet,1,all months,12,1994.870965,2477.684855,4.59243,0.526405,58.333333,9.647205,83.333333,14.700276,0,HW-selected
+Processed Cheese 50 g,Processed Cheese,False,HW-additive,1,all months,12,1935.726267,2464.37644,4.459064,0.507328,41.666667,6.353131,66.666667,9.716276,0,HW-selected
+Processed Cheese 50 g,Processed Cheese,False,HW-multiplicative,1,all months,12,1916.481834,2424.264455,4.367837,0.502955,66.666667,7.863026,66.666667,11.907958,0,HW-selected
+Processed Cheese 50 g,Processed Cheese,False,Prophet-no-regressor,1,all months,12,2689.130473,3318.894471,6.22025,0.708174,50.0,10.995766,75.0,16.754566,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,seasonal naive,1,all months,12,543.0,716.442484,8.624729,0.816508,75.0,35.687684,100.0,54.579602,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,HW-selected,1,all months,12,448.77323,552.201383,8.027787,0.668309,50.0,13.500137,66.666667,20.444938,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,SARIMA,1,all months,12,509.259287,618.997791,8.970013,0.763246,66.666667,18.789615,83.333333,28.806536,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,Prophet,1,all months,12,442.5627,514.789276,8.070281,0.657877,50.0,13.757659,66.666667,20.960566,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,HW-additive,1,all months,12,504.47437,595.377279,9.171337,0.751251,50.0,13.267208,50.0,20.290444,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,HW-multiplicative,1,all months,12,448.77323,552.201383,8.027787,0.668309,50.0,13.500137,66.666667,20.444938,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,Prophet-no-regressor,1,all months,12,487.968853,568.804043,8.854183,0.736505,50.0,15.507715,75.0,23.62775,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,seasonal naive,1,all months,12,446.583333,536.214432,6.856214,0.634048,100.0,32.478213,100.0,49.671141,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,HW-selected,1,all months,12,322.069213,357.341557,4.79713,0.451306,58.333333,10.324453,91.666667,15.635603,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,SARIMA,1,all months,12,340.937699,447.362138,5.156365,0.477528,58.333333,11.867992,75.0,18.171732,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,Prophet,1,all months,12,381.829559,481.146736,5.350454,0.522337,58.333333,13.647186,83.333333,20.796047,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,HW-additive,1,all months,12,306.546413,362.865284,4.673024,0.438157,66.666667,10.225158,91.666667,15.638029,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,HW-multiplicative,1,all months,12,322.069213,357.341557,4.79713,0.451306,58.333333,10.324453,91.666667,15.635603,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,Prophet-no-regressor,1,all months,12,516.910853,628.523943,7.548868,0.732142,50.0,16.18123,66.666667,24.657108,0,HW-selected
+Set Yoghurt Flavoured 80 g,Yoghurt,False,seasonal naive,1,all months,12,19756.666667,26476.268519,3.852843,0.994746,91.666667,14.604307,91.666667,22.335361,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,HW-selected,1,all months,12,13885.719804,18883.801882,2.777628,0.695533,66.666667,7.249394,91.666667,11.086992,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,SARIMA,1,all months,12,22205.33557,30148.570408,4.358853,1.110026,66.666667,11.05585,66.666667,16.92885,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,Prophet,1,all months,12,12193.473118,16055.159949,2.43218,0.608455,91.666667,7.752207,91.666667,11.813918,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,HW-additive,1,all months,12,13885.719804,18883.801882,2.777628,0.695533,66.666667,7.249394,91.666667,11.086992,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,HW-multiplicative,1,all months,12,13514.923591,18392.460741,2.703246,0.676866,75.0,8.145404,91.666667,12.335599,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,SARIMA-alt,1,all months,12,21173.984083,24329.200289,4.06802,1.039048,75.0,11.862176,100.0,18.156563,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,Prophet-no-regressor,1,all months,12,10784.68366,14624.166868,2.155357,0.535365,91.666667,8.06342,91.666667,12.288588,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,seasonal naive,1,all months,12,17197.666667,20974.440847,8.003126,1.192622,83.333333,21.864414,83.333333,33.438736,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,HW-selected,1,all months,12,11345.417231,14398.438425,5.317619,0.784636,50.0,7.623625,50.0,11.576051,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,SARIMA,1,all months,12,11964.886271,13809.035466,5.77542,0.820027,50.0,11.25864,83.333333,17.230744,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,Prophet,1,all months,12,11091.486898,16198.180195,5.405189,0.758661,66.666667,11.161178,75.0,17.009065,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,HW-additive,1,all months,12,11402.677688,15179.016832,5.317181,0.78779,50.0,7.697851,50.0,11.772846,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,HW-multiplicative,1,all months,12,10982.047829,13805.429679,5.176364,0.758469,50.0,8.007109,58.333333,12.126161,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,Prophet-no-regressor,1,all months,12,17136.01901,22232.016887,8.262797,1.17376,58.333333,12.731713,75.0,19.401246,0,Prophet
+UHT Milk Vanilla 180 ml,UHT Milk,False,seasonal naive,1,all months,12,6293.416667,8379.707458,4.964618,0.395971,100.0,35.732051,100.0,54.647457,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,HW-selected,1,all months,12,7247.753261,9574.790024,5.914459,0.464765,58.333333,11.064657,66.666667,16.777799,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,SARIMA,1,all months,12,10812.489695,14322.849377,8.779049,0.702131,58.333333,13.635711,75.0,20.879426,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,Prophet,1,all months,12,8823.350992,9823.580522,7.14241,0.580802,25.0,11.798086,66.666667,17.996937,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,HW-additive,1,all months,12,7883.672198,9539.131159,6.505767,0.514555,50.0,10.124116,58.333333,15.4835,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,HW-multiplicative,1,all months,12,7206.829545,9533.510905,5.877764,0.462355,58.333333,11.339671,75.0,17.173075,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,SARIMA-alt,1,all months,12,7745.36918,10986.656416,6.404281,0.499933,75.0,15.266107,75.0,23.380753,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,Prophet-no-regressor,1,all months,12,11221.829439,13115.856638,9.235949,0.753791,41.666667,15.312715,58.333333,23.333989,0,seasonal naive
+Set Yoghurt Plain 80 g,Yoghurt,True,seasonal naive,1,events excluded,11,24243.636364,38154.952909,2.814234,0.92937,90.909091,10.54271,90.909091,16.123683,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,HW-selected,1,events excluded,11,23098.106001,30722.222229,2.679535,0.875495,72.727273,5.98764,72.727273,9.157305,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,SARIMA,1,events excluded,11,30739.739715,52632.6856,3.57707,1.178248,72.727273,8.868043,81.818182,13.571178,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,Prophet,1,events excluded,11,20268.089258,24131.714155,2.335258,0.764379,81.818182,6.87896,90.909091,10.481572,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,HW-additive,1,events excluded,11,23098.106001,30722.222229,2.679535,0.875495,72.727273,5.98764,72.727273,9.157305,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,HW-multiplicative,1,events excluded,11,23297.919931,30558.626741,2.702699,0.8827,72.727273,6.628069,72.727273,10.03771,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,SARIMA-alt,1,events excluded,11,23352.971822,30166.39609,2.634745,0.876566,81.818182,10.295196,100.0,15.754984,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,Prophet-no-regressor,1,events excluded,11,22722.772245,26246.943988,2.590105,0.844549,81.818182,9.093574,100.0,13.856293,0,Prophet
+UHT Milk Full Cream 450 ml,UHT Milk,True,seasonal naive,1,events excluded,12,12279.0,16467.88175,7.760733,1.087335,75.0,24.160704,91.666667,36.950609,0,HW-selected
+UHT Milk Full Cream 450 ml,UHT Milk,True,HW-selected,1,events excluded,12,8116.778224,10148.454353,5.076994,0.720164,75.0,8.93142,83.333333,13.557217,0,HW-selected
+UHT Milk Full Cream 450 ml,UHT Milk,True,SARIMA,1,events excluded,12,8996.43318,11451.332032,5.699355,0.797408,66.666667,13.421449,83.333333,20.550418,0,HW-selected
+UHT Milk Full Cream 450 ml,UHT Milk,True,Prophet,1,events excluded,12,9279.911059,10742.717657,5.748507,0.81647,41.666667,9.352285,75.0,14.255595,0,HW-selected
+UHT Milk Full Cream 450 ml,UHT Milk,True,HW-additive,1,events excluded,12,7297.558697,9110.110467,4.638599,0.643702,83.333333,8.231756,83.333333,12.589384,0,HW-selected
+UHT Milk Full Cream 450 ml,UHT Milk,True,HW-multiplicative,1,events excluded,12,8114.240652,10200.854517,5.135212,0.720732,66.666667,9.331221,83.333333,14.131429,0,HW-selected
+UHT Milk Full Cream 450 ml,UHT Milk,True,Prophet-no-regressor,1,events excluded,12,13618.264007,15624.861472,8.609593,1.184505,41.666667,14.939483,75.0,22.76545,0,HW-selected
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,seasonal naive,1,events excluded,12,13705.666667,21409.392744,31.317447,0.887077,75.0,159.928229,83.333333,244.589119,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,HW-selected,1,events excluded,12,17150.727214,22015.997752,38.550805,1.099415,58.333333,72.086823,83.333333,109.628609,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,SARIMA,1,events excluded,12,21438.959391,24563.590538,47.463564,1.349478,50.0,100.760547,91.666667,169.022354,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,Prophet,1,events excluded,12,17073.242165,20533.072294,44.362181,1.082992,50.0,90.999979,66.666667,138.65958,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,HW-additive,1,events excluded,12,15803.054209,20607.951924,36.412173,1.007741,66.666667,86.77117,83.333333,132.705052,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,HW-multiplicative,1,events excluded,12,17322.05797,22063.611021,38.689416,1.108748,66.666667,82.819912,83.333333,125.424498,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,Prophet-no-regressor,1,events excluded,12,18120.603942,21152.139616,48.761115,1.153117,50.0,97.595936,83.333333,148.707373,0,seasonal naive
+Processed Cheese 100 g,Processed Cheese,True,seasonal naive,1,events excluded,12,1989.75,2372.909624,5.748769,0.612615,100.0,28.685297,100.0,43.870375,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,HW-selected,1,events excluded,12,1140.851419,1688.628158,3.913612,0.367534,75.0,8.686496,75.0,13.155042,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,SARIMA,1,events excluded,12,1472.711332,1816.678008,4.797633,0.460252,91.666667,15.790342,91.666667,24.18581,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,Prophet,1,events excluded,12,1635.044939,2000.638886,5.257887,0.509376,50.0,9.671833,75.0,14.737385,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,HW-additive,1,events excluded,12,1449.657512,2052.313535,5.015618,0.465921,66.666667,7.685043,75.0,11.753259,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,HW-multiplicative,1,events excluded,12,1140.851419,1688.628158,3.913612,0.367534,75.0,8.686496,75.0,13.155042,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,SARIMA-alt,1,events excluded,12,1839.677715,2209.078943,5.88218,0.584195,66.666667,12.451131,75.0,19.062638,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,Prophet-no-regressor,1,events excluded,12,2192.442928,2524.840913,6.882469,0.698308,58.333333,15.062484,91.666667,22.952885,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,seasonal naive,1,events excluded,12,11682.833333,13639.461524,7.187936,0.936616,83.333333,23.38334,100.0,35.761733,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,HW-selected,1,events excluded,12,5740.964841,6477.915123,3.570163,0.456395,50.0,6.82756,75.0,10.388477,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,SARIMA,1,events excluded,12,5956.183457,7442.017303,3.688487,0.472573,66.666667,11.311856,91.666667,17.313632,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,Prophet,1,events excluded,12,7411.862959,8832.927998,4.479338,0.592524,58.333333,10.185015,75.0,15.519158,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,HW-additive,1,events excluded,12,5317.472242,5778.520497,3.272459,0.421155,58.333333,6.482822,83.333333,9.914621,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,HW-multiplicative,1,events excluded,12,4621.7367,5967.926367,2.892167,0.366682,66.666667,7.304252,75.0,11.061738,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,Prophet-no-regressor,1,events excluded,12,9828.121318,12332.921143,6.247969,0.782786,66.666667,14.326134,83.333333,21.829409,0,HW-selected
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,seasonal naive,1,events excluded,11,203.363636,265.889417,4.355135,0.455176,100.0,30.309923,100.0,46.355028,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,HW-selected,1,events excluded,11,263.306662,333.220139,5.632249,0.616166,36.363636,8.492281,54.545455,12.860919,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,SARIMA,1,events excluded,11,304.904285,358.738316,6.598812,0.699496,54.545455,13.49405,90.909091,20.662418,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,Prophet,1,events excluded,11,345.413754,439.108192,7.488252,0.784336,63.636364,12.061127,63.636364,18.405369,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,HW-additive,1,events excluded,11,209.940291,267.701485,4.507942,0.493177,45.454545,8.21905,72.727273,12.569952,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,HW-multiplicative,1,events excluded,11,263.306662,333.220139,5.632249,0.616166,36.363636,8.492281,54.545455,12.860919,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,SARIMA-alt,1,events excluded,11,284.709238,316.328053,6.440329,0.66788,36.363636,9.93949,72.727273,15.21494,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,Prophet-no-regressor,1,events excluded,11,355.179981,483.178078,7.734638,0.819437,45.454545,13.986289,54.545455,21.330199,0,seasonal naive
+Cheese Spread 170 g,Processed Cheese,False,seasonal naive,1,events excluded,12,465.75,541.206446,5.322086,0.772003,91.666667,22.220081,100.0,33.982681,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,HW-selected,1,events excluded,12,379.168005,493.412861,4.383898,0.61129,58.333333,8.202796,58.333333,12.44777,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,SARIMA,1,events excluded,12,472.611021,614.477839,5.561989,0.759644,66.666667,12.913771,75.0,19.770257,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,Prophet,1,events excluded,12,332.247275,406.346305,3.986526,0.533386,58.333333,8.914796,83.333333,13.593908,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,HW-additive,1,events excluded,12,320.384951,453.237204,3.750441,0.515485,58.333333,7.803839,66.666667,11.934943,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,HW-multiplicative,1,events excluded,12,391.156336,487.333461,4.549579,0.630096,58.333333,8.523971,58.333333,12.90891,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,Prophet-no-regressor,1,events excluded,12,553.190944,717.926013,6.291608,0.901979,58.333333,14.169008,75.0,21.59201,0,Prophet
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,seasonal naive,1,events excluded,11,345.545455,397.648657,7.994616,1.094909,72.727273,21.439003,90.909091,32.788126,0,Prophet
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,HW-selected,1,events excluded,11,166.547587,209.37247,4.08169,0.522298,54.545455,5.335665,63.636364,8.160196,0,Prophet
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,SARIMA,1,events excluded,11,253.813571,335.731191,5.912732,0.795616,63.636364,11.400927,72.727273,17.4506,0,Prophet
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,Prophet,1,events excluded,11,158.606592,211.776622,3.540981,0.500238,54.545455,8.109997,72.727273,12.368147,0,Prophet
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,HW-additive,1,events excluded,11,166.547587,209.37247,4.08169,0.522298,54.545455,5.335665,63.636364,8.160196,0,Prophet
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,HW-multiplicative,1,events excluded,11,178.594301,221.659287,4.248281,0.560203,54.545455,7.227188,72.727273,10.94503,0,Prophet
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,Prophet-no-regressor,1,events excluded,11,219.012917,306.528211,4.810115,0.690294,63.636364,10.783353,72.727273,16.445383,0,Prophet
+Coffee Ice Cream 1 L,Ice Cream,False,seasonal naive,1,events excluded,12,264.0,311.239725,5.620749,0.682162,91.666667,25.24819,100.0,38.613775,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,HW-selected,1,events excluded,12,139.650617,170.412564,3.316966,0.363062,50.0,6.034876,83.333333,9.229547,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,SARIMA,1,events excluded,12,207.77404,246.433062,4.641255,0.539232,75.0,13.862565,91.666667,21.225475,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,Prophet,1,events excluded,12,208.674169,269.703225,4.67025,0.548294,66.666667,12.487158,91.666667,19.025407,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,HW-additive,1,events excluded,12,139.650617,170.412564,3.316966,0.363062,50.0,6.034876,83.333333,9.229547,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,HW-multiplicative,1,events excluded,12,154.225403,194.505676,3.486692,0.404838,50.0,7.706417,75.0,11.670786,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,SARIMA-alt,1,events excluded,12,167.439192,219.703569,3.81803,0.438378,58.333333,12.395644,91.666667,18.974338,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,Prophet-no-regressor,1,events excluded,12,223.000772,295.23469,5.248082,0.591058,66.666667,13.908542,91.666667,21.191392,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,seasonal naive,1,events excluded,12,154.75,177.771623,4.948703,0.499281,100.0,31.24225,100.0,47.780898,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,HW-selected,1,events excluded,12,131.685498,170.237402,4.241938,0.43181,58.333333,9.099595,75.0,13.780649,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,SARIMA,1,events excluded,12,143.057611,174.353731,4.548344,0.465987,83.333333,17.298238,100.0,26.49947,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,Prophet,1,events excluded,12,167.242868,215.779397,5.299723,0.537894,50.0,9.460268,75.0,14.454849,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,HW-additive,1,events excluded,12,155.130835,174.320793,5.127061,0.510714,41.666667,9.818537,83.333333,15.016157,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,HW-multiplicative,1,events excluded,12,131.685498,170.237402,4.241938,0.43181,58.333333,9.099595,75.0,13.780649,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,SARIMA-alt,1,events excluded,12,166.657145,207.040949,5.194923,0.540804,75.0,13.593038,75.0,20.811001,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,Prophet-no-regressor,1,events excluded,12,242.679282,272.806642,7.936295,0.807063,33.333333,14.789488,75.0,22.533312,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,seasonal naive,1,events excluded,12,364.416667,395.227044,6.83322,0.98211,91.666667,21.804668,100.0,33.347362,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,HW-selected,1,events excluded,12,219.156331,271.913452,4.11547,0.587172,58.333333,9.736116,91.666667,14.744612,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,SARIMA,1,events excluded,12,269.754181,371.114807,4.768654,0.71914,75.0,13.11469,91.666667,20.082033,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,Prophet,1,events excluded,12,307.323657,395.895101,5.358371,0.812913,50.0,13.484228,66.666667,20.548984,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,HW-additive,1,events excluded,12,187.864439,250.120851,3.498358,0.502823,75.0,9.474498,83.333333,14.489995,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,HW-multiplicative,1,events excluded,12,219.156331,271.913452,4.11547,0.587172,58.333333,9.736116,91.666667,14.744612,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,Prophet-no-regressor,1,events excluded,12,316.925477,435.494972,6.00861,0.84376,75.0,17.484367,83.333333,26.646311,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,seasonal naive,1,events excluded,12,599.5,793.834051,6.693204,0.833122,83.333333,27.953368,91.666667,42.750987,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,HW-selected,1,events excluded,12,432.706397,610.363535,4.961102,0.583868,66.666667,10.27471,66.666667,15.569439,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,SARIMA,1,events excluded,12,564.451862,665.670908,6.277143,0.757807,75.0,18.04186,100.0,27.640995,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,Prophet,1,events excluded,12,445.771891,681.293844,4.734861,0.597911,75.0,13.394925,83.333333,20.414074,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,HW-additive,1,events excluded,12,407.765965,549.828656,4.538828,0.548503,58.333333,9.692406,75.0,14.823255,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,HW-multiplicative,1,events excluded,12,421.675914,590.576684,4.862598,0.567513,66.666667,10.483019,66.666667,15.87574,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,Prophet-no-regressor,1,events excluded,12,609.827278,841.841695,6.5391,0.823486,75.0,15.923253,91.666667,24.267279,0,HW-selected
+Plastic Container (Chocolate) 4 L,Ice Cream,False,seasonal naive,1,events excluded,12,120.166667,146.710031,7.059678,0.817561,91.666667,27.467756,100.0,42.008308,0,seasonal naive
+Plastic Container (Chocolate) 4 L,Ice Cream,False,HW-selected,1,events excluded,12,130.264143,168.537729,7.301553,0.884444,33.333333,10.066892,58.333333,15.245548,0,seasonal naive
+Plastic Container (Chocolate) 4 L,Ice Cream,False,SARIMA,1,events excluded,12,145.003487,188.881285,8.109243,0.990233,58.333333,16.298266,66.666667,24.963957,0,seasonal naive
+Plastic Container (Chocolate) 4 L,Ice Cream,False,Prophet,1,events excluded,12,125.606306,157.465816,7.263431,0.848254,58.333333,12.589265,66.666667,19.179164,0,seasonal naive
+Plastic Container (Chocolate) 4 L,Ice Cream,False,HW-additive,1,events excluded,12,102.316801,153.198225,5.890574,0.693657,66.666667,10.233078,75.0,15.650142,0,seasonal naive
+Plastic Container (Chocolate) 4 L,Ice Cream,False,HW-multiplicative,1,events excluded,12,130.264143,168.537729,7.301553,0.884444,33.333333,10.066892,58.333333,15.245548,0,seasonal naive
+Plastic Container (Chocolate) 4 L,Ice Cream,False,Prophet-no-regressor,1,events excluded,12,151.694066,165.053537,9.313057,1.015552,41.666667,16.595605,83.333333,25.285326,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,seasonal naive,1,events excluded,12,651.166667,867.093421,4.231995,0.433126,100.0,29.653021,100.0,45.350381,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,HW-selected,1,events excluded,12,1047.601417,1333.929749,6.5836,0.657532,50.0,9.166075,66.666667,13.946919,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,SARIMA,1,events excluded,12,943.528238,1272.408239,5.838092,0.588002,66.666667,14.42319,83.333333,22.094495,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,Prophet,1,events excluded,12,1194.226891,1483.615456,7.199774,0.719086,58.333333,11.928216,58.333333,18.187759,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,HW-additive,1,events excluded,12,1054.444134,1275.207598,6.583415,0.65648,41.666667,9.187467,66.666667,14.051018,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,HW-multiplicative,1,events excluded,12,1265.092907,1827.434282,7.621876,0.81417,50.0,10.336646,66.666667,15.65407,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,SARIMA-alt,1,events excluded,12,1433.839903,1797.326555,8.596802,0.868044,50.0,16.332981,83.333333,25.016474,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,Prophet-no-regressor,1,events excluded,12,1094.206697,1474.193186,6.8393,0.654374,83.333333,16.258415,91.666667,24.776257,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,seasonal naive,1,events excluded,12,237.166667,265.403152,6.920246,0.920274,83.333333,22.117472,100.0,33.825754,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,HW-selected,1,events excluded,12,104.953378,142.675458,2.953427,0.396425,66.666667,6.589735,75.0,10.07813,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,SARIMA,1,events excluded,12,131.984244,171.422928,3.889691,0.495349,83.333333,15.06401,100.0,23.067018,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,Prophet,1,events excluded,12,144.954447,175.296182,4.119122,0.553297,50.0,9.804197,83.333333,14.940382,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,HW-additive,1,events excluded,12,104.953378,142.675458,2.953427,0.396425,66.666667,6.589735,75.0,10.07813,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,HW-multiplicative,1,events excluded,12,130.656727,160.967304,3.901217,0.495327,66.666667,8.461317,83.333333,12.814025,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,Prophet-no-regressor,1,events excluded,12,227.481818,266.545594,6.521353,0.8736,50.0,13.063795,83.333333,19.907525,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,seasonal naive,1,events excluded,12,1912.916667,2272.748501,8.339873,0.924124,75.0,28.986287,100.0,44.330701,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,HW-selected,1,events excluded,12,1251.151951,1662.672055,5.274675,0.596824,50.0,9.995005,58.333333,15.13668,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,SARIMA,1,events excluded,12,1242.248497,1480.947579,5.298094,0.591883,75.0,16.908378,100.0,25.899353,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,Prophet,1,events excluded,12,1497.963212,1996.11365,6.111469,0.719001,58.333333,11.964324,58.333333,18.228671,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,HW-additive,1,events excluded,12,1193.215128,1407.724978,5.168897,0.569524,66.666667,9.567656,66.666667,14.632467,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,HW-multiplicative,1,events excluded,12,1251.151951,1662.672055,5.274675,0.596824,50.0,9.995005,58.333333,15.13668,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,Prophet-no-regressor,1,events excluded,12,1707.915658,2154.257732,7.35381,0.820455,58.333333,14.192699,66.666667,21.625015,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,seasonal naive,1,events excluded,12,279.333333,321.473431,8.154712,1.012584,75.0,23.892819,91.666667,36.540914,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,HW-selected,1,events excluded,12,111.001453,143.157901,3.480639,0.40049,75.0,6.737099,75.0,10.219478,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,SARIMA,1,events excluded,12,128.326101,160.962384,3.854229,0.462769,66.666667,11.227392,91.666667,17.18314,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,Prophet,1,events excluded,12,165.863085,178.200295,5.068287,0.597561,58.333333,9.363913,83.333333,14.269146,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,HW-additive,1,events excluded,12,109.94567,137.645235,3.341199,0.40021,58.333333,6.392571,75.0,9.776594,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,HW-multiplicative,1,events excluded,12,114.764816,145.529695,3.549484,0.413582,75.0,6.921936,75.0,10.48275,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,Prophet-no-regressor,1,events excluded,12,189.379426,232.528013,5.809762,0.66612,66.666667,12.77635,75.0,19.469947,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,seasonal naive,1,events excluded,12,2164.166667,2505.526292,8.010371,1.008279,75.0,24.936202,100.0,38.13663,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,HW-selected,1,events excluded,12,1025.39759,1463.395486,3.697637,0.47042,75.0,9.131908,75.0,13.829585,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,SARIMA,1,events excluded,12,1345.801476,1648.891997,5.142422,0.61728,83.333333,14.281718,91.666667,21.86707,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,Prophet,1,events excluded,12,1169.166047,1355.002934,4.378424,0.539817,41.666667,9.719753,83.333333,14.810957,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,HW-additive,1,events excluded,12,1239.075301,1647.882297,4.525183,0.568479,66.666667,9.299192,83.333333,14.221888,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,HW-multiplicative,1,events excluded,12,1025.39759,1463.395486,3.697637,0.47042,75.0,9.131908,75.0,13.829585,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,Prophet-no-regressor,1,events excluded,12,2124.682393,2531.310103,7.901161,0.983336,50.0,15.812802,66.666667,24.09592,0,HW-selected
+Processed Cheese 50 g,Processed Cheese,False,seasonal naive,1,events excluded,12,3499.333333,4166.598753,7.540126,0.926861,91.666667,24.714516,91.666667,37.79759,0,HW-selected
+Processed Cheese 50 g,Processed Cheese,False,HW-selected,1,events excluded,12,1935.726267,2464.37644,4.459064,0.507328,41.666667,6.353131,66.666667,9.716276,0,HW-selected
+Processed Cheese 50 g,Processed Cheese,False,SARIMA,1,events excluded,12,2169.227079,2598.734317,4.966353,0.569223,75.0,12.646008,83.333333,19.358341,0,HW-selected
+Processed Cheese 50 g,Processed Cheese,False,Prophet,1,events excluded,12,1994.870965,2477.684855,4.59243,0.526405,58.333333,9.647205,83.333333,14.700276,0,HW-selected
+Processed Cheese 50 g,Processed Cheese,False,HW-additive,1,events excluded,12,1935.726267,2464.37644,4.459064,0.507328,41.666667,6.353131,66.666667,9.716276,0,HW-selected
+Processed Cheese 50 g,Processed Cheese,False,HW-multiplicative,1,events excluded,12,1916.481834,2424.264455,4.367837,0.502955,66.666667,7.863026,66.666667,11.907958,0,HW-selected
+Processed Cheese 50 g,Processed Cheese,False,Prophet-no-regressor,1,events excluded,12,2689.130473,3318.894471,6.22025,0.708174,50.0,10.995766,75.0,16.754566,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,seasonal naive,1,events excluded,12,543.0,716.442484,8.624729,0.816508,75.0,35.687684,100.0,54.579602,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,HW-selected,1,events excluded,12,448.77323,552.201383,8.027787,0.668309,50.0,13.500137,66.666667,20.444938,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,SARIMA,1,events excluded,12,509.259287,618.997791,8.970013,0.763246,66.666667,18.789615,83.333333,28.806536,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,Prophet,1,events excluded,12,442.5627,514.789276,8.070281,0.657877,50.0,13.757659,66.666667,20.960566,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,HW-additive,1,events excluded,12,504.47437,595.377279,9.171337,0.751251,50.0,13.267208,50.0,20.290444,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,HW-multiplicative,1,events excluded,12,448.77323,552.201383,8.027787,0.668309,50.0,13.500137,66.666667,20.444938,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,Prophet-no-regressor,1,events excluded,12,487.968853,568.804043,8.854183,0.736505,50.0,15.507715,75.0,23.62775,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,seasonal naive,1,events excluded,12,446.583333,536.214432,6.856214,0.634048,100.0,32.478213,100.0,49.671141,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,HW-selected,1,events excluded,12,322.069213,357.341557,4.79713,0.451306,58.333333,10.324453,91.666667,15.635603,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,SARIMA,1,events excluded,12,340.937699,447.362138,5.156365,0.477528,58.333333,11.867992,75.0,18.171732,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,Prophet,1,events excluded,12,381.829559,481.146736,5.350454,0.522337,58.333333,13.647186,83.333333,20.796047,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,HW-additive,1,events excluded,12,306.546413,362.865284,4.673024,0.438157,66.666667,10.225158,91.666667,15.638029,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,HW-multiplicative,1,events excluded,12,322.069213,357.341557,4.79713,0.451306,58.333333,10.324453,91.666667,15.635603,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,Prophet-no-regressor,1,events excluded,12,516.910853,628.523943,7.548868,0.732142,50.0,16.18123,66.666667,24.657108,0,HW-selected
+Set Yoghurt Flavoured 80 g,Yoghurt,False,seasonal naive,1,events excluded,11,18391.363636,25588.727829,3.533447,0.927167,90.909091,14.517007,90.909091,22.201846,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,HW-selected,1,events excluded,11,11022.822119,14206.431368,2.156314,0.552578,72.727273,7.233839,100.0,11.063202,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,SARIMA,1,events excluded,11,20313.809227,28694.618826,3.926838,1.015501,72.727273,11.777445,72.727273,18.034267,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,Prophet,1,events excluded,11,9668.403797,11660.649183,1.883609,0.482158,100.0,7.730719,100.0,11.779346,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,HW-additive,1,events excluded,11,11022.822119,14206.431368,2.156314,0.552578,72.727273,7.233839,100.0,11.063202,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,HW-multiplicative,1,events excluded,11,10704.763304,13769.732453,2.093481,0.536534,81.818182,8.127418,100.0,12.30836,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,SARIMA-alt,1,events excluded,11,19931.868652,23138.487392,3.766987,0.975214,81.818182,11.730546,100.0,17.955024,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,Prophet-no-regressor,1,events excluded,11,8165.511209,9527.878108,1.588815,0.404121,100.0,8.037751,100.0,12.247597,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,seasonal naive,1,events excluded,12,17197.666667,20974.440847,8.003126,1.192622,83.333333,21.864414,83.333333,33.438736,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,HW-selected,1,events excluded,12,11345.417231,14398.438425,5.317619,0.784636,50.0,7.623625,50.0,11.576051,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,SARIMA,1,events excluded,12,11964.886271,13809.035466,5.77542,0.820027,50.0,11.25864,83.333333,17.230744,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,Prophet,1,events excluded,12,11091.486898,16198.180195,5.405189,0.758661,66.666667,11.161178,75.0,17.009065,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,HW-additive,1,events excluded,12,11402.677688,15179.016832,5.317181,0.78779,50.0,7.697851,50.0,11.772846,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,HW-multiplicative,1,events excluded,12,10982.047829,13805.429679,5.176364,0.758469,50.0,8.007109,58.333333,12.126161,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,Prophet-no-regressor,1,events excluded,12,17136.01901,22232.016887,8.262797,1.17376,58.333333,12.731713,75.0,19.401246,0,Prophet
+UHT Milk Vanilla 180 ml,UHT Milk,False,seasonal naive,1,events excluded,12,6293.416667,8379.707458,4.964618,0.395971,100.0,35.732051,100.0,54.647457,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,HW-selected,1,events excluded,12,7247.753261,9574.790024,5.914459,0.464765,58.333333,11.064657,66.666667,16.777799,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,SARIMA,1,events excluded,12,10812.489695,14322.849377,8.779049,0.702131,58.333333,13.635711,75.0,20.879426,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,Prophet,1,events excluded,12,8823.350992,9823.580522,7.14241,0.580802,25.0,11.798086,66.666667,17.996937,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,HW-additive,1,events excluded,12,7883.672198,9539.131159,6.505767,0.514555,50.0,10.124116,58.333333,15.4835,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,HW-multiplicative,1,events excluded,12,7206.829545,9533.510905,5.877764,0.462355,58.333333,11.339671,75.0,17.173075,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,SARIMA-alt,1,events excluded,12,7745.36918,10986.656416,6.404281,0.499933,75.0,15.266107,75.0,23.380753,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,Prophet-no-regressor,1,events excluded,12,11221.829439,13115.856638,9.235949,0.753791,41.666667,15.312715,58.333333,23.333989,0,seasonal naive
+Set Yoghurt Plain 80 g,Yoghurt,True,seasonal naive,3,all months,10,30379.9,45788.611159,3.622943,1.14745,80.0,10.466698,80.0,16.007433,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,HW-selected,3,all months,10,29813.310221,43075.966027,3.596237,1.130637,60.0,5.797178,60.0,8.866019,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,SARIMA,3,all months,10,31308.415909,47306.448546,3.709006,1.190655,70.0,8.225205,70.0,12.586566,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,Prophet,3,all months,10,28404.285822,36230.719155,3.385773,1.081082,80.0,7.234114,90.0,10.478499,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,HW-additive,3,all months,10,29813.310221,43075.966027,3.596237,1.130637,60.0,5.797178,60.0,8.866019,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,HW-multiplicative,3,all months,10,29776.221996,42942.292611,3.592454,1.129472,60.0,6.427393,60.0,9.680332,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,SARIMA-alt,3,all months,10,31965.677913,40661.210426,3.72953,1.207802,70.0,10.342392,90.0,15.827136,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,Prophet-no-regressor,3,all months,10,30728.312314,38565.391163,3.636267,1.168208,70.0,9.734977,90.0,14.105417,0,Prophet
+UHT Milk Full Cream 450 ml,UHT Milk,True,seasonal naive,3,all months,10,12757.6,17456.484045,7.942237,1.147332,70.0,23.334385,90.0,35.686863,0,SARIMA
+UHT Milk Full Cream 450 ml,UHT Milk,True,HW-selected,3,all months,10,9695.103533,11516.905234,6.032651,0.85086,50.0,8.768755,70.0,13.226203,0,SARIMA
+UHT Milk Full Cream 450 ml,UHT Milk,True,SARIMA,3,all months,10,9407.048736,12626.147883,5.797061,0.814154,50.0,13.036101,80.0,19.960408,0,SARIMA
+UHT Milk Full Cream 450 ml,UHT Milk,True,Prophet,3,all months,10,9827.299077,11869.88414,6.044841,0.863087,50.0,9.539448,70.0,13.810112,0,SARIMA
+UHT Milk Full Cream 450 ml,UHT Milk,True,HW-additive,3,all months,10,8148.028666,9912.774423,5.072021,0.719261,40.0,7.853088,80.0,12.010262,0,SARIMA
+UHT Milk Full Cream 450 ml,UHT Milk,True,HW-multiplicative,3,all months,10,9548.62436,11458.117416,5.929906,0.837756,50.0,8.82665,70.0,13.293645,0,SARIMA
+UHT Milk Full Cream 450 ml,UHT Milk,True,Prophet-no-regressor,3,all months,10,13515.457672,15963.688102,8.253962,1.181896,40.0,15.409726,70.0,22.327821,0,SARIMA
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,seasonal naive,3,all months,10,16332.0,23450.427331,37.323365,1.019454,70.0,159.867928,90.0,244.496896,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,HW-selected,3,all months,10,20257.265555,24708.996172,43.611385,1.269276,40.0,65.871924,70.0,99.781903,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,SARIMA,3,all months,10,21232.147112,23515.505188,51.62272,1.328595,70.0,140.086253,100.0,241.0427,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,Prophet,3,all months,10,18781.573781,22516.176306,43.924066,1.167996,50.0,95.108186,70.0,137.806424,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,HW-additive,3,all months,10,18726.250947,23088.202059,40.342114,1.17047,50.0,85.337626,80.0,130.512636,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,HW-multiplicative,3,all months,10,20558.749618,24898.880402,44.005389,1.288969,50.0,75.919154,70.0,114.348167,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,Prophet-no-regressor,3,all months,10,18935.944968,22328.048043,45.236705,1.187682,70.0,101.688695,80.0,147.341211,0,seasonal naive
+Processed Cheese 100 g,Processed Cheese,True,seasonal naive,3,all months,10,1853.3,2200.074885,5.247216,0.559219,100.0,28.898777,100.0,44.196865,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,HW-selected,3,all months,10,1351.924856,1950.031519,4.464919,0.420838,70.0,8.436496,80.0,12.706043,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,SARIMA,3,all months,10,2116.135166,2430.29481,6.756042,0.641128,80.0,18.237209,80.0,27.971278,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,Prophet,3,all months,10,1687.484465,2030.450636,5.453378,0.517041,60.0,10.139122,60.0,14.690876,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,HW-additive,3,all months,10,1661.963321,2295.965803,5.68233,0.51856,60.0,7.286208,70.0,11.143293,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,HW-multiplicative,3,all months,10,1351.924856,1950.031519,4.464919,0.420838,70.0,8.436496,80.0,12.706043,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,SARIMA-alt,3,all months,10,2249.191319,2606.206922,7.076214,0.691346,50.0,11.90797,70.0,18.229454,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,Prophet-no-regressor,3,all months,10,2146.595646,2537.720936,6.900522,0.665054,70.0,15.866562,90.0,22.989744,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,seasonal naive,3,all months,10,12734.9,14646.207069,7.820011,1.008521,80.0,23.485956,100.0,35.91867,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,HW-selected,3,all months,10,4690.93187,5835.660382,2.887874,0.372582,60.0,6.339672,80.0,9.598264,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,SARIMA,3,all months,10,5900.765653,7793.61185,3.719818,0.460155,70.0,11.571004,90.0,17.71091,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,Prophet,3,all months,10,6163.009781,7021.908468,3.767086,0.487961,80.0,10.925043,100.0,15.829768,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,HW-additive,3,all months,10,4712.659685,5111.821385,2.905584,0.373209,60.0,6.475911,90.0,9.904051,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,HW-multiplicative,3,all months,10,3906.876602,5437.023561,2.510007,0.309663,80.0,7.137705,90.0,10.749941,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,Prophet-no-regressor,3,all months,10,7966.902318,10674.404444,5.208396,0.640804,70.0,15.327715,90.0,22.208999,0,HW-selected
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,seasonal naive,3,all months,10,220.1,298.93695,5.607551,0.503574,100.0,32.789793,100.0,50.14766,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,HW-selected,3,all months,10,351.970648,390.821796,8.926991,0.801818,20.0,8.889684,20.0,13.464296,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,SARIMA,3,all months,10,422.400868,475.596771,10.373301,0.961814,20.0,14.573095,50.0,22.314157,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,Prophet,3,all months,10,440.650293,515.483116,11.324625,1.012053,30.0,13.881168,50.0,20.088644,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,HW-additive,3,all months,10,303.601844,362.638634,7.871995,0.700521,30.0,8.911668,40.0,13.62922,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,HW-multiplicative,3,all months,10,351.970648,390.821796,8.926991,0.801818,20.0,8.889684,20.0,13.464296,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,SARIMA-alt,3,all months,10,350.45327,421.660838,9.445489,0.810005,30.0,9.665617,40.0,14.792856,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,Prophet-no-regressor,3,all months,10,478.279322,580.700231,12.587151,1.112563,40.0,15.96254,40.0,23.126424,0,seasonal naive
+Cheese Spread 170 g,Processed Cheese,False,seasonal naive,3,all months,10,480.5,564.546101,5.38198,0.776886,90.0,22.144906,100.0,33.867711,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,HW-selected,3,all months,10,309.821193,395.915927,3.514732,0.499929,70.0,7.64733,70.0,11.558555,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,SARIMA,3,all months,10,284.801462,406.907457,3.266126,0.460512,80.0,12.417118,90.0,19.009047,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,Prophet,3,all months,10,226.547441,264.068031,2.647333,0.369725,90.0,9.391109,100.0,13.581689,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,HW-additive,3,all months,10,287.952106,403.203915,3.304941,0.463931,70.0,7.645698,70.0,11.693086,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,HW-multiplicative,3,all months,10,288.37854,354.090811,3.325256,0.466598,70.0,8.410866,90.0,12.651383,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,Prophet-no-regressor,3,all months,10,464.996311,603.467514,5.223261,0.754744,70.0,14.881122,90.0,21.561887,0,Prophet
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,seasonal naive,3,all months,10,326.0,379.317281,8.158308,1.025366,80.0,22.909282,90.0,35.036724,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,HW-selected,3,all months,10,225.385375,305.440998,6.65818,0.705226,30.0,5.491224,40.0,8.398103,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,SARIMA,3,all months,10,279.776731,329.958357,7.69252,0.872146,40.0,11.533364,70.0,17.652126,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,Prophet,3,all months,10,248.378635,322.764423,6.786905,0.776883,30.0,9.10857,50.0,13.197712,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,HW-additive,3,all months,10,225.385375,305.440998,6.65818,0.705226,30.0,5.491224,40.0,8.398103,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,HW-multiplicative,3,all months,10,251.00627,294.622395,6.873383,0.785605,40.0,7.065632,50.0,10.641381,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,Prophet-no-regressor,3,all months,10,308.584039,411.6556,8.42928,0.96178,50.0,12.13052,60.0,17.576437,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,seasonal naive,3,all months,10,260.5,310.285836,5.515424,0.662238,90.0,25.844234,100.0,39.525345,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,HW-selected,3,all months,10,177.102023,208.045519,4.36088,0.451695,40.0,6.008941,70.0,9.189882,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,SARIMA,3,all months,10,178.702988,230.666954,4.185874,0.45807,70.0,17.461822,100.0,26.765885,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,Prophet,3,all months,10,212.807299,274.701755,4.87074,0.539113,80.0,13.482994,80.0,19.536077,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,HW-additive,3,all months,10,177.102023,208.045519,4.36088,0.451695,40.0,6.008941,70.0,9.189882,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,HW-multiplicative,3,all months,10,183.486065,224.06087,4.101932,0.466229,40.0,7.678759,70.0,11.564799,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,SARIMA-alt,3,all months,10,209.60058,272.622563,4.849428,0.53616,60.0,13.089332,70.0,20.037349,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,Prophet-no-regressor,3,all months,10,215.907713,289.973225,5.185688,0.550843,70.0,15.017306,90.0,21.759206,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,seasonal naive,3,all months,10,136.9,160.249493,4.413707,0.432902,100.0,32.17574,100.0,49.208548,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,HW-selected,3,all months,10,128.296966,172.956116,4.207951,0.396836,70.0,9.447136,80.0,14.159638,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,SARIMA,3,all months,10,144.872852,197.019405,4.344916,0.438402,100.0,29.687773,100.0,45.634766,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,Prophet,3,all months,10,141.424992,211.740832,4.468083,0.440871,80.0,10.273895,90.0,14.878467,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,HW-additive,3,all months,10,170.187565,189.523425,5.999329,0.544162,70.0,12.383258,80.0,18.938558,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,HW-multiplicative,3,all months,10,128.296966,172.956116,4.207951,0.396836,70.0,9.447136,80.0,14.159638,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,SARIMA-alt,3,all months,10,241.078578,277.268491,7.549332,0.748864,50.0,15.944729,70.0,24.420464,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,Prophet-no-regressor,3,all months,10,253.613355,291.729837,8.381397,0.803618,40.0,15.94406,70.0,23.100841,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,seasonal naive,3,all months,10,387.9,415.773135,7.215626,1.03801,90.0,21.766645,100.0,33.289211,0,SARIMA
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,HW-selected,3,all months,10,186.301267,273.139885,3.335931,0.499052,90.0,9.658154,90.0,14.574584,0,SARIMA
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,SARIMA,3,all months,10,176.10297,194.665879,3.176975,0.467255,80.0,13.196774,80.0,20.209327,0,SARIMA
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,Prophet,3,all months,10,218.862931,311.88348,3.545936,0.587824,70.0,14.335535,90.0,20.771343,0,SARIMA
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,HW-additive,3,all months,10,145.308387,203.482891,2.597051,0.388441,80.0,9.418543,90.0,14.404419,0,SARIMA
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,HW-multiplicative,3,all months,10,186.301267,273.139885,3.335931,0.499052,90.0,9.658154,90.0,14.574584,0,SARIMA
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,Prophet-no-regressor,3,all months,10,235.262435,330.431715,4.328538,0.63746,90.0,18.6122,90.0,26.968033,0,SARIMA
+Plastic Container (Chocolate) 1 L,Ice Cream,False,seasonal naive,3,all months,10,586.9,799.189402,6.527836,0.808716,90.0,28.447625,90.0,43.506888,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,HW-selected,3,all months,10,458.633504,607.955098,5.080541,0.615074,70.0,10.352386,70.0,15.591522,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,SARIMA,3,all months,10,612.995885,731.161946,6.752827,0.809566,60.0,18.449177,100.0,28.266204,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,Prophet,3,all months,10,442.958529,702.343884,4.470934,0.595654,70.0,14.447711,80.0,20.933886,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,HW-additive,3,all months,10,361.530863,536.649509,4.030444,0.494242,70.0,9.779215,80.0,14.956019,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,HW-multiplicative,3,all months,10,458.633504,607.955098,5.080541,0.615074,70.0,10.352386,70.0,15.591522,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,Prophet-no-regressor,3,all months,10,608.499532,873.758041,6.270247,0.822307,80.0,17.139666,80.0,24.834405,0,HW-selected
+Plastic Container (Chocolate) 4 L,Ice Cream,False,seasonal naive,3,all months,10,123.4,150.977482,7.24951,0.828688,90.0,27.531166,100.0,42.105285,0,Prophet
+Plastic Container (Chocolate) 4 L,Ice Cream,False,HW-selected,3,all months,10,129.693028,157.987222,7.30497,0.854927,40.0,9.868953,50.0,14.899211,0,Prophet
+Plastic Container (Chocolate) 4 L,Ice Cream,False,SARIMA,3,all months,10,150.30785,176.269588,8.654496,0.994339,60.0,16.081566,70.0,24.631116,0,Prophet
+Plastic Container (Chocolate) 4 L,Ice Cream,False,Prophet,3,all months,10,121.961042,154.155735,6.946436,0.796017,60.0,13.300034,70.0,19.270882,0,Prophet
+Plastic Container (Chocolate) 4 L,Ice Cream,False,HW-additive,3,all months,10,146.144326,190.685574,8.122811,0.967931,50.0,11.196338,50.0,17.123322,0,Prophet
+Plastic Container (Chocolate) 4 L,Ice Cream,False,HW-multiplicative,3,all months,10,129.693028,157.987222,7.30497,0.854927,40.0,9.868953,50.0,14.899211,0,Prophet
+Plastic Container (Chocolate) 4 L,Ice Cream,False,Prophet-no-regressor,3,all months,10,147.013042,162.286702,9.057665,0.972854,50.0,17.621486,70.0,25.532537,0,Prophet
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,seasonal naive,3,all months,10,702.7,929.715387,4.563044,0.449314,100.0,29.858999,100.0,45.665398,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,HW-selected,3,all months,10,896.35039,1082.785924,5.434655,0.560931,60.0,10.757428,80.0,16.426649,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,SARIMA,3,all months,10,1199.24133,1334.865464,7.21979,0.731589,50.0,18.613902,70.0,28.581373,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,Prophet,3,all months,10,733.986767,1070.670982,4.309288,0.438472,90.0,12.567124,90.0,18.185279,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,HW-additive,3,all months,10,897.871351,1016.862315,5.29978,0.554997,60.0,12.290526,80.0,18.796738,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,HW-multiplicative,3,all months,10,936.847262,1166.758261,5.652483,0.593929,50.0,11.192505,70.0,17.039219,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,SARIMA-alt,3,all months,10,1277.268719,1490.058403,7.234601,0.760509,60.0,18.251113,100.0,27.962087,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,Prophet-no-regressor,3,all months,10,975.473034,1093.028338,5.75681,0.578258,70.0,17.262338,100.0,25.012068,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,seasonal naive,3,all months,10,237.1,254.557066,6.928568,0.914279,90.0,22.22186,100.0,33.985401,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,HW-selected,3,all months,10,100.662828,134.40738,2.838985,0.380729,80.0,6.650344,80.0,10.170824,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,SARIMA,3,all months,10,122.768012,165.07288,3.552524,0.460585,90.0,15.255591,100.0,23.361008,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,Prophet,3,all months,10,156.34638,185.539566,4.34815,0.594918,60.0,10.485423,80.0,15.192693,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,HW-additive,3,all months,10,100.662828,134.40738,2.838985,0.380729,80.0,6.650344,80.0,10.170824,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,HW-multiplicative,3,all months,10,135.546173,164.297211,4.065298,0.51739,60.0,8.309296,90.0,12.51445,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,Prophet-no-regressor,3,all months,10,217.457447,269.157317,6.209053,0.83436,50.0,13.962267,80.0,20.230539,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,seasonal naive,3,all months,10,1936.3,2342.918799,8.412397,0.924002,70.0,29.127403,100.0,44.546519,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,HW-selected,3,all months,10,1033.896143,1381.79502,4.323334,0.496077,60.0,10.283893,60.0,15.553644,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,SARIMA,3,all months,10,1320.329846,1550.539223,5.594939,0.634943,80.0,16.953486,100.0,25.968697,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,Prophet,3,all months,10,1374.380295,1833.996561,5.621342,0.654878,60.0,12.74787,70.0,18.470607,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,HW-additive,3,all months,10,1292.563447,1419.835029,5.671329,0.618288,50.0,9.488112,60.0,14.510815,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,HW-multiplicative,3,all months,10,1033.896143,1381.79502,4.323334,0.496077,60.0,10.283893,60.0,15.553644,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,Prophet-no-regressor,3,all months,10,1644.858898,1946.771666,7.044445,0.78371,60.0,15.098446,70.0,21.876789,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,seasonal naive,3,all months,10,314.6,348.199081,9.11846,1.14632,70.0,23.157913,90.0,35.416971,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,HW-selected,3,all months,10,93.453512,129.319712,2.826016,0.336291,70.0,6.633424,80.0,9.990457,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,SARIMA,3,all months,10,129.167238,166.811958,3.687177,0.467604,60.0,12.100897,100.0,18.522197,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,Prophet,3,all months,10,138.691015,156.248285,4.076856,0.503143,80.0,9.688845,90.0,14.038503,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,HW-additive,3,all months,10,90.195464,115.419865,2.580885,0.329452,60.0,6.225066,80.0,9.520417,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,HW-multiplicative,3,all months,10,93.453512,129.319712,2.826016,0.336291,70.0,6.633424,80.0,9.990457,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,Prophet-no-regressor,3,all months,10,157.704592,202.010188,4.780848,0.567472,70.0,13.238908,90.0,19.182324,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,seasonal naive,3,all months,10,2201.3,2576.071796,7.959542,1.019839,70.0,24.57198,100.0,37.579601,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,HW-selected,3,all months,10,1115.542936,1558.485926,3.926454,0.510163,70.0,8.933191,70.0,13.454092,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,SARIMA,3,all months,10,1080.450867,1262.101396,4.07011,0.492491,90.0,16.169494,100.0,24.764949,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,Prophet,3,all months,10,1237.600828,1464.050704,4.600369,0.56593,50.0,10.113643,70.0,14.654086,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,HW-additive,3,all months,10,1361.459379,1729.868956,4.813906,0.620182,70.0,9.133859,70.0,13.969031,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,HW-multiplicative,3,all months,10,1115.542936,1558.485926,3.926454,0.510163,70.0,8.933191,70.0,13.454092,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,Prophet-no-regressor,3,all months,10,2174.185854,2410.846152,8.026623,1.005458,50.0,16.494945,70.0,23.900249,0,HW-selected
+Processed Cheese 50 g,Processed Cheese,False,seasonal naive,3,all months,10,3473.8,4250.739159,7.311628,0.913729,90.0,24.323246,90.0,37.199195,0,Prophet
+Processed Cheese 50 g,Processed Cheese,False,HW-selected,3,all months,10,2116.275968,2670.811501,4.854534,0.556135,30.0,6.027576,60.0,9.218383,0,Prophet
+Processed Cheese 50 g,Processed Cheese,False,SARIMA,3,all months,10,2300.67656,3068.590403,5.333332,0.60069,60.0,12.750972,70.0,19.519428,0,Prophet
+Processed Cheese 50 g,Processed Cheese,False,Prophet,3,all months,10,1931.663733,2430.286755,4.44635,0.502999,70.0,10.074323,80.0,14.597125,0,Prophet
+Processed Cheese 50 g,Processed Cheese,False,HW-additive,3,all months,10,2116.275968,2670.811501,4.854534,0.556135,30.0,6.027576,60.0,9.218383,0,Prophet
+Processed Cheese 50 g,Processed Cheese,False,HW-multiplicative,3,all months,10,2104.338601,2590.638978,4.769459,0.552168,60.0,7.579904,60.0,11.415938,0,Prophet
+Processed Cheese 50 g,Processed Cheese,False,Prophet-no-regressor,3,all months,10,2587.768781,3100.757492,5.951319,0.673701,60.0,11.427441,90.0,16.557721,0,Prophet
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,seasonal naive,3,all months,10,538.6,726.745898,8.542377,0.795222,70.0,36.387852,100.0,55.650418,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,HW-selected,3,all months,10,426.805043,551.769386,7.871655,0.637873,50.0,13.318987,60.0,20.059491,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,SARIMA,3,all months,10,508.275065,628.194952,8.544225,0.752237,70.0,20.786442,90.0,31.884627,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,Prophet,3,all months,10,451.328259,547.216882,8.404274,0.674172,60.0,14.711679,60.0,21.316385,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,HW-additive,3,all months,10,495.688089,596.900291,9.311137,0.740531,40.0,13.262226,50.0,20.282825,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,HW-multiplicative,3,all months,10,426.805043,551.769386,7.871655,0.637873,50.0,13.318987,60.0,20.059491,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,Prophet-no-regressor,3,all months,10,472.811363,608.06055,8.979128,0.704282,70.0,16.690051,70.0,24.182946,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,seasonal naive,3,all months,10,391.3,482.250039,6.15365,0.553791,100.0,33.196191,100.0,50.769192,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,HW-selected,3,all months,10,357.238824,404.310695,5.167287,0.486817,60.0,10.278731,80.0,15.481398,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,SARIMA,3,all months,10,508.023774,636.369051,7.180355,0.674424,50.0,12.377406,60.0,18.953681,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,Prophet,3,all months,10,354.863443,500.539334,4.944816,0.47844,70.0,14.675089,70.0,21.263235,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,HW-additive,3,all months,10,290.154479,379.406012,4.453369,0.396942,70.0,10.248048,80.0,15.673037,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,HW-multiplicative,3,all months,10,357.238824,404.310695,5.167287,0.486817,60.0,10.278731,80.0,15.481398,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,Prophet-no-regressor,3,all months,10,487.288517,633.826876,7.089127,0.671121,50.0,17.312796,80.0,25.085239,0,HW-selected
+Set Yoghurt Flavoured 80 g,Yoghurt,False,seasonal naive,3,all months,10,19624.3,27259.491864,3.848289,0.968598,90.0,14.745629,90.0,22.551494,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,HW-selected,3,all months,10,14484.532954,19677.12587,2.915998,0.716792,60.0,7.228106,90.0,11.054435,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,SARIMA,3,all months,10,28445.15715,34420.126764,5.598754,1.410862,50.0,10.733999,60.0,16.436906,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,Prophet,3,all months,10,13180.807408,16749.034225,2.63977,0.646118,90.0,8.280601,90.0,11.998049,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,HW-additive,3,all months,10,14484.532954,19677.12587,2.915998,0.716792,60.0,7.228106,90.0,11.054435,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,HW-multiplicative,3,all months,10,14086.848162,19226.375326,2.837069,0.697087,70.0,8.099422,90.0,12.198567,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,SARIMA-alt,3,all months,10,20997.781542,24830.944607,4.036272,1.025202,70.0,11.91896,100.0,18.24353,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,Prophet-no-regressor,3,all months,10,10617.932525,15280.133927,2.141278,0.523983,90.0,8.647082,90.0,12.529113,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,seasonal naive,3,all months,10,18087.2,22141.887404,8.20471,1.250636,80.0,21.461362,80.0,32.822321,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,HW-selected,3,all months,10,11718.772878,14904.278201,5.456336,0.808303,50.0,7.044401,50.0,10.659225,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,SARIMA,3,all months,10,16345.239664,18545.789771,8.025858,1.124916,50.0,13.469385,70.0,20.620303,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,Prophet,3,all months,10,11118.878587,15856.225166,5.334724,0.765016,70.0,11.647235,80.0,16.876188,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,HW-additive,3,all months,10,12544.989162,16758.316717,5.871857,0.86464,50.0,7.599083,50.0,11.621794,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,HW-multiplicative,3,all months,10,11636.821716,14462.59547,5.427013,0.801069,50.0,7.813804,50.0,11.768244,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,Prophet-no-regressor,3,all months,10,16065.59388,20856.315579,7.656631,1.107096,70.0,13.197553,80.0,19.122513,0,Prophet
+UHT Milk Vanilla 180 ml,UHT Milk,False,seasonal naive,3,all months,10,4884.0,6943.186041,3.722642,0.302415,100.0,36.256003,100.0,55.448771,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,HW-selected,3,all months,10,8021.476884,11181.530551,6.527956,0.492174,60.0,11.529034,70.0,17.56757,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,SARIMA,3,all months,10,9748.555257,13936.04789,7.924932,0.597141,70.0,16.409702,80.0,25.138672,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,Prophet,3,all months,10,11592.316211,12733.449942,9.424875,0.730623,30.0,12.624931,50.0,18.27381,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,HW-additive,3,all months,10,10218.230114,12349.547418,8.605626,0.646091,40.0,10.219481,60.0,15.629347,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,HW-multiplicative,3,all months,10,8924.534475,12145.937972,7.175779,0.544146,60.0,12.307449,70.0,18.739415,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,SARIMA-alt,3,all months,10,11034.739169,14621.51937,9.057452,0.682094,60.0,15.956243,70.0,24.439881,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,Prophet-no-regressor,3,all months,10,13020.734669,15042.275041,10.70481,0.835361,50.0,16.037483,60.0,23.237282,0,seasonal naive
+Set Yoghurt Plain 80 g,Yoghurt,True,seasonal naive,3,events excluded,9,25376.222222,41202.54651,2.948097,0.954411,88.888889,10.363218,88.888889,15.849175,0,HW-selected
+Set Yoghurt Plain 80 g,Yoghurt,True,HW-selected,3,events excluded,9,22087.238794,31065.115686,2.576476,0.833998,66.666667,5.766127,66.666667,8.81853,0,HW-selected
+Set Yoghurt Plain 80 g,Yoghurt,True,SARIMA,3,events excluded,9,28271.744202,45874.86797,3.283374,1.073714,77.777778,8.418775,77.777778,12.883183,0,HW-selected
+Set Yoghurt Plain 80 g,Yoghurt,True,Prophet,3,events excluded,9,21683.573776,24094.938568,2.492025,0.823384,88.888889,7.183435,100.0,10.404699,0,HW-selected
+Set Yoghurt Plain 80 g,Yoghurt,True,HW-additive,3,events excluded,9,22087.238794,31065.115686,2.576476,0.833998,66.666667,5.766127,66.666667,8.81853,0,HW-selected
+Set Yoghurt Plain 80 g,Yoghurt,True,HW-multiplicative,3,events excluded,9,22047.627315,30863.941559,2.572478,0.832764,66.666667,6.381748,66.666667,9.611583,0,HW-selected
+Set Yoghurt Plain 80 g,Yoghurt,True,SARIMA-alt,3,events excluded,9,27000.098997,34411.262923,3.048771,1.016187,77.777778,9.928329,88.888889,15.192788,0,HW-selected
+Set Yoghurt Plain 80 g,Yoghurt,True,Prophet-no-regressor,3,events excluded,9,24572.552028,28779.796877,2.80979,0.931924,77.777778,9.633223,100.0,13.957979,0,HW-selected
+UHT Milk Full Cream 450 ml,UHT Milk,True,seasonal naive,3,events excluded,10,12757.6,17456.484045,7.942237,1.147332,70.0,23.334385,90.0,35.686863,0,SARIMA
+UHT Milk Full Cream 450 ml,UHT Milk,True,HW-selected,3,events excluded,10,9695.103533,11516.905234,6.032651,0.85086,50.0,8.768755,70.0,13.226203,0,SARIMA
+UHT Milk Full Cream 450 ml,UHT Milk,True,SARIMA,3,events excluded,10,9407.048736,12626.147883,5.797061,0.814154,50.0,13.036101,80.0,19.960408,0,SARIMA
+UHT Milk Full Cream 450 ml,UHT Milk,True,Prophet,3,events excluded,10,9827.299077,11869.88414,6.044841,0.863087,50.0,9.539448,70.0,13.810112,0,SARIMA
+UHT Milk Full Cream 450 ml,UHT Milk,True,HW-additive,3,events excluded,10,8148.028666,9912.774423,5.072021,0.719261,40.0,7.853088,80.0,12.010262,0,SARIMA
+UHT Milk Full Cream 450 ml,UHT Milk,True,HW-multiplicative,3,events excluded,10,9548.62436,11458.117416,5.929906,0.837756,50.0,8.82665,70.0,13.293645,0,SARIMA
+UHT Milk Full Cream 450 ml,UHT Milk,True,Prophet-no-regressor,3,events excluded,10,13515.457672,15963.688102,8.253962,1.181896,40.0,15.409726,70.0,22.327821,0,SARIMA
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,seasonal naive,3,events excluded,10,16332.0,23450.427331,37.323365,1.019454,70.0,159.867928,90.0,244.496896,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,HW-selected,3,events excluded,10,20257.265555,24708.996172,43.611385,1.269276,40.0,65.871924,70.0,99.781903,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,SARIMA,3,events excluded,10,21232.147112,23515.505188,51.62272,1.328595,70.0,140.086253,100.0,241.0427,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,Prophet,3,events excluded,10,18781.573781,22516.176306,43.924066,1.167996,50.0,95.108186,70.0,137.806424,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,HW-additive,3,events excluded,10,18726.250947,23088.202059,40.342114,1.17047,50.0,85.337626,80.0,130.512636,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,HW-multiplicative,3,events excluded,10,20558.749618,24898.880402,44.005389,1.288969,50.0,75.919154,70.0,114.348167,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,Prophet-no-regressor,3,events excluded,10,18935.944968,22328.048043,45.236705,1.187682,70.0,101.688695,80.0,147.341211,0,seasonal naive
+Processed Cheese 100 g,Processed Cheese,True,seasonal naive,3,events excluded,10,1853.3,2200.074885,5.247216,0.559219,100.0,28.898777,100.0,44.196865,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,HW-selected,3,events excluded,10,1351.924856,1950.031519,4.464919,0.420838,70.0,8.436496,80.0,12.706043,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,SARIMA,3,events excluded,10,2116.135166,2430.29481,6.756042,0.641128,80.0,18.237209,80.0,27.971278,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,Prophet,3,events excluded,10,1687.484465,2030.450636,5.453378,0.517041,60.0,10.139122,60.0,14.690876,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,HW-additive,3,events excluded,10,1661.963321,2295.965803,5.68233,0.51856,60.0,7.286208,70.0,11.143293,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,HW-multiplicative,3,events excluded,10,1351.924856,1950.031519,4.464919,0.420838,70.0,8.436496,80.0,12.706043,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,SARIMA-alt,3,events excluded,10,2249.191319,2606.206922,7.076214,0.691346,50.0,11.90797,70.0,18.229454,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,Prophet-no-regressor,3,events excluded,10,2146.595646,2537.720936,6.900522,0.665054,70.0,15.866562,90.0,22.989744,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,seasonal naive,3,events excluded,10,12734.9,14646.207069,7.820011,1.008521,80.0,23.485956,100.0,35.91867,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,HW-selected,3,events excluded,10,4690.93187,5835.660382,2.887874,0.372582,60.0,6.339672,80.0,9.598264,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,SARIMA,3,events excluded,10,5900.765653,7793.61185,3.719818,0.460155,70.0,11.571004,90.0,17.71091,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,Prophet,3,events excluded,10,6163.009781,7021.908468,3.767086,0.487961,80.0,10.925043,100.0,15.829768,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,HW-additive,3,events excluded,10,4712.659685,5111.821385,2.905584,0.373209,60.0,6.475911,90.0,9.904051,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,HW-multiplicative,3,events excluded,10,3906.876602,5437.023561,2.510007,0.309663,80.0,7.137705,90.0,10.749941,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,Prophet-no-regressor,3,events excluded,10,7966.902318,10674.404444,5.208396,0.640804,70.0,15.327715,90.0,22.208999,0,HW-selected
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,seasonal naive,3,events excluded,9,186.0,261.598505,3.91158,0.408299,100.0,31.020272,100.0,47.441413,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,HW-selected,3,events excluded,9,319.182381,350.986481,7.071508,0.705226,22.222222,8.519861,22.222222,12.872755,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,SARIMA,3,events excluded,9,399.020372,454.78383,8.74118,0.887087,22.222222,14.275685,55.555556,21.859148,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,Prophet,3,events excluded,9,387.049724,447.858748,8.521067,0.859623,33.333333,12.87635,55.555556,18.643561,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,HW-additive,3,events excluded,9,269.000537,322.632583,6.040331,0.601872,33.333333,8.262949,44.444444,12.63709,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,HW-multiplicative,3,events excluded,9,319.182381,350.986481,7.071508,0.705226,22.222222,8.519861,22.222222,12.872755,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,SARIMA-alt,3,events excluded,9,295.202152,343.08417,6.764676,0.656745,33.333333,8.991389,44.444444,13.760821,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,Prophet-no-regressor,3,events excluded,9,398.810058,465.197555,8.733786,0.893693,44.444444,14.784918,44.444444,21.420845,0,seasonal naive
+Cheese Spread 170 g,Processed Cheese,False,seasonal naive,3,events excluded,10,480.5,564.546101,5.38198,0.776886,90.0,22.144906,100.0,33.867711,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,HW-selected,3,events excluded,10,309.821193,395.915927,3.514732,0.499929,70.0,7.64733,70.0,11.558555,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,SARIMA,3,events excluded,10,284.801462,406.907457,3.266126,0.460512,80.0,12.417118,90.0,19.009047,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,Prophet,3,events excluded,10,226.547441,264.068031,2.647333,0.369725,90.0,9.391109,100.0,13.581689,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,HW-additive,3,events excluded,10,287.952106,403.203915,3.304941,0.463931,70.0,7.645698,70.0,11.693086,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,HW-multiplicative,3,events excluded,10,288.37854,354.090811,3.325256,0.466598,70.0,8.410866,90.0,12.651383,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,Prophet-no-regressor,3,events excluded,10,464.996311,603.467514,5.223261,0.754744,70.0,14.881122,90.0,21.561887,0,Prophet
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,seasonal naive,3,events excluded,9,317.666667,376.831085,7.305089,1.000471,77.777778,21.447523,88.888889,32.801156,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,HW-selected,3,events excluded,9,169.348149,210.937104,4.195765,0.530959,33.333333,5.056434,44.444444,7.733149,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,SARIMA,3,events excluded,9,237.306168,268.83815,5.642154,0.739866,44.444444,11.144284,77.777778,17.056542,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,Prophet,3,events excluded,9,193.938034,234.903481,4.300949,0.607592,33.333333,8.506156,55.555556,12.324837,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,HW-additive,3,events excluded,9,169.348149,210.937104,4.195765,0.530959,33.333333,5.056434,44.444444,7.733149,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,HW-multiplicative,3,events excluded,9,213.902403,241.722409,5.07021,0.670391,44.444444,6.790118,55.555556,10.226435,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,Prophet-no-regressor,3,events excluded,9,237.685983,297.848916,5.211634,0.740913,55.555556,11.367013,66.666667,16.470159,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,seasonal naive,3,events excluded,10,260.5,310.285836,5.515424,0.662238,90.0,25.844234,100.0,39.525345,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,HW-selected,3,events excluded,10,177.102023,208.045519,4.36088,0.451695,40.0,6.008941,70.0,9.189882,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,SARIMA,3,events excluded,10,178.702988,230.666954,4.185874,0.45807,70.0,17.461822,100.0,26.765885,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,Prophet,3,events excluded,10,212.807299,274.701755,4.87074,0.539113,80.0,13.482994,80.0,19.536077,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,HW-additive,3,events excluded,10,177.102023,208.045519,4.36088,0.451695,40.0,6.008941,70.0,9.189882,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,HW-multiplicative,3,events excluded,10,183.486065,224.06087,4.101932,0.466229,40.0,7.678759,70.0,11.564799,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,SARIMA-alt,3,events excluded,10,209.60058,272.622563,4.849428,0.53616,60.0,13.089332,70.0,20.037349,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,Prophet-no-regressor,3,events excluded,10,215.907713,289.973225,5.185688,0.550843,70.0,15.017306,90.0,21.759206,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,seasonal naive,3,events excluded,10,136.9,160.249493,4.413707,0.432902,100.0,32.17574,100.0,49.208548,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,HW-selected,3,events excluded,10,128.296966,172.956116,4.207951,0.396836,70.0,9.447136,80.0,14.159638,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,SARIMA,3,events excluded,10,144.872852,197.019405,4.344916,0.438402,100.0,29.687773,100.0,45.634766,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,Prophet,3,events excluded,10,141.424992,211.740832,4.468083,0.440871,80.0,10.273895,90.0,14.878467,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,HW-additive,3,events excluded,10,170.187565,189.523425,5.999329,0.544162,70.0,12.383258,80.0,18.938558,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,HW-multiplicative,3,events excluded,10,128.296966,172.956116,4.207951,0.396836,70.0,9.447136,80.0,14.159638,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,SARIMA-alt,3,events excluded,10,241.078578,277.268491,7.549332,0.748864,50.0,15.944729,70.0,24.420464,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,Prophet-no-regressor,3,events excluded,10,253.613355,291.729837,8.381397,0.803618,40.0,15.94406,70.0,23.100841,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,seasonal naive,3,events excluded,10,387.9,415.773135,7.215626,1.03801,90.0,21.766645,100.0,33.289211,0,SARIMA
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,HW-selected,3,events excluded,10,186.301267,273.139885,3.335931,0.499052,90.0,9.658154,90.0,14.574584,0,SARIMA
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,SARIMA,3,events excluded,10,176.10297,194.665879,3.176975,0.467255,80.0,13.196774,80.0,20.209327,0,SARIMA
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,Prophet,3,events excluded,10,218.862931,311.88348,3.545936,0.587824,70.0,14.335535,90.0,20.771343,0,SARIMA
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,HW-additive,3,events excluded,10,145.308387,203.482891,2.597051,0.388441,80.0,9.418543,90.0,14.404419,0,SARIMA
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,HW-multiplicative,3,events excluded,10,186.301267,273.139885,3.335931,0.499052,90.0,9.658154,90.0,14.574584,0,SARIMA
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,Prophet-no-regressor,3,events excluded,10,235.262435,330.431715,4.328538,0.63746,90.0,18.6122,90.0,26.968033,0,SARIMA
+Plastic Container (Chocolate) 1 L,Ice Cream,False,seasonal naive,3,events excluded,10,586.9,799.189402,6.527836,0.808716,90.0,28.447625,90.0,43.506888,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,HW-selected,3,events excluded,10,458.633504,607.955098,5.080541,0.615074,70.0,10.352386,70.0,15.591522,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,SARIMA,3,events excluded,10,612.995885,731.161946,6.752827,0.809566,60.0,18.449177,100.0,28.266204,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,Prophet,3,events excluded,10,442.958529,702.343884,4.470934,0.595654,70.0,14.447711,80.0,20.933886,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,HW-additive,3,events excluded,10,361.530863,536.649509,4.030444,0.494242,70.0,9.779215,80.0,14.956019,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,HW-multiplicative,3,events excluded,10,458.633504,607.955098,5.080541,0.615074,70.0,10.352386,70.0,15.591522,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,Prophet-no-regressor,3,events excluded,10,608.499532,873.758041,6.270247,0.822307,80.0,17.139666,80.0,24.834405,0,HW-selected
+Plastic Container (Chocolate) 4 L,Ice Cream,False,seasonal naive,3,events excluded,10,123.4,150.977482,7.24951,0.828688,90.0,27.531166,100.0,42.105285,0,Prophet
+Plastic Container (Chocolate) 4 L,Ice Cream,False,HW-selected,3,events excluded,10,129.693028,157.987222,7.30497,0.854927,40.0,9.868953,50.0,14.899211,0,Prophet
+Plastic Container (Chocolate) 4 L,Ice Cream,False,SARIMA,3,events excluded,10,150.30785,176.269588,8.654496,0.994339,60.0,16.081566,70.0,24.631116,0,Prophet
+Plastic Container (Chocolate) 4 L,Ice Cream,False,Prophet,3,events excluded,10,121.961042,154.155735,6.946436,0.796017,60.0,13.300034,70.0,19.270882,0,Prophet
+Plastic Container (Chocolate) 4 L,Ice Cream,False,HW-additive,3,events excluded,10,146.144326,190.685574,8.122811,0.967931,50.0,11.196338,50.0,17.123322,0,Prophet
+Plastic Container (Chocolate) 4 L,Ice Cream,False,HW-multiplicative,3,events excluded,10,129.693028,157.987222,7.30497,0.854927,40.0,9.868953,50.0,14.899211,0,Prophet
+Plastic Container (Chocolate) 4 L,Ice Cream,False,Prophet-no-regressor,3,events excluded,10,147.013042,162.286702,9.057665,0.972854,50.0,17.621486,70.0,25.532537,0,Prophet
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,seasonal naive,3,events excluded,10,702.7,929.715387,4.563044,0.449314,100.0,29.858999,100.0,45.665398,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,HW-selected,3,events excluded,10,896.35039,1082.785924,5.434655,0.560931,60.0,10.757428,80.0,16.426649,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,SARIMA,3,events excluded,10,1199.24133,1334.865464,7.21979,0.731589,50.0,18.613902,70.0,28.581373,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,Prophet,3,events excluded,10,733.986767,1070.670982,4.309288,0.438472,90.0,12.567124,90.0,18.185279,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,HW-additive,3,events excluded,10,897.871351,1016.862315,5.29978,0.554997,60.0,12.290526,80.0,18.796738,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,HW-multiplicative,3,events excluded,10,936.847262,1166.758261,5.652483,0.593929,50.0,11.192505,70.0,17.039219,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,SARIMA-alt,3,events excluded,10,1277.268719,1490.058403,7.234601,0.760509,60.0,18.251113,100.0,27.962087,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,Prophet-no-regressor,3,events excluded,10,975.473034,1093.028338,5.75681,0.578258,70.0,17.262338,100.0,25.012068,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,seasonal naive,3,events excluded,10,237.1,254.557066,6.928568,0.914279,90.0,22.22186,100.0,33.985401,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,HW-selected,3,events excluded,10,100.662828,134.40738,2.838985,0.380729,80.0,6.650344,80.0,10.170824,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,SARIMA,3,events excluded,10,122.768012,165.07288,3.552524,0.460585,90.0,15.255591,100.0,23.361008,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,Prophet,3,events excluded,10,156.34638,185.539566,4.34815,0.594918,60.0,10.485423,80.0,15.192693,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,HW-additive,3,events excluded,10,100.662828,134.40738,2.838985,0.380729,80.0,6.650344,80.0,10.170824,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,HW-multiplicative,3,events excluded,10,135.546173,164.297211,4.065298,0.51739,60.0,8.309296,90.0,12.51445,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,Prophet-no-regressor,3,events excluded,10,217.457447,269.157317,6.209053,0.83436,50.0,13.962267,80.0,20.230539,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,seasonal naive,3,events excluded,10,1936.3,2342.918799,8.412397,0.924002,70.0,29.127403,100.0,44.546519,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,HW-selected,3,events excluded,10,1033.896143,1381.79502,4.323334,0.496077,60.0,10.283893,60.0,15.553644,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,SARIMA,3,events excluded,10,1320.329846,1550.539223,5.594939,0.634943,80.0,16.953486,100.0,25.968697,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,Prophet,3,events excluded,10,1374.380295,1833.996561,5.621342,0.654878,60.0,12.74787,70.0,18.470607,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,HW-additive,3,events excluded,10,1292.563447,1419.835029,5.671329,0.618288,50.0,9.488112,60.0,14.510815,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,HW-multiplicative,3,events excluded,10,1033.896143,1381.79502,4.323334,0.496077,60.0,10.283893,60.0,15.553644,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,Prophet-no-regressor,3,events excluded,10,1644.858898,1946.771666,7.044445,0.78371,60.0,15.098446,70.0,21.876789,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,seasonal naive,3,events excluded,10,314.6,348.199081,9.11846,1.14632,70.0,23.157913,90.0,35.416971,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,HW-selected,3,events excluded,10,93.453512,129.319712,2.826016,0.336291,70.0,6.633424,80.0,9.990457,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,SARIMA,3,events excluded,10,129.167238,166.811958,3.687177,0.467604,60.0,12.100897,100.0,18.522197,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,Prophet,3,events excluded,10,138.691015,156.248285,4.076856,0.503143,80.0,9.688845,90.0,14.038503,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,HW-additive,3,events excluded,10,90.195464,115.419865,2.580885,0.329452,60.0,6.225066,80.0,9.520417,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,HW-multiplicative,3,events excluded,10,93.453512,129.319712,2.826016,0.336291,70.0,6.633424,80.0,9.990457,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,Prophet-no-regressor,3,events excluded,10,157.704592,202.010188,4.780848,0.567472,70.0,13.238908,90.0,19.182324,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,seasonal naive,3,events excluded,10,2201.3,2576.071796,7.959542,1.019839,70.0,24.57198,100.0,37.579601,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,HW-selected,3,events excluded,10,1115.542936,1558.485926,3.926454,0.510163,70.0,8.933191,70.0,13.454092,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,SARIMA,3,events excluded,10,1080.450867,1262.101396,4.07011,0.492491,90.0,16.169494,100.0,24.764949,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,Prophet,3,events excluded,10,1237.600828,1464.050704,4.600369,0.56593,50.0,10.113643,70.0,14.654086,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,HW-additive,3,events excluded,10,1361.459379,1729.868956,4.813906,0.620182,70.0,9.133859,70.0,13.969031,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,HW-multiplicative,3,events excluded,10,1115.542936,1558.485926,3.926454,0.510163,70.0,8.933191,70.0,13.454092,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,Prophet-no-regressor,3,events excluded,10,2174.185854,2410.846152,8.026623,1.005458,50.0,16.494945,70.0,23.900249,0,HW-selected
+Processed Cheese 50 g,Processed Cheese,False,seasonal naive,3,events excluded,10,3473.8,4250.739159,7.311628,0.913729,90.0,24.323246,90.0,37.199195,0,Prophet
+Processed Cheese 50 g,Processed Cheese,False,HW-selected,3,events excluded,10,2116.275968,2670.811501,4.854534,0.556135,30.0,6.027576,60.0,9.218383,0,Prophet
+Processed Cheese 50 g,Processed Cheese,False,SARIMA,3,events excluded,10,2300.67656,3068.590403,5.333332,0.60069,60.0,12.750972,70.0,19.519428,0,Prophet
+Processed Cheese 50 g,Processed Cheese,False,Prophet,3,events excluded,10,1931.663733,2430.286755,4.44635,0.502999,70.0,10.074323,80.0,14.597125,0,Prophet
+Processed Cheese 50 g,Processed Cheese,False,HW-additive,3,events excluded,10,2116.275968,2670.811501,4.854534,0.556135,30.0,6.027576,60.0,9.218383,0,Prophet
+Processed Cheese 50 g,Processed Cheese,False,HW-multiplicative,3,events excluded,10,2104.338601,2590.638978,4.769459,0.552168,60.0,7.579904,60.0,11.415938,0,Prophet
+Processed Cheese 50 g,Processed Cheese,False,Prophet-no-regressor,3,events excluded,10,2587.768781,3100.757492,5.951319,0.673701,60.0,11.427441,90.0,16.557721,0,Prophet
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,seasonal naive,3,events excluded,10,538.6,726.745898,8.542377,0.795222,70.0,36.387852,100.0,55.650418,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,HW-selected,3,events excluded,10,426.805043,551.769386,7.871655,0.637873,50.0,13.318987,60.0,20.059491,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,SARIMA,3,events excluded,10,508.275065,628.194952,8.544225,0.752237,70.0,20.786442,90.0,31.884627,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,Prophet,3,events excluded,10,451.328259,547.216882,8.404274,0.674172,60.0,14.711679,60.0,21.316385,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,HW-additive,3,events excluded,10,495.688089,596.900291,9.311137,0.740531,40.0,13.262226,50.0,20.282825,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,HW-multiplicative,3,events excluded,10,426.805043,551.769386,7.871655,0.637873,50.0,13.318987,60.0,20.059491,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,Prophet-no-regressor,3,events excluded,10,472.811363,608.06055,8.979128,0.704282,70.0,16.690051,70.0,24.182946,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,seasonal naive,3,events excluded,10,391.3,482.250039,6.15365,0.553791,100.0,33.196191,100.0,50.769192,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,HW-selected,3,events excluded,10,357.238824,404.310695,5.167287,0.486817,60.0,10.278731,80.0,15.481398,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,SARIMA,3,events excluded,10,508.023774,636.369051,7.180355,0.674424,50.0,12.377406,60.0,18.953681,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,Prophet,3,events excluded,10,354.863443,500.539334,4.944816,0.47844,70.0,14.675089,70.0,21.263235,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,HW-additive,3,events excluded,10,290.154479,379.406012,4.453369,0.396942,70.0,10.248048,80.0,15.673037,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,HW-multiplicative,3,events excluded,10,357.238824,404.310695,5.167287,0.486817,60.0,10.278731,80.0,15.481398,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,Prophet-no-regressor,3,events excluded,10,487.288517,633.826876,7.089127,0.671121,50.0,17.312796,80.0,25.085239,0,HW-selected
+Set Yoghurt Flavoured 80 g,Yoghurt,False,seasonal naive,3,events excluded,9,17940.888889,26292.158404,3.45741,0.886113,88.888889,14.596457,88.888889,22.323354,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,HW-selected,3,events excluded,9,11078.396519,14276.222711,2.177586,0.549666,66.666667,7.178001,100.0,10.977805,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,SARIMA,3,events excluded,9,26613.062115,33046.07186,5.163269,1.32198,55.555556,11.664313,66.666667,17.861984,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,Prophet,3,events excluded,9,10209.403829,11601.821905,1.993438,0.499656,100.0,8.213017,100.0,11.900117,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,HW-additive,3,events excluded,9,11078.396519,14276.222711,2.177586,0.549666,66.666667,7.178001,100.0,10.977805,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,HW-multiplicative,3,events excluded,9,10727.531469,13873.278772,2.109165,0.53225,77.777778,8.046992,100.0,12.119599,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,SARIMA-alt,3,events excluded,9,19727.42151,23837.381763,3.721449,0.961821,77.777778,11.828175,100.0,18.104646,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,Prophet-no-regressor,3,events excluded,9,7424.854167,9344.985024,1.452921,0.367055,100.0,8.576256,100.0,12.426488,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,seasonal naive,3,events excluded,10,18087.2,22141.887404,8.20471,1.250636,80.0,21.461362,80.0,32.822321,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,HW-selected,3,events excluded,10,11718.772878,14904.278201,5.456336,0.808303,50.0,7.044401,50.0,10.659225,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,SARIMA,3,events excluded,10,16345.239664,18545.789771,8.025858,1.124916,50.0,13.469385,70.0,20.620303,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,Prophet,3,events excluded,10,11118.878587,15856.225166,5.334724,0.765016,70.0,11.647235,80.0,16.876188,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,HW-additive,3,events excluded,10,12544.989162,16758.316717,5.871857,0.86464,50.0,7.599083,50.0,11.621794,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,HW-multiplicative,3,events excluded,10,11636.821716,14462.59547,5.427013,0.801069,50.0,7.813804,50.0,11.768244,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,Prophet-no-regressor,3,events excluded,10,16065.59388,20856.315579,7.656631,1.107096,70.0,13.197553,80.0,19.122513,0,Prophet
+UHT Milk Vanilla 180 ml,UHT Milk,False,seasonal naive,3,events excluded,10,4884.0,6943.186041,3.722642,0.302415,100.0,36.256003,100.0,55.448771,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,HW-selected,3,events excluded,10,8021.476884,11181.530551,6.527956,0.492174,60.0,11.529034,70.0,17.56757,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,SARIMA,3,events excluded,10,9748.555257,13936.04789,7.924932,0.597141,70.0,16.409702,80.0,25.138672,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,Prophet,3,events excluded,10,11592.316211,12733.449942,9.424875,0.730623,30.0,12.624931,50.0,18.27381,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,HW-additive,3,events excluded,10,10218.230114,12349.547418,8.605626,0.646091,40.0,10.219481,60.0,15.629347,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,HW-multiplicative,3,events excluded,10,8924.534475,12145.937972,7.175779,0.544146,60.0,12.307449,70.0,18.739415,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,SARIMA-alt,3,events excluded,10,11034.739169,14621.51937,9.057452,0.682094,60.0,15.956243,70.0,24.439881,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,Prophet-no-regressor,3,events excluded,10,13020.734669,15042.275041,10.70481,0.835361,50.0,16.037483,60.0,23.237282,0,seasonal naive
+Set Yoghurt Plain 80 g,Yoghurt,True,seasonal naive,1-3,all months,30,28332.3,41202.717509,3.379708,1.083225,83.333333,10.498677,83.333333,16.056342,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,HW-selected,1-3,all months,30,30252.852186,42585.292088,3.641659,1.161954,63.333333,5.818317,63.333333,8.898349,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,SARIMA,1-3,all months,30,29812.203364,42614.507591,3.53226,1.14321,66.666667,8.213719,70.0,12.568994,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,Prophet,1-3,all months,30,27681.567595,35932.78412,3.307063,1.061871,76.666667,7.093378,86.666667,10.583968,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,HW-additive,1-3,all months,30,30252.852186,42585.292088,3.641659,1.161954,63.333333,5.818317,63.333333,8.898349,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,HW-multiplicative,1-3,all months,30,30410.209978,42514.357203,3.659939,1.167838,63.333333,6.357947,63.333333,9.726414,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,SARIMA-alt,1-3,all months,30,28004.772349,37049.440607,3.277932,1.071379,73.333333,10.349812,86.666667,15.838431,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,Prophet-no-regressor,1-3,all months,30,28244.440308,36348.996483,3.363488,1.080422,76.666667,9.544727,90.0,14.242331,0,Prophet
+UHT Milk Full Cream 450 ml,UHT Milk,True,seasonal naive,1-3,all months,30,11782.433333,16573.552213,7.470226,1.06678,73.333333,23.758619,90.0,36.335672,0,HW-selected
+UHT Milk Full Cream 450 ml,UHT Milk,True,HW-selected,1-3,all months,30,9248.384688,11253.076569,5.807893,0.821455,53.333333,8.706672,73.333333,13.319009,0,HW-selected
+UHT Milk Full Cream 450 ml,UHT Milk,True,SARIMA,1-3,all months,30,10305.214913,12887.116397,6.413054,0.907092,50.0,13.161767,80.0,20.152756,0,HW-selected
+UHT Milk Full Cream 450 ml,UHT Milk,True,Prophet,1-3,all months,30,9545.773243,11610.263405,5.944985,0.844491,50.0,9.475789,70.0,14.141645,0,HW-selected
+UHT Milk Full Cream 450 ml,UHT Milk,True,HW-additive,1-3,all months,30,7888.834624,9811.794007,5.004145,0.700964,50.0,7.992963,80.0,12.224182,0,HW-selected
+UHT Milk Full Cream 450 ml,UHT Milk,True,HW-multiplicative,1-3,all months,30,9174.627294,11217.10145,5.758015,0.814857,53.333333,8.794617,73.333333,13.454352,0,HW-selected
+UHT Milk Full Cream 450 ml,UHT Milk,True,Prophet-no-regressor,1-3,all months,30,12408.002685,14729.155602,7.832408,1.09288,46.666667,15.320261,80.0,22.865016,0,HW-selected
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,seasonal naive,1-3,all months,30,16375.466667,23451.575332,37.415809,1.046973,70.0,154.909572,83.333333,236.913747,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,HW-selected,1-3,all months,30,18328.687909,23470.613678,37.296489,1.166644,53.333333,63.815186,73.333333,97.590154,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,SARIMA,1-3,all months,30,22159.377603,24532.064225,51.358502,1.390011,60.0,122.319427,96.666667,209.703354,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,Prophet,1-3,all months,30,16888.627572,21021.925127,38.183827,1.070925,56.666667,90.589273,70.0,135.142972,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,HW-additive,1-3,all months,30,16626.929583,21867.287733,33.899139,1.058663,63.333333,82.941156,80.0,126.847552,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,HW-multiplicative,1-3,all months,30,18733.908986,23681.965393,37.850962,1.190691,60.0,70.400254,73.333333,107.584628,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,Prophet-no-regressor,1-3,all months,30,18631.319159,22075.107268,44.762587,1.184234,60.0,96.925835,80.0,144.597302,0,seasonal naive
+Processed Cheese 100 g,Processed Cheese,True,seasonal naive,1-3,all months,30,1932.9,2307.238631,5.499684,0.584645,100.0,29.169038,100.0,44.610193,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,HW-selected,1-3,all months,30,1253.628328,1873.55056,4.283507,0.392251,70.0,8.333648,73.333333,12.749075,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,SARIMA,1-3,all months,30,1902.917428,2262.082932,6.14202,0.581563,83.333333,17.078412,83.333333,26.176834,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,Prophet,1-3,all months,30,1806.930306,2139.671504,5.844953,0.555652,53.333333,9.995827,66.666667,14.915704,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,HW-additive,1-3,all months,30,1627.776602,2253.284947,5.603119,0.51056,60.0,7.379221,70.0,11.285545,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,HW-multiplicative,1-3,all months,30,1253.628328,1873.55056,4.283507,0.392251,70.0,8.333648,73.333333,12.749075,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,SARIMA-alt,1-3,all months,30,2005.261183,2419.818187,6.481711,0.6195,60.0,11.846273,70.0,18.135078,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,Prophet-no-regressor,1-3,all months,30,2098.576759,2459.644202,6.689996,0.649137,63.333333,15.662455,93.333333,23.372091,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,seasonal naive,1-3,all months,30,11978.033333,14142.52392,7.33602,0.951057,80.0,23.418597,100.0,35.815653,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,HW-selected,1-3,all months,30,5580.04995,6596.874159,3.434353,0.440589,50.0,6.545529,76.666667,10.013496,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,SARIMA,1-3,all months,30,6324.834246,7987.945487,3.944278,0.496127,66.666667,11.55539,86.666667,17.687034,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,Prophet,1-3,all months,30,6428.108818,7847.932006,3.954875,0.508945,70.0,10.632092,90.0,15.861712,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,HW-additive,1-3,all months,30,5225.261244,5746.08872,3.21047,0.412458,56.666667,6.453817,83.333333,9.870262,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,HW-multiplicative,1-3,all months,30,4552.933887,6093.816036,2.874818,0.358315,66.666667,7.10971,80.0,10.876966,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,Prophet-no-regressor,1-3,all months,30,7605.720413,9676.957204,4.949911,0.604306,73.333333,14.944178,93.333333,22.29559,0,HW-selected
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,seasonal naive,1-3,all months,30,209.233333,284.879565,5.142202,0.467162,100.0,32.324577,100.0,49.436174,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,HW-selected,1-3,all months,30,287.616867,335.792738,7.158157,0.651183,30.0,8.588318,40.0,13.208984,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,SARIMA,1-3,all months,30,353.765413,409.126546,8.558964,0.796909,43.333333,13.91447,66.666667,21.304646,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,Prophet,1-3,all months,30,380.742632,465.844041,9.547979,0.858073,46.666667,13.340238,60.0,19.894851,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,HW-additive,1-3,all months,30,238.922189,296.256555,6.132465,0.546378,40.0,8.736419,56.666667,13.361199,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,HW-multiplicative,1-3,all months,30,287.616867,335.792738,7.158157,0.651183,30.0,8.588318,40.0,13.208984,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,SARIMA-alt,1-3,all months,30,303.71309,359.738365,7.940895,0.699833,33.333333,9.499418,53.333333,14.538355,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,Prophet-no-regressor,1-3,all months,30,391.708621,506.465543,10.12758,0.89401,46.666667,15.373471,50.0,22.928623,0,seasonal naive
+Cheese Spread 170 g,Processed Cheese,False,seasonal naive,1-3,all months,30,460.7,546.613849,5.220524,0.744342,90.0,22.440568,100.0,34.319887,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,HW-selected,1-3,all months,30,370.858855,472.522044,4.267569,0.595547,56.666667,7.7593,60.0,11.869647,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,SARIMA,1-3,all months,30,452.537582,595.896255,5.237786,0.724216,66.666667,12.560968,76.666667,19.229402,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,Prophet,1-3,all months,30,306.520805,371.218954,3.66284,0.491311,73.333333,9.283602,86.666667,13.851686,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,HW-additive,1-3,all months,30,336.814482,452.731888,3.910609,0.542395,60.0,7.701837,63.333333,11.778943,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,HW-multiplicative,1-3,all months,30,375.314726,470.918551,4.335804,0.602916,56.666667,8.313572,66.666667,12.714519,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,Prophet-no-regressor,1-3,all months,30,461.056265,615.57806,5.240167,0.739717,66.666667,14.724696,86.666667,21.973851,0,Prophet
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,seasonal naive,1-3,all months,30,314.733333,360.261849,7.866769,0.993576,80.0,22.661153,96.666667,34.657243,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,HW-selected,1-3,all months,30,195.884996,270.457434,5.660936,0.614209,43.333333,5.41436,56.666667,8.280549,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,SARIMA,1-3,all months,30,245.079735,298.135522,6.64471,0.76546,53.333333,11.421062,73.333333,17.480227,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,Prophet,1-3,all months,30,195.184045,269.236201,5.267824,0.611899,50.0,8.814087,63.333333,13.14731,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,HW-additive,1-3,all months,30,195.884996,270.457434,5.660936,0.614209,43.333333,5.41436,56.666667,8.280549,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,HW-multiplicative,1-3,all months,30,218.892372,269.053287,5.875738,0.686167,43.333333,6.937171,60.0,10.613814,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,Prophet-no-regressor,1-3,all months,30,239.877968,336.748741,6.475512,0.751089,60.0,11.728569,76.666667,17.494527,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,seasonal naive,1-3,all months,30,268.5,317.938202,5.631117,0.686015,90.0,25.570025,100.0,39.105979,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,HW-selected,1-3,all months,30,159.827229,191.238213,3.822242,0.408036,43.333333,5.945315,76.666667,9.092574,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,SARIMA,1-3,all months,30,188.309215,241.011255,4.270305,0.480392,73.333333,15.988577,96.666667,24.495594,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,Prophet,1-3,all months,30,202.952851,268.469879,4.501645,0.518311,76.666667,13.035011,86.666667,19.44393,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,HW-additive,1-3,all months,30,159.827229,191.238213,3.822242,0.408036,43.333333,5.945315,76.666667,9.092574,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,HW-multiplicative,1-3,all months,30,159.307142,201.781886,3.584838,0.404391,46.666667,7.548623,76.666667,11.548212,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,SARIMA-alt,1-3,all months,30,178.430064,244.083812,4.081095,0.451892,63.333333,12.995676,83.333333,19.894013,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,Prophet-no-regressor,1-3,all months,30,192.774185,264.643606,4.506659,0.491685,76.666667,14.528852,93.333333,21.672609,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,seasonal naive,1-3,all months,30,146.4,171.087892,4.703698,0.460698,100.0,32.011655,100.0,48.957601,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,HW-selected,1-3,all months,30,139.615185,177.055777,4.549399,0.437819,60.0,9.18241,76.666667,14.034325,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,SARIMA,1-3,all months,30,156.491303,193.618667,4.867553,0.488747,93.333333,24.084417,100.0,36.970117,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,Prophet,1-3,all months,30,161.220633,217.385283,5.091267,0.499363,60.0,9.924984,80.0,14.822206,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,HW-additive,1-3,all months,30,174.317666,197.436957,6.029685,0.558469,50.0,11.154673,76.666667,17.0596,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,HW-multiplicative,1-3,all months,30,139.615185,177.055777,4.549399,0.437819,60.0,9.18241,76.666667,14.034325,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,SARIMA-alt,1-3,all months,30,220.439469,259.108835,6.933022,0.691721,53.333333,15.07483,66.666667,23.085662,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,Prophet-no-regressor,1-3,all months,30,234.504613,268.394681,7.644566,0.739038,46.666667,15.496328,80.0,23.116479,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,seasonal naive,1-3,all months,30,357.6,383.762253,6.736126,0.956653,96.666667,21.967477,100.0,33.596356,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,HW-selected,1-3,all months,30,217.440346,280.487682,4.006157,0.578957,66.666667,9.593778,90.0,14.70503,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,SARIMA,1-3,all months,30,245.054523,334.005617,4.372924,0.647755,73.333333,13.37093,83.333333,20.476261,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,Prophet,1-3,all months,30,255.70323,349.431248,4.406343,0.675841,63.333333,14.110109,80.0,21.054936,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,HW-additive,1-3,all months,30,180.543845,248.768943,3.323563,0.479274,73.333333,9.497926,83.333333,14.525824,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,HW-multiplicative,1-3,all months,30,217.440346,280.487682,4.006157,0.578957,66.666667,9.593778,90.0,14.70503,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,Prophet-no-regressor,1-3,all months,30,224.425526,315.269976,4.340625,0.597867,90.0,18.357692,93.333333,27.394296,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,seasonal naive,1-3,all months,30,485.533333,656.98417,5.547124,0.656755,96.666667,28.633124,96.666667,43.790584,0,Prophet
+Plastic Container (Chocolate) 1 L,Ice Cream,False,HW-selected,1-3,all months,30,405.437268,574.853781,4.687433,0.527079,73.333333,10.390273,73.333333,15.896547,0,Prophet
+Plastic Container (Chocolate) 1 L,Ice Cream,False,SARIMA,1-3,all months,30,567.789548,681.730477,6.354449,0.741474,70.0,18.603288,100.0,28.502282,0,Prophet
+Plastic Container (Chocolate) 1 L,Ice Cream,False,Prophet,1-3,all months,30,382.810807,591.023179,4.143761,0.492547,76.666667,14.200308,86.666667,21.18858,0,Prophet
+Plastic Container (Chocolate) 1 L,Ice Cream,False,HW-additive,1-3,all months,30,356.046424,502.352309,4.09436,0.465619,66.666667,9.822217,80.0,15.021785,0,Prophet
+Plastic Container (Chocolate) 1 L,Ice Cream,False,HW-multiplicative,1-3,all months,30,405.437268,574.853781,4.687433,0.527079,73.333333,10.390273,73.333333,15.896547,0,Prophet
+Plastic Container (Chocolate) 1 L,Ice Cream,False,Prophet-no-regressor,1-3,all months,30,515.285991,685.261018,5.661892,0.671485,80.0,16.863971,90.0,25.16354,0,Prophet
+Plastic Container (Chocolate) 4 L,Ice Cream,False,seasonal naive,1-3,all months,30,127.466667,153.847544,7.461953,0.864784,90.0,27.559187,100.0,42.14814,0,seasonal naive
+Plastic Container (Chocolate) 4 L,Ice Cream,False,HW-selected,1-3,all months,30,141.116538,168.429097,7.97774,0.943268,26.666667,9.699823,50.0,14.866548,0,seasonal naive
+Plastic Container (Chocolate) 4 L,Ice Cream,False,SARIMA,1-3,all months,30,149.305239,182.667603,8.547322,0.999719,56.666667,15.998094,66.666667,24.502862,0,seasonal naive
+Plastic Container (Chocolate) 4 L,Ice Cream,False,Prophet,1-3,all months,30,131.616085,163.151351,7.537552,0.874278,53.333333,12.952412,66.666667,19.322647,0,seasonal naive
+Plastic Container (Chocolate) 4 L,Ice Cream,False,HW-additive,1-3,all months,30,130.924209,177.133501,7.378765,0.876625,53.333333,10.592433,60.0,16.199728,0,seasonal naive
+Plastic Container (Chocolate) 4 L,Ice Cream,False,HW-multiplicative,1-3,all months,30,141.116538,168.429097,7.97774,0.943268,26.666667,9.699823,50.0,14.866548,0,seasonal naive
+Plastic Container (Chocolate) 4 L,Ice Cream,False,Prophet-no-regressor,1-3,all months,30,144.568822,159.163852,8.882499,0.959543,46.666667,17.214105,83.333333,25.68207,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,seasonal naive,1-3,all months,30,655.8,860.928917,4.213082,0.42113,100.0,30.075586,100.0,45.99664,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,HW-selected,1-3,all months,30,924.077491,1147.569263,5.725452,0.56125,53.333333,10.008532,80.0,15.397657,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,SARIMA,1-3,all months,30,1004.644955,1254.099104,6.170739,0.60253,63.333333,16.361481,73.333333,25.096016,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,Prophet,1-3,all months,30,1005.088898,1353.226627,6.007787,0.59486,66.666667,12.315534,73.333333,18.376767,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,HW-additive,1-3,all months,30,949.073771,1144.12546,5.802684,0.571761,50.0,10.766764,76.666667,16.466345,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,HW-multiplicative,1-3,all months,30,910.367664,1167.139392,5.597385,0.554475,53.333333,10.414089,76.666667,16.135594,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,SARIMA-alt,1-3,all months,30,1287.893186,1576.435611,7.505764,0.75341,63.333333,17.435348,86.666667,26.70981,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,Prophet-no-regressor,1-3,all months,30,1084.476443,1313.987927,6.606165,0.640729,73.333333,16.945366,93.333333,25.285079,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,seasonal naive,1-3,all months,30,225.133333,247.952146,6.677196,0.870306,93.333333,22.321952,100.0,34.13848,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,HW-selected,1-3,all months,30,104.498999,143.847226,2.998311,0.390148,73.333333,6.647497,80.0,10.166469,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,SARIMA,1-3,all months,30,133.96256,177.570364,3.918574,0.499498,83.333333,15.300361,96.666667,23.429578,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,Prophet,1-3,all months,30,147.784805,175.514666,4.258526,0.558781,56.666667,10.281691,86.666667,15.340998,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,HW-additive,1-3,all months,30,104.498999,143.847226,2.998311,0.390148,73.333333,6.647497,80.0,10.166469,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,HW-multiplicative,1-3,all months,30,137.774617,171.760915,4.157313,0.519911,56.666667,8.292323,80.0,12.686458,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,Prophet-no-regressor,1-3,all months,30,197.222396,235.594878,5.772242,0.750115,53.333333,13.690837,86.666667,20.42772,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,seasonal naive,1-3,all months,30,1999.533333,2383.188858,8.701557,0.95963,70.0,29.100354,100.0,44.50515,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,HW-selected,1-3,all months,30,1264.136904,1645.479793,5.324531,0.606987,46.666667,10.010598,50.0,15.347091,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,SARIMA,1-3,all months,30,1287.622111,1528.300672,5.485339,0.617207,73.333333,16.900372,100.0,25.887338,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,Prophet,1-3,all months,30,1388.711402,1902.697639,5.663684,0.666191,63.333333,12.39477,66.666667,18.490721,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,HW-additive,1-3,all months,30,1267.174384,1456.031304,5.527331,0.606435,53.333333,9.472362,60.0,14.486727,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,HW-multiplicative,1-3,all months,30,1264.136904,1645.479793,5.324531,0.606987,46.666667,10.010598,50.0,15.347091,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,Prophet-no-regressor,1-3,all months,30,1532.007934,1878.645318,6.567824,0.733208,66.666667,14.729812,73.333333,21.975791,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,seasonal naive,1-3,all months,30,308.3,346.260162,8.959105,1.126044,70.0,23.612827,90.0,36.112702,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,HW-selected,1-3,all months,30,111.927096,148.131692,3.482227,0.403947,70.0,6.600341,73.333333,10.097724,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,SARIMA,1-3,all months,30,132.281499,168.109365,3.944816,0.478545,60.0,11.875787,96.666667,18.177074,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,Prophet,1-3,all months,30,158.422228,175.234314,4.804363,0.573718,66.666667,9.640234,83.333333,14.387587,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,HW-additive,1-3,all months,30,111.319576,140.659533,3.322347,0.406431,53.333333,6.325986,73.333333,9.67476,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,HW-multiplicative,1-3,all months,30,111.927096,148.131692,3.482227,0.403947,70.0,6.600341,73.333333,10.097724,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,Prophet-no-regressor,1-3,all months,30,156.126731,200.638637,4.850352,0.559492,73.333333,13.194948,86.666667,19.693436,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,seasonal naive,1-3,all months,30,2106.9,2485.964112,7.770593,0.980636,76.666667,24.873043,100.0,38.040036,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,HW-selected,1-3,all months,30,1133.629678,1581.784322,4.050073,0.518963,70.0,8.858942,70.0,13.552759,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,SARIMA,1-3,all months,30,1234.248621,1506.261781,4.705424,0.563103,83.333333,15.405861,96.666667,23.592601,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,Prophet,1-3,all months,30,1212.463434,1438.622094,4.557187,0.555075,46.666667,10.01597,73.333333,14.947175,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,HW-additive,1-3,all months,30,1255.470557,1673.388099,4.466516,0.5735,63.333333,9.271488,80.0,14.179517,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,HW-multiplicative,1-3,all months,30,1133.629678,1581.784322,4.050073,0.518963,70.0,8.858942,70.0,13.552759,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,Prophet-no-regressor,1-3,all months,30,1910.544127,2213.716462,7.114035,0.882986,56.666667,16.328664,80.0,24.367693,0,HW-selected
+Processed Cheese 50 g,Processed Cheese,False,seasonal naive,1-3,all months,30,3500.633333,4261.562589,7.485291,0.923902,90.0,24.567852,90.0,37.573287,0,Prophet
+Processed Cheese 50 g,Processed Cheese,False,HW-selected,1-3,all months,30,2023.985219,2541.785789,4.598794,0.530765,33.333333,6.089889,63.333333,9.313681,0,Prophet
+Processed Cheese 50 g,Processed Cheese,False,SARIMA,1-3,all months,30,2241.271721,2857.924214,5.162761,0.585592,66.666667,12.78022,76.666667,19.56428,0,Prophet
+Processed Cheese 50 g,Processed Cheese,False,Prophet,1-3,all months,30,1829.78276,2291.384501,4.165249,0.478839,63.333333,9.943419,83.333333,14.83819,0,Prophet
+Processed Cheese 50 g,Processed Cheese,False,HW-additive,1-3,all months,30,2023.985219,2541.785789,4.598794,0.530765,33.333333,6.089889,63.333333,9.313681,0,Prophet
+Processed Cheese 50 g,Processed Cheese,False,HW-multiplicative,1-3,all months,30,1955.909965,2497.895561,4.429019,0.512923,63.333333,7.466557,66.666667,11.422735,0,Prophet
+Processed Cheese 50 g,Processed Cheese,False,Prophet-no-regressor,1-3,all months,30,2323.823994,2834.322024,5.338977,0.607381,63.333333,11.278396,86.666667,16.830314,0,Prophet
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,seasonal naive,1-3,all months,30,573.166667,746.807628,9.06116,0.857026,70.0,36.168687,100.0,55.315234,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,HW-selected,1-3,all months,30,465.286177,580.360211,8.36025,0.690612,46.666667,13.087134,63.333333,20.022381,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,SARIMA,1-3,all months,30,548.017013,657.858753,9.42627,0.813761,73.333333,20.586026,83.333333,31.574232,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,Prophet,1-3,all months,30,463.372227,554.382125,8.463714,0.686389,53.333333,14.275012,63.333333,21.294822,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,HW-additive,1-3,all months,30,528.553205,620.906074,9.638214,0.784645,43.333333,13.132051,50.0,20.083739,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,HW-multiplicative,1-3,all months,30,465.286177,580.360211,8.36025,0.690612,46.666667,13.087134,63.333333,20.022381,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,Prophet-no-regressor,1-3,all months,30,468.50023,581.349059,8.661945,0.695316,60.0,16.178641,73.333333,24.134213,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,seasonal naive,1-3,all months,30,428.533333,521.466394,6.593264,0.599122,100.0,33.18651,100.0,50.754387,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,HW-selected,1-3,all months,30,349.276036,394.585235,5.14211,0.481123,63.333333,10.153673,83.333333,15.528508,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,SARIMA,1-3,all months,30,449.379991,554.793212,6.558564,0.611091,50.0,11.955647,63.333333,18.307338,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,Prophet,1-3,all months,30,376.233471,509.214015,5.276384,0.504383,60.0,14.334982,76.666667,21.387254,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,HW-additive,1-3,all months,30,284.057409,366.096448,4.343008,0.394701,73.333333,10.264678,86.666667,15.69847,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,HW-multiplicative,1-3,all months,30,349.276036,394.585235,5.14211,0.481123,63.333333,10.153673,83.333333,15.528508,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,Prophet-no-regressor,1-3,all months,30,465.191466,607.372444,6.829825,0.638799,56.666667,16.931427,76.666667,25.261646,0,HW-selected
+Set Yoghurt Flavoured 80 g,Yoghurt,False,seasonal naive,1-3,all months,30,19028.966667,25429.704984,3.72103,0.94361,93.333333,14.73303,93.333333,22.532225,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,HW-selected,1-3,all months,30,14122.357375,19457.850079,2.842992,0.702204,66.666667,7.225138,90.0,11.049896,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,SARIMA,1-3,all months,30,24929.720384,31451.016778,4.90438,1.23576,60.0,10.790463,63.333333,16.523414,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,Prophet,1-3,all months,30,12721.742539,16709.784625,2.551334,0.629426,86.666667,8.08866,90.0,12.068903,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,HW-additive,1-3,all months,30,14122.357375,19457.850079,2.842992,0.702204,66.666667,7.225138,90.0,11.049896,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,HW-multiplicative,1-3,all months,30,13722.268111,18984.953589,2.76311,0.68223,73.333333,8.001515,90.0,12.240712,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,SARIMA-alt,1-3,all months,30,21427.161637,24983.540365,4.122868,1.049863,70.0,11.914358,100.0,18.23649,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,Prophet-no-regressor,1-3,all months,30,10463.610077,15136.944208,2.111775,0.518992,90.0,8.446273,90.0,12.60251,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,seasonal naive,1-3,all months,30,15875.766667,18832.121621,7.52319,1.098893,86.666667,21.837715,86.666667,33.397903,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,HW-selected,1-3,all months,30,10107.192841,13224.534634,4.82205,0.699452,56.666667,7.179471,56.666667,10.983312,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,SARIMA,1-3,all months,30,13130.451229,15203.272101,6.44399,0.904892,56.666667,12.701786,80.0,19.443375,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,Prophet,1-3,all months,30,8296.064359,11866.148363,4.204705,0.570884,76.666667,11.605615,86.666667,17.321062,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,HW-additive,1-3,all months,30,10226.320792,14083.265222,4.873632,0.707283,56.666667,7.657228,56.666667,11.71072,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,HW-multiplicative,1-3,all months,30,9858.199335,12581.305292,4.718633,0.682011,56.666667,7.758002,60.0,11.869369,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,Prophet-no-regressor,1-3,all months,30,12817.653055,16204.045179,6.356467,0.884007,73.333333,13.144473,86.666667,19.617557,0,Prophet
+UHT Milk Vanilla 180 ml,UHT Milk,False,seasonal naive,1-3,all months,30,5958.2,8027.806525,4.647426,0.368441,100.0,36.639398,100.0,56.035123,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,HW-selected,1-3,all months,30,8066.910465,10716.20164,6.57888,0.499604,56.666667,11.181304,66.666667,17.289013,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,SARIMA,1-3,all months,30,9925.287867,13761.54083,8.17254,0.617596,60.0,14.823175,80.0,22.702288,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,Prophet,1-3,all months,30,10675.75228,11689.790435,8.744247,0.677505,26.666667,12.431584,50.0,18.552672,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,HW-additive,1-3,all months,30,9416.069721,11238.880485,7.907147,0.598586,40.0,10.192096,53.333333,15.587466,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,HW-multiplicative,1-3,all months,30,8417.064799,11165.312431,6.834746,0.519746,56.666667,11.690649,70.0,18.100112,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,SARIMA-alt,1-3,all months,30,9989.708498,13422.203743,8.253394,0.627584,63.333333,15.778162,73.333333,24.166831,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,Prophet-no-regressor,1-3,all months,30,11917.155237,13984.006452,9.87714,0.76541,46.666667,15.843924,60.0,23.643535,0,seasonal naive
+Set Yoghurt Plain 80 g,Yoghurt,True,seasonal naive,1-3,events excluded,27,23101.111111,35417.382317,2.677836,0.87288,92.592593,10.430066,92.592593,15.951409,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,HW-selected,1-3,events excluded,27,22528.04133,30146.881303,2.620827,0.853525,70.37037,5.798942,70.37037,8.868716,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,SARIMA,1-3,events excluded,27,26660.359781,40517.5815,3.093557,1.015147,74.074074,8.471553,77.777778,12.963945,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,Prophet,1-3,events excluded,27,20916.504584,23725.38221,2.409192,0.791587,85.185185,7.057393,96.296296,10.530549,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,HW-additive,1-3,events excluded,27,22528.04133,30146.881303,2.620827,0.853525,70.37037,5.798942,70.37037,8.868716,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,HW-multiplicative,1-3,events excluded,27,22706.443535,30047.257493,2.641595,0.860205,70.37037,6.323044,70.37037,9.673004,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,SARIMA-alt,1-3,events excluded,27,23066.803697,30676.073765,2.607133,0.872991,81.481481,10.17528,92.592593,15.571185,0,Prophet
+Set Yoghurt Plain 80 g,Yoghurt,True,Prophet-no-regressor,1-3,events excluded,27,21955.929574,25848.352669,2.525119,0.828455,85.185185,9.460639,100.0,14.117268,0,Prophet
+UHT Milk Full Cream 450 ml,UHT Milk,True,seasonal naive,1-3,events excluded,30,11782.433333,16573.552213,7.470226,1.06678,73.333333,23.758619,90.0,36.335672,0,HW-selected
+UHT Milk Full Cream 450 ml,UHT Milk,True,HW-selected,1-3,events excluded,30,9248.384688,11253.076569,5.807893,0.821455,53.333333,8.706672,73.333333,13.319009,0,HW-selected
+UHT Milk Full Cream 450 ml,UHT Milk,True,SARIMA,1-3,events excluded,30,10305.214913,12887.116397,6.413054,0.907092,50.0,13.161767,80.0,20.152756,0,HW-selected
+UHT Milk Full Cream 450 ml,UHT Milk,True,Prophet,1-3,events excluded,30,9545.773243,11610.263405,5.944985,0.844491,50.0,9.475789,70.0,14.141645,0,HW-selected
+UHT Milk Full Cream 450 ml,UHT Milk,True,HW-additive,1-3,events excluded,30,7888.834624,9811.794007,5.004145,0.700964,50.0,7.992963,80.0,12.224182,0,HW-selected
+UHT Milk Full Cream 450 ml,UHT Milk,True,HW-multiplicative,1-3,events excluded,30,9174.627294,11217.10145,5.758015,0.814857,53.333333,8.794617,73.333333,13.454352,0,HW-selected
+UHT Milk Full Cream 450 ml,UHT Milk,True,Prophet-no-regressor,1-3,events excluded,30,12408.002685,14729.155602,7.832408,1.09288,46.666667,15.320261,80.0,22.865016,0,HW-selected
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,seasonal naive,1-3,events excluded,30,16375.466667,23451.575332,37.415809,1.046973,70.0,154.909572,83.333333,236.913747,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,HW-selected,1-3,events excluded,30,18328.687909,23470.613678,37.296489,1.166644,53.333333,63.815186,73.333333,97.590154,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,SARIMA,1-3,events excluded,30,22159.377603,24532.064225,51.358502,1.390011,60.0,122.319427,96.666667,209.703354,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,Prophet,1-3,events excluded,30,16888.627572,21021.925127,38.183827,1.070925,56.666667,90.589273,70.0,135.142972,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,HW-additive,1-3,events excluded,30,16626.929583,21867.287733,33.899139,1.058663,63.333333,82.941156,80.0,126.847552,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,HW-multiplicative,1-3,events excluded,30,18733.908986,23681.965393,37.850962,1.190691,60.0,70.400254,73.333333,107.584628,0,seasonal naive
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,True,Prophet-no-regressor,1-3,events excluded,30,18631.319159,22075.107268,44.762587,1.184234,60.0,96.925835,80.0,144.597302,0,seasonal naive
+Processed Cheese 100 g,Processed Cheese,True,seasonal naive,1-3,events excluded,30,1932.9,2307.238631,5.499684,0.584645,100.0,29.169038,100.0,44.610193,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,HW-selected,1-3,events excluded,30,1253.628328,1873.55056,4.283507,0.392251,70.0,8.333648,73.333333,12.749075,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,SARIMA,1-3,events excluded,30,1902.917428,2262.082932,6.14202,0.581563,83.333333,17.078412,83.333333,26.176834,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,Prophet,1-3,events excluded,30,1806.930306,2139.671504,5.844953,0.555652,53.333333,9.995827,66.666667,14.915704,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,HW-additive,1-3,events excluded,30,1627.776602,2253.284947,5.603119,0.51056,60.0,7.379221,70.0,11.285545,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,HW-multiplicative,1-3,events excluded,30,1253.628328,1873.55056,4.283507,0.392251,70.0,8.333648,73.333333,12.749075,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,SARIMA-alt,1-3,events excluded,30,2005.261183,2419.818187,6.481711,0.6195,60.0,11.846273,70.0,18.135078,0,HW-selected
+Processed Cheese 100 g,Processed Cheese,True,Prophet-no-regressor,1-3,events excluded,30,2098.576759,2459.644202,6.689996,0.649137,63.333333,15.662455,93.333333,23.372091,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,seasonal naive,1-3,events excluded,30,11978.033333,14142.52392,7.33602,0.951057,80.0,23.418597,100.0,35.815653,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,HW-selected,1-3,events excluded,30,5580.04995,6596.874159,3.434353,0.440589,50.0,6.545529,76.666667,10.013496,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,SARIMA,1-3,events excluded,30,6324.834246,7987.945487,3.944278,0.496127,66.666667,11.55539,86.666667,17.687034,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,Prophet,1-3,events excluded,30,6428.108818,7847.932006,3.954875,0.508945,70.0,10.632092,90.0,15.861712,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,HW-additive,1-3,events excluded,30,5225.261244,5746.08872,3.21047,0.412458,56.666667,6.453817,83.333333,9.870262,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,HW-multiplicative,1-3,events excluded,30,4552.933887,6093.816036,2.874818,0.358315,66.666667,7.10971,80.0,10.876966,0,HW-selected
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,True,Prophet-no-regressor,1-3,events excluded,30,7605.720413,9676.957204,4.949911,0.604306,73.333333,14.944178,93.333333,22.29559,0,HW-selected
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,seasonal naive,1-3,events excluded,28,186.535714,259.066525,4.018696,0.402354,100.0,31.186006,100.0,47.694881,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,HW-selected,1-3,events excluded,28,262.524651,302.735341,5.862077,0.578687,32.142857,8.369952,42.857143,12.836054,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,SARIMA,1-3,events excluded,28,335.367376,390.656242,7.440932,0.739982,46.428571,13.747326,71.428571,21.049047,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,Prophet,1-3,events excluded,28,341.512824,413.20065,7.599256,0.746107,50.0,12.66906,64.285714,18.921827,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,HW-additive,1-3,events excluded,28,209.856657,253.329278,4.743512,0.465033,42.857143,8.247145,60.714286,12.612919,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,HW-multiplicative,1-3,events excluded,28,262.524651,302.735341,5.862077,0.578687,32.142857,8.369952,42.857143,12.836054,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,SARIMA-alt,1-3,events excluded,28,268.537504,305.266868,6.255849,0.601593,35.714286,9.072108,57.142857,13.884266,0,seasonal naive
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,True,Prophet-no-regressor,1-3,events excluded,28,335.21721,418.242565,7.505608,0.737579,50.0,14.599931,53.571429,21.804527,0,seasonal naive
+Cheese Spread 170 g,Processed Cheese,False,seasonal naive,1-3,events excluded,30,460.7,546.613849,5.220524,0.744342,90.0,22.440568,100.0,34.319887,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,HW-selected,1-3,events excluded,30,370.858855,472.522044,4.267569,0.595547,56.666667,7.7593,60.0,11.869647,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,SARIMA,1-3,events excluded,30,452.537582,595.896255,5.237786,0.724216,66.666667,12.560968,76.666667,19.229402,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,Prophet,1-3,events excluded,30,306.520805,371.218954,3.66284,0.491311,73.333333,9.283602,86.666667,13.851686,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,HW-additive,1-3,events excluded,30,336.814482,452.731888,3.910609,0.542395,60.0,7.701837,63.333333,11.778943,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,HW-multiplicative,1-3,events excluded,30,375.314726,470.918551,4.335804,0.602916,56.666667,8.313572,66.666667,12.714519,0,Prophet
+Cheese Spread 170 g,Processed Cheese,False,Prophet-no-regressor,1-3,events excluded,30,461.056265,615.57806,5.240167,0.739717,66.666667,14.724696,86.666667,21.973851,0,Prophet
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,seasonal naive,1-3,events excluded,28,308.571429,357.174227,7.297447,0.975335,78.571429,21.708728,96.428571,33.200634,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,HW-selected,1-3,events excluded,28,157.875938,201.282362,4.011543,0.49612,46.428571,5.13377,60.714286,7.851424,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,SARIMA,1-3,events excluded,28,215.252721,252.721738,5.249951,0.672714,57.142857,11.175244,78.571429,17.103969,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,Prophet,1-3,events excluded,28,156.38601,196.78698,3.561168,0.491344,53.571429,8.41163,67.857143,12.563151,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,HW-additive,1-3,events excluded,28,157.875938,201.282362,4.011543,0.49612,46.428571,5.13377,60.714286,7.851424,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,HW-multiplicative,1-3,events excluded,28,192.672985,230.293361,4.64241,0.60482,46.428571,6.768581,64.285714,10.350864,0,HW-selected
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,False,Prophet-no-regressor,1-3,events excluded,28,189.386494,239.73853,4.26721,0.594112,64.285714,11.217612,82.142857,16.753504,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,seasonal naive,1-3,events excluded,30,268.5,317.938202,5.631117,0.686015,90.0,25.570025,100.0,39.105979,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,HW-selected,1-3,events excluded,30,159.827229,191.238213,3.822242,0.408036,43.333333,5.945315,76.666667,9.092574,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,SARIMA,1-3,events excluded,30,188.309215,241.011255,4.270305,0.480392,73.333333,15.988577,96.666667,24.495594,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,Prophet,1-3,events excluded,30,202.952851,268.469879,4.501645,0.518311,76.666667,13.035011,86.666667,19.44393,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,HW-additive,1-3,events excluded,30,159.827229,191.238213,3.822242,0.408036,43.333333,5.945315,76.666667,9.092574,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,HW-multiplicative,1-3,events excluded,30,159.307142,201.781886,3.584838,0.404391,46.666667,7.548623,76.666667,11.548212,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,SARIMA-alt,1-3,events excluded,30,178.430064,244.083812,4.081095,0.451892,63.333333,12.995676,83.333333,19.894013,0,HW-selected
+Coffee Ice Cream 1 L,Ice Cream,False,Prophet-no-regressor,1-3,events excluded,30,192.774185,264.643606,4.506659,0.491685,76.666667,14.528852,93.333333,21.672609,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,seasonal naive,1-3,events excluded,30,146.4,171.087892,4.703698,0.460698,100.0,32.011655,100.0,48.957601,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,HW-selected,1-3,events excluded,30,139.615185,177.055777,4.549399,0.437819,60.0,9.18241,76.666667,14.034325,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,SARIMA,1-3,events excluded,30,156.491303,193.618667,4.867553,0.488747,93.333333,24.084417,100.0,36.970117,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,Prophet,1-3,events excluded,30,161.220633,217.385283,5.091267,0.499363,60.0,9.924984,80.0,14.822206,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,HW-additive,1-3,events excluded,30,174.317666,197.436957,6.029685,0.558469,50.0,11.154673,76.666667,17.0596,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,HW-multiplicative,1-3,events excluded,30,139.615185,177.055777,4.549399,0.437819,60.0,9.18241,76.666667,14.034325,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,SARIMA-alt,1-3,events excluded,30,220.439469,259.108835,6.933022,0.691721,53.333333,15.07483,66.666667,23.085662,0,HW-selected
+Fruit & Nut Ice Cream 2 L,Ice Cream,False,Prophet-no-regressor,1-3,events excluded,30,234.504613,268.394681,7.644566,0.739038,46.666667,15.496328,80.0,23.116479,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,seasonal naive,1-3,events excluded,30,357.6,383.762253,6.736126,0.956653,96.666667,21.967477,100.0,33.596356,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,HW-selected,1-3,events excluded,30,217.440346,280.487682,4.006157,0.578957,66.666667,9.593778,90.0,14.70503,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,SARIMA,1-3,events excluded,30,245.054523,334.005617,4.372924,0.647755,73.333333,13.37093,83.333333,20.476261,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,Prophet,1-3,events excluded,30,255.70323,349.431248,4.406343,0.675841,63.333333,14.110109,80.0,21.054936,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,HW-additive,1-3,events excluded,30,180.543845,248.768943,3.323563,0.479274,73.333333,9.497926,83.333333,14.525824,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,HW-multiplicative,1-3,events excluded,30,217.440346,280.487682,4.006157,0.578957,66.666667,9.593778,90.0,14.70503,0,HW-selected
+Passion Fruit Ice Cream 500 ml,Ice Cream,False,Prophet-no-regressor,1-3,events excluded,30,224.425526,315.269976,4.340625,0.597867,90.0,18.357692,93.333333,27.394296,0,HW-selected
+Plastic Container (Chocolate) 1 L,Ice Cream,False,seasonal naive,1-3,events excluded,30,485.533333,656.98417,5.547124,0.656755,96.666667,28.633124,96.666667,43.790584,0,Prophet
+Plastic Container (Chocolate) 1 L,Ice Cream,False,HW-selected,1-3,events excluded,30,405.437268,574.853781,4.687433,0.527079,73.333333,10.390273,73.333333,15.896547,0,Prophet
+Plastic Container (Chocolate) 1 L,Ice Cream,False,SARIMA,1-3,events excluded,30,567.789548,681.730477,6.354449,0.741474,70.0,18.603288,100.0,28.502282,0,Prophet
+Plastic Container (Chocolate) 1 L,Ice Cream,False,Prophet,1-3,events excluded,30,382.810807,591.023179,4.143761,0.492547,76.666667,14.200308,86.666667,21.18858,0,Prophet
+Plastic Container (Chocolate) 1 L,Ice Cream,False,HW-additive,1-3,events excluded,30,356.046424,502.352309,4.09436,0.465619,66.666667,9.822217,80.0,15.021785,0,Prophet
+Plastic Container (Chocolate) 1 L,Ice Cream,False,HW-multiplicative,1-3,events excluded,30,405.437268,574.853781,4.687433,0.527079,73.333333,10.390273,73.333333,15.896547,0,Prophet
+Plastic Container (Chocolate) 1 L,Ice Cream,False,Prophet-no-regressor,1-3,events excluded,30,515.285991,685.261018,5.661892,0.671485,80.0,16.863971,90.0,25.16354,0,Prophet
+Plastic Container (Chocolate) 4 L,Ice Cream,False,seasonal naive,1-3,events excluded,30,127.466667,153.847544,7.461953,0.864784,90.0,27.559187,100.0,42.14814,0,seasonal naive
+Plastic Container (Chocolate) 4 L,Ice Cream,False,HW-selected,1-3,events excluded,30,141.116538,168.429097,7.97774,0.943268,26.666667,9.699823,50.0,14.866548,0,seasonal naive
+Plastic Container (Chocolate) 4 L,Ice Cream,False,SARIMA,1-3,events excluded,30,149.305239,182.667603,8.547322,0.999719,56.666667,15.998094,66.666667,24.502862,0,seasonal naive
+Plastic Container (Chocolate) 4 L,Ice Cream,False,Prophet,1-3,events excluded,30,131.616085,163.151351,7.537552,0.874278,53.333333,12.952412,66.666667,19.322647,0,seasonal naive
+Plastic Container (Chocolate) 4 L,Ice Cream,False,HW-additive,1-3,events excluded,30,130.924209,177.133501,7.378765,0.876625,53.333333,10.592433,60.0,16.199728,0,seasonal naive
+Plastic Container (Chocolate) 4 L,Ice Cream,False,HW-multiplicative,1-3,events excluded,30,141.116538,168.429097,7.97774,0.943268,26.666667,9.699823,50.0,14.866548,0,seasonal naive
+Plastic Container (Chocolate) 4 L,Ice Cream,False,Prophet-no-regressor,1-3,events excluded,30,144.568822,159.163852,8.882499,0.959543,46.666667,17.214105,83.333333,25.68207,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,seasonal naive,1-3,events excluded,30,655.8,860.928917,4.213082,0.42113,100.0,30.075586,100.0,45.99664,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,HW-selected,1-3,events excluded,30,924.077491,1147.569263,5.725452,0.56125,53.333333,10.008532,80.0,15.397657,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,SARIMA,1-3,events excluded,30,1004.644955,1254.099104,6.170739,0.60253,63.333333,16.361481,73.333333,25.096016,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,Prophet,1-3,events excluded,30,1005.088898,1353.226627,6.007787,0.59486,66.666667,12.315534,73.333333,18.376767,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,HW-additive,1-3,events excluded,30,949.073771,1144.12546,5.802684,0.571761,50.0,10.766764,76.666667,16.466345,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,HW-multiplicative,1-3,events excluded,30,910.367664,1167.139392,5.597385,0.554475,53.333333,10.414089,76.666667,16.135594,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,SARIMA-alt,1-3,events excluded,30,1287.893186,1576.435611,7.505764,0.75341,63.333333,17.435348,86.666667,26.70981,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,False,Prophet-no-regressor,1-3,events excluded,30,1084.476443,1313.987927,6.606165,0.640729,73.333333,16.945366,93.333333,25.285079,0,seasonal naive
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,seasonal naive,1-3,events excluded,30,225.133333,247.952146,6.677196,0.870306,93.333333,22.321952,100.0,34.13848,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,HW-selected,1-3,events excluded,30,104.498999,143.847226,2.998311,0.390148,73.333333,6.647497,80.0,10.166469,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,SARIMA,1-3,events excluded,30,133.96256,177.570364,3.918574,0.499498,83.333333,15.300361,96.666667,23.429578,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,Prophet,1-3,events excluded,30,147.784805,175.514666,4.258526,0.558781,56.666667,10.281691,86.666667,15.340998,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,HW-additive,1-3,events excluded,30,104.498999,143.847226,2.998311,0.390148,73.333333,6.647497,80.0,10.166469,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,HW-multiplicative,1-3,events excluded,30,137.774617,171.760915,4.157313,0.519911,56.666667,8.292323,80.0,12.686458,0,HW-selected
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,False,Prophet-no-regressor,1-3,events excluded,30,197.222396,235.594878,5.772242,0.750115,53.333333,13.690837,86.666667,20.42772,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,seasonal naive,1-3,events excluded,30,1999.533333,2383.188858,8.701557,0.95963,70.0,29.100354,100.0,44.50515,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,HW-selected,1-3,events excluded,30,1264.136904,1645.479793,5.324531,0.606987,46.666667,10.010598,50.0,15.347091,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,SARIMA,1-3,events excluded,30,1287.622111,1528.300672,5.485339,0.617207,73.333333,16.900372,100.0,25.887338,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,Prophet,1-3,events excluded,30,1388.711402,1902.697639,5.663684,0.666191,63.333333,12.39477,66.666667,18.490721,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,HW-additive,1-3,events excluded,30,1267.174384,1456.031304,5.527331,0.606435,53.333333,9.472362,60.0,14.486727,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,HW-multiplicative,1-3,events excluded,30,1264.136904,1645.479793,5.324531,0.606987,46.666667,10.010598,50.0,15.347091,0,HW-selected
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,False,Prophet-no-regressor,1-3,events excluded,30,1532.007934,1878.645318,6.567824,0.733208,66.666667,14.729812,73.333333,21.975791,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,seasonal naive,1-3,events excluded,30,308.3,346.260162,8.959105,1.126044,70.0,23.612827,90.0,36.112702,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,HW-selected,1-3,events excluded,30,111.927096,148.131692,3.482227,0.403947,70.0,6.600341,73.333333,10.097724,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,SARIMA,1-3,events excluded,30,132.281499,168.109365,3.944816,0.478545,60.0,11.875787,96.666667,18.177074,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,Prophet,1-3,events excluded,30,158.422228,175.234314,4.804363,0.573718,66.666667,9.640234,83.333333,14.387587,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,HW-additive,1-3,events excluded,30,111.319576,140.659533,3.322347,0.406431,53.333333,6.325986,73.333333,9.67476,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,HW-multiplicative,1-3,events excluded,30,111.927096,148.131692,3.482227,0.403947,70.0,6.600341,73.333333,10.097724,0,HW-selected
+Processed Cheese 1 kg,Processed Cheese,False,Prophet-no-regressor,1-3,events excluded,30,156.126731,200.638637,4.850352,0.559492,73.333333,13.194948,86.666667,19.693436,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,seasonal naive,1-3,events excluded,30,2106.9,2485.964112,7.770593,0.980636,76.666667,24.873043,100.0,38.040036,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,HW-selected,1-3,events excluded,30,1133.629678,1581.784322,4.050073,0.518963,70.0,8.858942,70.0,13.552759,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,SARIMA,1-3,events excluded,30,1234.248621,1506.261781,4.705424,0.563103,83.333333,15.405861,96.666667,23.592601,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,Prophet,1-3,events excluded,30,1212.463434,1438.622094,4.557187,0.555075,46.666667,10.01597,73.333333,14.947175,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,HW-additive,1-3,events excluded,30,1255.470557,1673.388099,4.466516,0.5735,63.333333,9.271488,80.0,14.179517,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,HW-multiplicative,1-3,events excluded,30,1133.629678,1581.784322,4.050073,0.518963,70.0,8.858942,70.0,13.552759,0,HW-selected
+Processed Cheese 200 g,Processed Cheese,False,Prophet-no-regressor,1-3,events excluded,30,1910.544127,2213.716462,7.114035,0.882986,56.666667,16.328664,80.0,24.367693,0,HW-selected
+Processed Cheese 50 g,Processed Cheese,False,seasonal naive,1-3,events excluded,30,3500.633333,4261.562589,7.485291,0.923902,90.0,24.567852,90.0,37.573287,0,Prophet
+Processed Cheese 50 g,Processed Cheese,False,HW-selected,1-3,events excluded,30,2023.985219,2541.785789,4.598794,0.530765,33.333333,6.089889,63.333333,9.313681,0,Prophet
+Processed Cheese 50 g,Processed Cheese,False,SARIMA,1-3,events excluded,30,2241.271721,2857.924214,5.162761,0.585592,66.666667,12.78022,76.666667,19.56428,0,Prophet
+Processed Cheese 50 g,Processed Cheese,False,Prophet,1-3,events excluded,30,1829.78276,2291.384501,4.165249,0.478839,63.333333,9.943419,83.333333,14.83819,0,Prophet
+Processed Cheese 50 g,Processed Cheese,False,HW-additive,1-3,events excluded,30,2023.985219,2541.785789,4.598794,0.530765,33.333333,6.089889,63.333333,9.313681,0,Prophet
+Processed Cheese 50 g,Processed Cheese,False,HW-multiplicative,1-3,events excluded,30,1955.909965,2497.895561,4.429019,0.512923,63.333333,7.466557,66.666667,11.422735,0,Prophet
+Processed Cheese 50 g,Processed Cheese,False,Prophet-no-regressor,1-3,events excluded,30,2323.823994,2834.322024,5.338977,0.607381,63.333333,11.278396,86.666667,16.830314,0,Prophet
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,seasonal naive,1-3,events excluded,30,573.166667,746.807628,9.06116,0.857026,70.0,36.168687,100.0,55.315234,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,HW-selected,1-3,events excluded,30,465.286177,580.360211,8.36025,0.690612,46.666667,13.087134,63.333333,20.022381,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,SARIMA,1-3,events excluded,30,548.017013,657.858753,9.42627,0.813761,73.333333,20.586026,83.333333,31.574232,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,Prophet,1-3,events excluded,30,463.372227,554.382125,8.463714,0.686389,53.333333,14.275012,63.333333,21.294822,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,HW-additive,1-3,events excluded,30,528.553205,620.906074,9.638214,0.784645,43.333333,13.132051,50.0,20.083739,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,HW-multiplicative,1-3,events excluded,30,465.286177,580.360211,8.36025,0.690612,46.666667,13.087134,63.333333,20.022381,0,HW-selected
+Real Strawberry Ice Cream 500 ml,Ice Cream,False,Prophet-no-regressor,1-3,events excluded,30,468.50023,581.349059,8.661945,0.695316,60.0,16.178641,73.333333,24.134213,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,seasonal naive,1-3,events excluded,30,428.533333,521.466394,6.593264,0.599122,100.0,33.18651,100.0,50.754387,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,HW-selected,1-3,events excluded,30,349.276036,394.585235,5.14211,0.481123,63.333333,10.153673,83.333333,15.528508,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,SARIMA,1-3,events excluded,30,449.379991,554.793212,6.558564,0.611091,50.0,11.955647,63.333333,18.307338,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,Prophet,1-3,events excluded,30,376.233471,509.214015,5.276384,0.504383,60.0,14.334982,76.666667,21.387254,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,HW-additive,1-3,events excluded,30,284.057409,366.096448,4.343008,0.394701,73.333333,10.264678,86.666667,15.69847,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,HW-multiplicative,1-3,events excluded,30,349.276036,394.585235,5.14211,0.481123,63.333333,10.153673,83.333333,15.528508,0,HW-selected
+Real Wood Apple Ice Cream 500 ml,Ice Cream,False,Prophet-no-regressor,1-3,events excluded,30,465.191466,607.372444,6.829825,0.638799,56.666667,16.931427,76.666667,25.261646,0,HW-selected
+Set Yoghurt Flavoured 80 g,Yoghurt,False,seasonal naive,1-3,events excluded,27,17279.407407,24169.306363,3.316012,0.855252,92.592593,14.617869,92.592593,22.356101,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,HW-selected,1-3,events excluded,27,10666.075506,13906.094689,2.094371,0.528943,74.074074,7.189225,100.0,10.994971,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,SARIMA,1-3,events excluded,27,22777.172863,29679.972829,4.406601,1.126926,66.666667,11.708232,70.37037,17.92932,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,Prophet,1-3,events excluded,27,9678.070219,11464.511751,1.890671,0.476475,96.296296,8.037695,100.0,11.993241,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,HW-additive,1-3,events excluded,27,10666.075506,13906.094689,2.094371,0.528943,74.074074,7.189225,100.0,10.994971,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,HW-multiplicative,1-3,events excluded,27,10319.953488,13490.615629,2.026461,0.511672,81.481481,7.964356,100.0,12.183873,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,SARIMA-alt,1-3,events excluded,27,20064.664246,23818.316995,3.788043,0.979301,77.777778,11.786329,100.0,18.040518,0,Prophet
+Set Yoghurt Flavoured 80 g,Yoghurt,False,Prophet-no-regressor,1-3,events excluded,27,7254.92005,9088.738934,1.420465,0.35809,100.0,8.393247,100.0,12.523797,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,seasonal naive,1-3,events excluded,30,15875.766667,18832.121621,7.52319,1.098893,86.666667,21.837715,86.666667,33.397903,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,HW-selected,1-3,events excluded,30,10107.192841,13224.534634,4.82205,0.699452,56.666667,7.179471,56.666667,10.983312,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,SARIMA,1-3,events excluded,30,13130.451229,15203.272101,6.44399,0.904892,56.666667,12.701786,80.0,19.443375,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,Prophet,1-3,events excluded,30,8296.064359,11866.148363,4.204705,0.570884,76.666667,11.605615,86.666667,17.321062,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,HW-additive,1-3,events excluded,30,10226.320792,14083.265222,4.873632,0.707283,56.666667,7.657228,56.666667,11.71072,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,HW-multiplicative,1-3,events excluded,30,9858.199335,12581.305292,4.718633,0.682011,56.666667,7.758002,60.0,11.869369,0,Prophet
+UHT Milk Chocolate 180 ml,UHT Milk,False,Prophet-no-regressor,1-3,events excluded,30,12817.653055,16204.045179,6.356467,0.884007,73.333333,13.144473,86.666667,19.617557,0,Prophet
+UHT Milk Vanilla 180 ml,UHT Milk,False,seasonal naive,1-3,events excluded,30,5958.2,8027.806525,4.647426,0.368441,100.0,36.639398,100.0,56.035123,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,HW-selected,1-3,events excluded,30,8066.910465,10716.20164,6.57888,0.499604,56.666667,11.181304,66.666667,17.289013,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,SARIMA,1-3,events excluded,30,9925.287867,13761.54083,8.17254,0.617596,60.0,14.823175,80.0,22.702288,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,Prophet,1-3,events excluded,30,10675.75228,11689.790435,8.744247,0.677505,26.666667,12.431584,50.0,18.552672,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,HW-additive,1-3,events excluded,30,9416.069721,11238.880485,7.907147,0.598586,40.0,10.192096,53.333333,15.587466,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,HW-multiplicative,1-3,events excluded,30,8417.064799,11165.312431,6.834746,0.519746,56.666667,11.690649,70.0,18.100112,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,SARIMA-alt,1-3,events excluded,30,9989.708498,13422.203743,8.253394,0.627584,63.333333,15.778162,73.333333,24.166831,0,seasonal naive
+UHT Milk Vanilla 180 ml,UHT Milk,False,Prophet-no-regressor,1-3,events excluded,30,11917.155237,13984.006452,9.87714,0.76541,46.666667,15.843924,60.0,23.643535,0,seasonal naive

@@ -23,6 +23,7 @@ N_PATHS = 1000              # simulated paths (ETS) and uncertainty samples (Pro
 SARIMA_MAXITER = 200
 SARIMA_SCALE = 100          # log values are fitted in units of 0.01 (see to_working_scale)
 ROOT_LIMIT = 1.001          # a root this close to the unit circle counts as non-stationary/non-invertible
+HW_SCALES = (1, 100)         # mean level of the series during fitting (see best_ets)
 HW_VARIANTS = {"HW-additive": "add", "HW-multiplicative": "mul"}
 
 
@@ -186,14 +187,37 @@ def fit_ets(y, kind, damped):
     return ETSModel(y, error=kind, trend="add", damped_trend=damped, seasonal=kind, seasonal_periods=M).fit(disp=False)
 
 
-def ets_table(res, y, kind, h, levels):
-    """Exact intervals for the additive model, simulated ones for the multiplicative model."""
+def best_ets(y, kind, damped):
+    """Fit y rescaled to each mean level in HW_SCALES; return (fit with the highest likelihood, unit, AICc in units of y).
+
+    Rescaling doesn't change the model. On raw units the optimiser could stop after a few steps for products
+    with large volumes, far from the maximum likelihood, and still report convergence.
+    """
+    fits, errors = [], []
+    for level in HW_SCALES:
+        unit = float(y.mean()) / level
+        try:
+            res = fit_ets(y / unit, kind, damped)
+            if not np.isfinite(res.llf):
+                raise ValueError("the likelihood isn't finite")
+        except Exception as error:
+            errors.append(error)
+            continue
+        fits.append((float(res.llf) - len(y) * np.log(unit), res, unit))
+    if not fits:
+        raise errors[0]
+    _, res, unit = max(fits, key=lambda f: f[0])
+    return res, unit, float(res.aicc) + 2 * len(y) * np.log(unit)
+
+
+def ets_table(res, unit, y, kind, h, levels):
+    """Exact intervals for the additive model, simulated ones for the multiplicative model, in units of y."""
     options = ({"method": "exact"} if kind == "add" else
                {"method": "simulated", "simulate_repetitions": N_PATHS, "rng": SEED})
     prediction = res.get_prediction(start=len(y), end=len(y) + h - 1, **options)
     frames = {lv: prediction.summary_frame(alpha=1 - lv) for lv in levels}
     bounds = {lv: (f["pi_lower"], f["pi_upper"]) for lv, f in frames.items()}
-    return forecast_table(future_index(y, h), next(iter(frames.values()))["mean"], bounds)
+    return forecast_table(future_index(y, h), next(iter(frames.values()))["mean"], bounds) * unit
 
 
 def holt_winters(train, h=1, levels=LEVELS):
@@ -207,11 +231,10 @@ def holt_winters(train, h=1, levels=LEVELS):
             with warnings.catch_warnings():
                 warnings.simplefilter("ignore")
                 try:
-                    res = fit_ets(y, kind, damped)
-                    aicc = float(res.aicc)
+                    res, unit, aicc = best_ets(y, kind, damped)
                     if not np.isfinite(aicc):
                         raise ValueError("AICc isn't finite")
-                    table = ets_table(res, y, kind, h, levels)
+                    table = ets_table(res, unit, y, kind, h, levels)
                 except Exception as error:
                     events.append(("failure", f"{label}: {type(error).__name__}: {error}"))
                     continue

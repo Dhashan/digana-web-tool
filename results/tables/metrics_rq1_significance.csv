@@ -1,0 +1,7 @@
+model_a,model_b,median_mase_a,median_mase_b,n_products_a_better,n_products,statistic,p_value,p_holm,significant_5pct
+HW-selected,seasonal naive,0.591998,0.903676,18,24,31.0,0.000278,0.001391,True
+SARIMA,seasonal naive,0.710636,0.903676,17,24,85.0,0.064649,0.129299,False
+Prophet,seasonal naive,0.603183,0.903676,18,24,55.0,0.00533,0.021322,True
+HW-selected,SARIMA,0.591998,0.710636,22,24,9.0,4e-06,2.4e-05,True
+HW-selected,Prophet,0.591998,0.603183,16,24,62.0,0.010508,0.031523,True
+SARIMA,Prophet,0.710636,0.603183,12,24,110.0,0.264343,0.264343,False

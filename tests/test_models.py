@@ -178,6 +178,43 @@ def test_prophet_regressor(train):
     assert not f.info["fallback"] and "festival" in f.info["choice"]
 
 
+# ---------------------------------------------------------------- Holt-Winters scaling
+
+def large_series():
+    """A product-sized series: about 150,000 units a month."""
+    return make_series(n=24, seed=3) * 300
+
+
+@pytest.mark.parametrize("kind", ["add", "mul"])
+def test_hw_rescaled_fit_is_the_same_model(kind):
+    """The rescaled fit's parameters, converted to raw units, give the same AICc and forecasts on the raw data."""
+    y = large_series()
+    res, unit, aicc = models.best_ets(y, kind, False)
+    params = np.array(res.params, dtype=float)
+    for i, name in enumerate(res.model.param_names):
+        if name in ("initial_level", "initial_trend") or (kind == "add" and name.startswith("initial_seasonal")):
+            params[i] *= unit
+    raw = models.ETSModel(y, error=kind, trend="add", seasonal=kind, seasonal_periods=12).smooth(params)
+    assert aicc == pytest.approx(raw.aicc, abs=1e-3)
+    np.testing.assert_allclose(res.forecast(3) * unit, raw.forecast(3), rtol=1e-6)
+
+
+def test_hw_fit_is_not_stuck_far_from_the_maximum():
+    """On raw units the additive fit of a large series stops early; the rescaled fit must do much better."""
+    y = large_series()
+    raw = models.fit_ets(y, "add", False)
+    _, _, aicc = models.best_ets(y, "add", False)
+    assert raw.mle_retvals["converged"]                                # it claimed success, which hid the problem
+    assert aicc < raw.aicc - 10
+
+
+def test_hw_forecasts_do_not_depend_on_the_units(train):
+    small, large = models.holt_winters(train, h=3), models.holt_winters(train * 1000, h=3)
+    for name in small:
+        np.testing.assert_allclose(large[name].table, small[name].table * 1000, rtol=1e-4)
+        assert large[name].info["choice"] == small[name].info["choice"]
+
+
 # ---------------------------------------------------------------- fallback
 
 def broken(*args, **kwargs):
