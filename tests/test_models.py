@@ -28,16 +28,29 @@ def test_seasonal_naive_known_series():
     f = models.seasonal_naive(y, h=14)
     assert f.table["point"].tolist() == [*range(11, 23), 11, 12]       # repeats last year after 12 months
     assert f.table.index[0] == pd.Timestamp("2022-01-01")
-    assert (f.table["lo95"] == f.table["point"]).all()                 # every seasonal difference is 10, so SD = 0
+    z = norm.ppf(0.975)                                                # every seasonal difference is 10, so sigma = 10
+    np.testing.assert_allclose(f.table["hi95"] - f.table["point"], [10 * z] * 12 + [10 * np.sqrt(2) * z] * 2)
     assert f.info["fallback"] is False
 
 
 @pytest.mark.parametrize("h, k", [(1, 0), (12, 0), (13, 1)])
 def test_seasonal_naive_interval_scaling(train, h, k):
     row = models.seasonal_naive(train, h=h).table.iloc[-1]
-    sd = train.diff(12).dropna().std()
-    assert row["hi95"] - row["point"] == pytest.approx(norm.ppf(0.975) * sd * np.sqrt(k + 1))
-    assert row["point"] - row["lo80"] == pytest.approx(norm.ppf(0.90) * sd * np.sqrt(k + 1))
+    sigma = np.sqrt((train.diff(12).dropna() ** 2).mean())
+    assert row["hi95"] - row["point"] == pytest.approx(norm.ppf(0.975) * sigma * np.sqrt(k + 1))
+    assert row["point"] - row["lo80"] == pytest.approx(norm.ppf(0.90) * sigma * np.sqrt(k + 1))
+
+
+def test_seasonal_naive_sigma_is_not_centred():
+    """FPP3 Eq. 5.1 by hand, on a series with a clear trend: six differences of 30 and six of 40."""
+    first = [100.0] * 12
+    y = pd.Series(first + [130.0] * 6 + [140.0] * 6, index=pd.date_range("2020-01-01", periods=24, freq="MS"))
+    sigma = np.sqrt((6 * 30 ** 2 + 6 * 40 ** 2) / 12)                  # sqrt(1250) = 35.36
+    centred = np.sqrt(12 * 5 ** 2 / 11)                                # the ordinary sample SD, 5.22
+    row = models.seasonal_naive(y).table.iloc[0]
+    used = (row["hi95"] - row["point"]) / norm.ppf(0.975)
+    assert used == pytest.approx(sigma) == pytest.approx(35.3553, abs=1e-4)
+    assert abs(used - centred) > 30
 
 
 # ---------------------------------------------------------------- metrics

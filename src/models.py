@@ -80,13 +80,18 @@ def fall_back(model, train, h, levels, events, reason):
 # ---------------------------------------------------------------- 5. seasonal naive
 
 def seasonal_naive(train, h=1, levels=LEVELS):
-    """The value 12 months earlier; intervals from the SD of the training seasonal differences."""
+    """The value 12 months earlier; intervals from the residual SD of the training seasonal differences.
+
+    The residual SD follows FPP3 Eq. 5.1, sqrt(sum(e²) / (T - K - M)) with K = 0 and M = 12: the
+    differences are not centred on their mean, so a trend widens the intervals.
+    """
     y = check_train(train)
     last = y.to_numpy()[-M:]
     steps = np.arange(h)
     k = steps // M                                   # floor((h - 1) / 12) for h = 1, 2, ...
-    sd = np.std(y.to_numpy()[M:] - y.to_numpy()[:-M], ddof=1)
-    point, se = last[steps % M], sd * np.sqrt(k + 1)
+    differences = y.to_numpy()[M:] - y.to_numpy()[:-M]
+    sigma = np.sqrt(np.mean(differences ** 2))
+    point, se = last[steps % M], sigma * np.sqrt(k + 1)
     bounds = {lv: (point - norm.ppf((1 + lv) / 2) * se, point + norm.ppf((1 + lv) / 2) * se) for lv in levels}
     return Forecast(forecast_table(future_index(y, h), point, bounds), make_info("seasonal naive", "m = 12"))
 
