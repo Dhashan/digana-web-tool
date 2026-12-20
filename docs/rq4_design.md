@@ -2,6 +2,8 @@
 
 RQ4 asks how much forecast accuracy is lost when records are coarse and short. The experiment uses versions of a public reference series whose true values are known. **No model has been fitted yet.** The rules below were fixed before any forecasting.
 
+They follow the evaluation protocol, `docs/evaluation_protocol.md` ([evaluation_protocol.md](evaluation_protocol.md)): section 1.4 (reference series), sections 2.1–2.2 (rolling origin) and section 12 (RQ4 experiment, v1.1). The protocol also sets the models, metrics and summaries for RQ4. If this note and the protocol ever differ, the protocol applies.
+
 ## Source
 
 | | |
@@ -10,7 +12,7 @@ RQ4 asks how much forecast accuracy is lost when records are coarse and short. T
 | Input file | `data/raw/Reference_Monthly_Milk_Production_1962-1975.xlsx` |
 | SHA-256 | `287c07b2035e420e47f8e27c2e255b095414464e82d8d66dcd36e7fac71ed506` |
 | Notebook | `notebooks/09_reference_versions.ipynb` |
-| Run on top of commit | `573cec1a0c4b469504f603a52fdde7b104058993` |
+| Run on top of commit | `a9886f026c56238751397db76bc95a61b82c2de5` |
 | Notebook's own commit | `git log -1 --format=%H -- notebooks/09_reference_versions.ipynb` (a commit can't contain its own hash) |
 | Range and mean | 553 to 969 lb, mean 754.7 lb |
 
@@ -40,7 +42,7 @@ Powers of 1.05 aren't whole numbers, so V2b changes every month by at least a fr
 
 ## Windows and train/test split
 
-Window *w* starts in January of 1961 + *w* and lasts 36 months, so it covers January to December three times, like the Digana data. Months 1–24 are train and months 25–36 are test (12 targets), mirroring the Digana rolling-origin design (protocol v1.0, sections 2.1–2.2).
+Window *w* starts in January of 1961 + *w* and lasts 36 months, so it covers January to December three times, like the Digana data. Months 1–24 are train and months 25–36 are test (12 targets), mirroring the Digana rolling-origin design ([evaluation_protocol.md](evaluation_protocol.md), sections 2.1–2.2 and 12.3).
 
 | Window | Start | Train end | Test months | Train months, long counterpart |
 |---|---|---|---|---|
@@ -58,15 +60,19 @@ Window *w* starts in January of 1961 + *w* and lasts 36 months, so it covers Jan
 | 12 | Jan 1973 | Dec 1974 | Jan 1975 – Dec 1975 | 156 |
 
 - **Overlap:** consecutive windows share 24 months. The test years don't overlap, but one window's test year is training data for the next two windows, so the 12 results aren't independent.
-- **Full-length versions (V1, V2a, V2b):** train is the first 144 months (to December 1973) and test is the last 24 (protocol v1.0, section 1.4).
+- **Full-length versions (V1, V2a, V2b):** train is the first 144 months (to December 1973) and test is the last 24 ([evaluation_protocol.md](evaluation_protocol.md), section 1.4).
 
 ## Short against long
+
+See [evaluation_protocol.md](evaluation_protocol.md), sections 12.2 and 12.6.
 
 Each V3 window has a long counterpart: the clean history from January 1962 to the same training end, with the same 12 test months. Short and long training can then be compared on identical targets.
 
 Window 1 has no extra history, so its long and short versions are the same. It is flagged (`long_equals_short` in the summary table) and should be left out of the short-against-long comparison.
 
 ## Scoring rule
+
+See [evaluation_protocol.md](evaluation_protocol.md), section 12.5.
 
 - **Primary:** every test target is scored against the clean value (`value_clean`). Rounding applies only to the inputs, because the question is how much accuracy coarse records lose relative to the truth.
 - **Secondary:** scoring against the recorded value (`value_recorded`) can be reported as well, labelled as secondary.
