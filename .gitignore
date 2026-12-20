@@ -30,3 +30,6 @@ data/processed/*
 models/*
 !models/.gitkeep
 !models/README.md
+
+# Model-run checkpoints (rebuilt by the notebooks)
+results/cache/
