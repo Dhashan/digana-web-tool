@@ -1,0 +1,21 @@
+horizon,scoring,model,n,scale_needed80,coverage80_pct,scale_needed95,coverage95_pct
+1,all months,seasonal naive,288,0.855731,87.152778,0.887951,95.833333
+1,all months,HW-selected,288,1.931387,57.291667,2.057506,71.180556
+1,all months,SARIMA,288,1.370474,68.055556,1.857185,85.069444
+1,all months,Prophet,288,1.618508,56.597222,1.844183,75.0
+1,all months,best model per product,288,1.4931,69.097222,1.823299,80.555556
+1,events excluded,seasonal naive,284,0.841472,87.323944,0.869291,96.126761
+1,events excluded,HW-selected,284,1.883314,58.098592,1.974632,72.183099
+1,events excluded,SARIMA,284,1.343326,69.014085,1.669848,86.267606
+1,events excluded,Prophet,284,1.592228,57.394366,1.665566,76.056338
+1,events excluded,best model per product,284,1.461134,69.71831,1.734285,81.338028
+3,all months,seasonal naive,240,0.878294,85.833333,0.944352,95.416667
+3,all months,HW-selected,240,2.046701,56.666667,2.134375,67.916667
+3,all months,SARIMA,240,1.366389,65.416667,1.873294,82.5
+3,all months,Prophet,240,1.59969,65.0,1.826177,76.25
+3,all months,best model per product,240,1.507627,70.416667,1.868284,80.0
+3,events excluded,seasonal naive,236,0.84871,86.016949,0.929468,95.762712
+3,events excluded,HW-selected,236,1.96636,57.627119,1.965352,69.067797
+3,events excluded,SARIMA,236,1.290917,66.525424,1.723197,83.898305
+3,events excluded,Prophet,236,1.53285,66.101695,1.790269,77.542373
+3,events excluded,best model per product,236,1.441274,71.186441,1.815353,80.932203
