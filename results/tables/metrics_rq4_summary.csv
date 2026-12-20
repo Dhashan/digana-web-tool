@@ -9,47 +9,47 @@ vs long-clean,SARIMA,long-V2b,long-clean,2-12,11,1.603992,0.908484,2.476183,0.35
 vs long-clean,SARIMA,short-clean,long-clean,2-12,11,1.091092,0.589574,1.855555,0.088111,-0.286805,0.599458,7,0.413086,indicative; windows not independent,1.091092
 vs long-clean,SARIMA,short-V2a,long-clean,2-12,11,2.321797,1.322232,3.755133,1.118383,0.388742,1.823601,11,0.000977,indicative; windows not independent,2.479898
 vs long-clean,SARIMA,short-V2b,long-clean,2-12,11,2.127014,1.530836,3.638407,1.042753,0.36766,1.678473,11,0.000977,indicative; windows not independent,2.366378
-vs long-clean,HW-selected,long-V2a,long-clean,2-12,11,1.189762,0.960239,1.824643,0.158832,-0.030857,1.06204,10,0.001953,indicative; windows not independent,1.615999
-vs long-clean,HW-selected,long-V2b,long-clean,2-12,11,1.601344,0.989886,1.990894,0.529599,-0.01905,0.80627,10,0.001953,indicative; windows not independent,2.180321
-vs long-clean,HW-selected,short-clean,long-clean,2-12,11,1.021845,0.54844,1.433571,0.014697,-0.308371,0.315927,6,0.831055,indicative; windows not independent,1.021845
-vs long-clean,HW-selected,short-V2a,long-clean,2-12,11,1.848309,1.207813,2.122369,0.566455,0.193294,1.287601,11,0.000977,indicative; windows not independent,2.207307
-vs long-clean,HW-selected,short-V2b,long-clean,2-12,11,1.93468,1.118194,3.111225,0.82795,0.090241,1.241482,11,0.000977,indicative; windows not independent,2.355383
+vs long-clean,HW-selected,long-V2a,long-clean,2-12,11,1.208071,0.959866,1.71246,0.167021,-0.031108,0.915842,10,0.001953,indicative; windows not independent,1.677148
+vs long-clean,HW-selected,long-V2b,long-clean,2-12,11,1.561207,0.982324,1.922552,0.470567,-0.025245,0.710182,10,0.001953,indicative; windows not independent,1.82453
+vs long-clean,HW-selected,short-clean,long-clean,2-12,11,1.128514,0.508932,1.944189,0.097827,-0.307123,0.739195,7,0.577148,indicative; windows not independent,1.128514
+vs long-clean,HW-selected,short-V2a,long-clean,2-12,11,1.945599,1.177058,2.30342,0.677834,0.174588,1.425175,11,0.000977,indicative; windows not independent,2.251778
+vs long-clean,HW-selected,short-V2b,long-clean,2-12,11,1.907249,1.117981,3.133825,0.838362,0.090069,1.255408,11,0.000977,indicative; windows not independent,2.443383
 vs long-clean,Prophet,long-V2a,long-clean,2-12,11,0.984738,0.87349,1.144711,-0.044438,-0.269468,0.372932,3,0.147461,indicative; windows not independent,1.09265
 vs long-clean,Prophet,long-V2b,long-clean,2-12,11,1.007615,0.928903,1.041393,0.02362,-0.227717,0.112866,6,0.831055,indicative; windows not independent,1.056418
 vs long-clean,Prophet,short-clean,long-clean,2-12,11,0.974933,0.728907,1.238009,-0.050872,-0.863857,0.479756,4,0.519531,indicative; windows not independent,0.974933
 vs long-clean,Prophet,short-V2a,long-clean,2-12,11,0.923279,0.694624,1.267715,-0.156845,-0.978369,0.644858,4,0.413086,indicative; windows not independent,1.101019
 vs long-clean,Prophet,short-V2b,long-clean,2-12,11,0.998539,0.726869,1.261166,0.014016,-0.890598,0.518391,5,0.898438,indicative; windows not independent,1.190008
-vs long-clean,HW-additive,long-V2a,long-clean,2-12,11,1.246763,0.960239,2.140474,0.203567,-0.030857,1.234591,10,0.001953,indicative; windows not independent,1.673
-vs long-clean,HW-additive,long-V2b,long-clean,2-12,11,1.601344,0.989886,1.990894,0.521126,-0.01905,0.699436,10,0.001953,indicative; windows not independent,2.240289
-vs long-clean,HW-additive,short-clean,long-clean,2-12,11,1.020602,0.517608,1.433571,0.031808,-0.395313,0.315927,6,0.96582,indicative; windows not independent,1.020602
-vs long-clean,HW-additive,short-V2a,long-clean,2-12,11,1.714582,1.211702,2.314728,0.555302,0.155524,0.908634,11,0.000977,indicative; windows not independent,2.224928
-vs long-clean,HW-additive,short-V2b,long-clean,2-12,11,1.840338,1.070057,3.105543,0.773027,0.051468,1.352157,11,0.000977,indicative; windows not independent,2.279376
-vs long-clean,HW-multiplicative,long-V2a,long-clean,2-12,11,1.233738,1.097293,1.736339,0.296824,0.099274,0.824493,11,0.000977,indicative; windows not independent,1.671399
-vs long-clean,HW-multiplicative,long-V2b,long-clean,2-12,11,1.571805,0.958452,1.995229,0.470143,-0.048637,0.857215,10,0.00293,indicative; windows not independent,1.874935
-vs long-clean,HW-multiplicative,short-clean,long-clean,2-12,11,1.029276,0.392304,1.20782,0.046641,-0.492492,0.150218,7,0.898438,indicative; windows not independent,1.029276
-vs long-clean,HW-multiplicative,short-V2a,long-clean,2-12,11,1.432122,1.129984,2.336563,0.5149,0.075955,1.346022,11,0.000977,indicative; windows not independent,1.909431
-vs long-clean,HW-multiplicative,short-V2b,long-clean,2-12,11,1.902274,0.990477,2.523311,0.75308,0.007064,1.324811,10,0.001953,indicative; windows not independent,2.176499
+vs long-clean,HW-additive,long-V2a,long-clean,2-12,11,1.29104,0.959866,1.913233,0.222479,-0.031108,1.041273,10,0.001953,indicative; windows not independent,1.677148
+vs long-clean,HW-additive,long-V2b,long-clean,2-12,11,1.548397,0.982324,1.922552,0.520498,-0.025245,0.696936,10,0.001953,indicative; windows not independent,2.203665
+vs long-clean,HW-additive,short-clean,long-clean,2-12,11,1.050954,0.616014,1.41329,0.044198,-0.307123,0.315467,6,0.831055,indicative; windows not independent,1.050954
+vs long-clean,HW-additive,short-V2a,long-clean,2-12,11,1.750243,1.240622,2.51469,0.578808,0.228536,1.213087,11,0.000977,indicative; windows not independent,2.27814
+vs long-clean,HW-additive,short-V2b,long-clean,2-12,11,1.877738,1.073063,3.108027,0.800272,0.054842,1.239642,11,0.000977,indicative; windows not independent,2.550485
+vs long-clean,HW-multiplicative,long-V2a,long-clean,2-12,11,1.323011,1.09746,1.790434,0.343519,0.091472,0.986405,11,0.000977,indicative; windows not independent,1.581959
+vs long-clean,HW-multiplicative,long-V2b,long-clean,2-12,11,1.5839,1.000154,2.033433,0.49378,-0.009787,0.875135,11,0.000977,indicative; windows not independent,1.80035
+vs long-clean,HW-multiplicative,short-clean,long-clean,2-12,11,1.129977,0.35738,1.418159,0.161086,-0.590626,0.492589,6,0.700195,indicative; windows not independent,1.129977
+vs long-clean,HW-multiplicative,short-V2a,long-clean,2-12,11,1.433354,1.20347,2.235279,0.406366,0.217953,1.478513,11,0.000977,indicative; windows not independent,1.874381
+vs long-clean,HW-multiplicative,short-V2b,long-clean,2-12,11,1.710518,1.019029,2.340519,0.732315,0.036593,1.246936,11,0.000977,indicative; windows not independent,2.388797
 rounding only (short),seasonal naive,short-V2a,short-clean,1-12,12,1.063519,0.94964,1.218487,0.228878,-0.171103,0.403492,9,0.03418,indicative; windows not independent,1.035376
 rounding only (short),seasonal naive,short-V2b,short-clean,1-12,12,0.991288,0.802827,2.114879,-0.041581,-0.501327,1.302415,5,0.850098,indicative; windows not independent,0.947372
 rounding only (short),SARIMA,short-V2a,short-clean,1-12,12,1.767479,1.138116,6.369233,0.896294,0.250601,1.971452,12,0.000488,indicative; windows not independent,1.84318
 rounding only (short),SARIMA,short-V2b,short-clean,1-12,12,1.692649,0.973557,6.17125,0.738615,-0.025494,1.955056,11,0.000977,indicative; windows not independent,1.751543
-rounding only (short),HW-selected,short-V2a,short-clean,1-12,12,1.558116,0.98408,3.520383,0.4771,-0.005291,1.256331,11,0.000977,indicative; windows not independent,1.827587
-rounding only (short),HW-selected,short-V2b,short-clean,1-12,12,1.800212,1.089227,5.672865,0.726877,0.162314,1.523999,12,0.000488,indicative; windows not independent,2.192494
+rounding only (short),HW-selected,short-V2a,short-clean,1-12,12,1.539633,0.964879,4.525987,0.504507,-0.061361,1.11631,11,0.001465,indicative; windows not independent,1.718707
+rounding only (short),HW-selected,short-V2b,short-clean,1-12,12,1.752459,1.048419,6.157648,0.660115,0.076462,1.560873,12,0.000488,indicative; windows not independent,2.028922
 rounding only (short),Prophet,short-V2a,short-clean,1-12,12,1.001155,0.817134,1.144578,0.013195,-0.42175,0.392871,6,0.969727,indicative; windows not independent,1.128925
 rounding only (short),Prophet,short-V2b,short-clean,1-12,12,1.045907,0.915593,1.172135,0.128878,-0.194235,0.361487,9,0.026855,indicative; windows not independent,1.21818
-rounding only (short),HW-additive,short-V2a,short-clean,1-12,12,1.589707,0.897929,3.576123,0.582306,-0.137838,1.046573,11,0.002441,indicative; windows not independent,1.798456
-rounding only (short),HW-additive,short-V2b,short-clean,1-12,12,1.711297,0.865835,4.025041,0.615209,-0.177197,1.394275,11,0.001465,indicative; windows not independent,1.96076
-rounding only (short),HW-multiplicative,short-V2a,short-clean,1-12,12,1.64378,1.09712,3.12789,0.544472,0.121212,1.263807,12,0.000488,indicative; windows not independent,1.682036
-rounding only (short),HW-multiplicative,short-V2b,short-clean,1-12,12,1.636552,0.888688,6.432026,0.588611,-0.117398,1.799291,11,0.000977,indicative; windows not independent,2.065106
+rounding only (short),HW-additive,short-V2a,short-clean,1-12,12,1.679375,0.89595,3.44235,0.601612,-0.139518,1.055954,11,0.001465,indicative; windows not independent,1.777085
+rounding only (short),HW-additive,short-V2b,short-clean,1-12,12,1.837191,0.962472,4.254566,0.712909,-0.034322,1.407074,11,0.000977,indicative; windows not independent,2.01199
+rounding only (short),HW-multiplicative,short-V2a,short-clean,1-12,12,1.383501,0.917028,3.36748,0.411373,-0.195326,1.096862,10,0.004883,indicative; windows not independent,1.6005
+rounding only (short),HW-multiplicative,short-V2b,short-clean,1-12,12,1.567366,0.825104,5.587573,0.524991,-0.221226,1.542061,11,0.002441,indicative; windows not independent,1.805303
 interaction,seasonal naive,short-V2a / short-clean,long-V2a / long-clean,2-12,11,1.0,1.0,1.0,0.0,0.0,0.0,0,,indicative; windows not independent,1.0
 interaction,seasonal naive,short-V2b / short-clean,long-V2b / long-clean,2-12,11,1.0,1.0,1.0,0.0,0.0,0.0,0,,indicative; windows not independent,1.0
 interaction,SARIMA,short-V2a / short-clean,long-V2a / long-clean,2-12,11,1.498153,0.950097,3.8561,0.563533,0.130784,1.568362,9,0.004883,indicative; windows not independent,1.211653
 interaction,SARIMA,short-V2b / short-clean,long-V2b / long-clean,2-12,11,1.258336,0.646623,2.984206,0.407741,-0.395974,1.277334,9,0.067383,indicative; windows not independent,1.142776
-interaction,HW-selected,short-V2a / short-clean,long-V2a / long-clean,2-12,11,1.418594,0.995668,2.069587,0.325106,0.054866,0.771904,10,0.001953,indicative; windows not independent,1.306357
-interaction,HW-selected,short-V2b / short-clean,long-V2b / long-clean,2-12,11,1.13766,0.85052,2.849406,0.167786,-0.201633,0.934316,9,0.053711,indicative; windows not independent,1.140714
+interaction,HW-selected,short-V2a / short-clean,long-V2a / long-clean,2-12,11,1.327851,0.931731,2.65886,0.341318,-0.108231,0.673726,9,0.004883,indicative; windows not independent,1.241447
+interaction,HW-selected,short-V2b / short-clean,long-V2b / long-clean,2-12,11,1.099237,0.880138,3.202851,0.128011,-0.200672,1.012937,8,0.041992,indicative; windows not independent,1.006211
 interaction,Prophet,short-V2a / short-clean,long-V2a / long-clean,2-12,11,1.031052,0.935482,1.091458,0.068443,-0.152282,0.154839,8,0.083008,indicative; windows not independent,1.030506
 interaction,Prophet,short-V2b / short-clean,long-V2b / long-clean,2-12,11,1.073529,0.951602,1.160708,0.162225,-0.111883,0.275435,9,0.013672,indicative; windows not independent,1.057725
-interaction,HW-additive,short-V2a / short-clean,long-V2a / long-clean,2-12,11,1.301276,0.700519,2.195469,0.309941,-0.606119,0.70736,8,0.032227,indicative; windows not independent,1.219748
-interaction,HW-additive,short-V2b / short-clean,long-V2b / long-clean,2-12,11,1.173103,0.842422,2.021726,0.178971,-0.259403,0.804592,9,0.041992,indicative; windows not independent,1.097115
-interaction,HW-multiplicative,short-V2a / short-clean,long-V2a / long-clean,2-12,11,1.194256,0.846721,1.801428,0.13955,-0.171429,0.747989,9,0.013672,indicative; windows not independent,1.240612
-interaction,HW-multiplicative,short-V2b / short-clean,long-V2b / long-clean,2-12,11,1.198421,0.695086,3.223703,0.322987,-0.585642,0.949337,9,0.101562,indicative; windows not independent,1.146139
+interaction,HW-additive,short-V2a / short-clean,long-V2a / long-clean,2-12,11,1.313811,0.868983,2.022261,0.332234,-0.106819,0.666884,10,0.00293,indicative; windows not independent,1.232706
+interaction,HW-additive,short-V2b / short-clean,long-V2b / long-clean,2-12,11,1.240007,0.843548,2.212978,0.336205,-0.257777,0.859139,9,0.009766,indicative; windows not independent,1.098578
+interaction,HW-multiplicative,short-V2a / short-clean,long-V2a / long-clean,2-12,11,1.154141,0.694224,2.177565,0.210268,-0.573516,0.46398,7,0.174805,indicative; windows not independent,1.080166
+interaction,HW-multiplicative,short-V2b / short-clean,long-V2b / long-clean,2-12,11,1.045334,0.702099,3.159676,0.148481,-0.555305,0.804143,6,0.577148,indicative; windows not independent,1.001138

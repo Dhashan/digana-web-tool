@@ -20,7 +20,6 @@ window,condition,model,origin_date,event,detail
 1,long-clean,SARIMA,1964-02-01,non-stationary or non-invertible,"(0,0,1)(0,1,0)12: smallest root 1.00064"
 1,long-clean,SARIMA,1964-02-01,non-stationary or non-invertible,"(1,0,1)(0,1,0)12: smallest root 1.00071"
 1,long-clean,SARIMA,1964-02-01,non-stationary or non-invertible,"(1,0,2)(0,1,1)12: smallest root 1.00097"
-1,long-clean,HW-multiplicative,1964-02-01,convergence warning,damped
 1,long-clean,SARIMA,1964-03-01,non-stationary or non-invertible,"(0,0,1)(0,1,0)12: smallest root 1.00034"
 1,long-clean,SARIMA,1964-03-01,non-stationary or non-invertible,"(1,0,2)(0,1,0)12 + constant: smallest root 1.00001"
 1,long-clean,SARIMA,1964-03-01,non-stationary or non-invertible,"(1,0,2)(0,1,1)12 + constant: smallest root 1.00082"
@@ -153,7 +152,6 @@ window,condition,model,origin_date,event,detail
 1,short-clean,SARIMA,1964-02-01,non-stationary or non-invertible,"(0,0,1)(0,1,0)12: smallest root 1.00064"
 1,short-clean,SARIMA,1964-02-01,non-stationary or non-invertible,"(1,0,1)(0,1,0)12: smallest root 1.00071"
 1,short-clean,SARIMA,1964-02-01,non-stationary or non-invertible,"(1,0,2)(0,1,1)12: smallest root 1.00097"
-1,short-clean,HW-multiplicative,1964-02-01,convergence warning,damped
 1,short-clean,SARIMA,1964-03-01,non-stationary or non-invertible,"(0,0,1)(0,1,0)12: smallest root 1.00034"
 1,short-clean,SARIMA,1964-03-01,non-stationary or non-invertible,"(1,0,2)(0,1,0)12 + constant: smallest root 1.00001"
 1,short-clean,SARIMA,1964-03-01,non-stationary or non-invertible,"(1,0,2)(0,1,1)12 + constant: smallest root 1.00082"
@@ -475,7 +473,6 @@ window,condition,model,origin_date,event,detail
 2,short-clean,SARIMA,1965-01-01,non-stationary or non-invertible,"(2,0,1)(0,1,0)12 + constant: smallest root 1.00098"
 2,short-clean,SARIMA,1965-01-01,non-stationary or non-invertible,"(2,0,1)(0,1,1)12 + constant: smallest root 1.00001"
 2,short-clean,SARIMA,1965-01-01,non-stationary or non-invertible,"(2,0,1)(1,1,0)12: smallest root 1.00044"
-2,short-clean,HW-multiplicative,1965-01-01,convergence warning,damped
 2,short-clean,SARIMA,1965-02-01,non-stationary or non-invertible,"(0,0,1)(0,1,1)12: smallest root 1.00097"
 2,short-clean,SARIMA,1965-02-01,non-stationary or non-invertible,"(0,0,2)(0,1,0)12 + constant: smallest root 1.00001"
 2,short-clean,SARIMA,1965-02-01,not converged,"(1,0,0)(0,1,0)12 + constant"
@@ -527,7 +524,6 @@ window,condition,model,origin_date,event,detail
 2,short-clean,SARIMA,1965-06-01,non-stationary or non-invertible,"(1,0,2)(0,1,1)12: smallest root 1.00001"
 2,short-clean,SARIMA,1965-06-01,non-stationary or non-invertible,"(2,0,0)(0,1,1)12: smallest root 1.00004"
 2,short-clean,SARIMA,1965-06-01,non-stationary or non-invertible,"(2,0,1)(0,1,1)12: smallest root 1.00001"
-2,short-clean,HW-multiplicative,1965-06-01,convergence warning,damped
 2,short-clean,SARIMA,1965-07-01,non-stationary or non-invertible,"(1,0,0)(0,1,1)12: smallest root 1.00008"
 2,short-clean,SARIMA,1965-07-01,non-stationary or non-invertible,"(1,0,1)(0,1,1)12: smallest root 1.00003"
 2,short-clean,SARIMA,1965-07-01,non-stationary or non-invertible,"(1,0,2)(0,1,0)12: smallest root 1.00008"
@@ -934,7 +930,6 @@ window,condition,model,origin_date,event,detail
 3,long-V2b,SARIMA,1966-02-01,non-stationary or non-invertible,"(1,0,2)(0,1,1)12: smallest root 1.00000"
 3,long-V2b,SARIMA,1966-02-01,non-stationary or non-invertible,"(2,0,0)(0,1,1)12: smallest root 1.00005"
 3,long-V2b,SARIMA,1966-02-01,non-stationary or non-invertible,"(2,0,1)(0,1,1)12: smallest root 1.00000"
-3,long-V2b,HW-additive,1966-02-01,convergence warning,damped
 3,long-V2b,SARIMA,1966-03-01,non-stationary or non-invertible,"(1,0,1)(0,1,1)12: smallest root 1.00001"
 3,long-V2b,SARIMA,1966-03-01,non-stationary or non-invertible,"(1,0,2)(0,1,1)12: smallest root 1.00000"
 3,long-V2b,SARIMA,1966-03-01,non-stationary or non-invertible,"(2,0,0)(0,1,1)12: smallest root 1.00002"
@@ -1939,6 +1934,7 @@ window,condition,model,origin_date,event,detail
 6,short-V2a,SARIMA,1969-02-01,non-stationary or non-invertible,"(1,0,2)(0,1,1)12 + constant: smallest root 1.00000"
 6,short-V2a,SARIMA,1969-02-01,non-stationary or non-invertible,"(1,0,2)(1,1,0)12: smallest root 1.00000"
 6,short-V2a,SARIMA,1969-02-01,non-stationary or non-invertible,"(1,0,2)(1,1,0)12 + constant: smallest root 1.00000"
+6,short-V2a,HW-additive,1969-02-01,convergence warning,undamped
 6,short-V2a,SARIMA,1969-03-01,non-stationary or non-invertible,"(1,0,2)(0,1,0)12: smallest root 1.00001"
 6,short-V2a,SARIMA,1969-03-01,non-stationary or non-invertible,"(1,0,2)(0,1,0)12 + constant: smallest root 1.00001"
 6,short-V2a,SARIMA,1969-03-01,non-stationary or non-invertible,"(1,0,2)(0,1,1)12: smallest root 1.00000"
@@ -2114,7 +2110,6 @@ window,condition,model,origin_date,event,detail
 7,long-V2b,SARIMA,1970-09-01,non-stationary or non-invertible,"(2,0,1)(0,1,1)12: smallest root 1.00079"
 7,long-V2b,SARIMA,1970-10-01,non-stationary or non-invertible,"(1,0,2)(0,1,1)12: smallest root 1.00076"
 7,long-V2b,SARIMA,1970-10-01,non-stationary or non-invertible,"(2,0,1)(0,1,1)12: smallest root 1.00068"
-7,long-V2b,HW-additive,1970-10-01,convergence warning,damped
 7,long-V2b,SARIMA,1970-11-01,non-stationary or non-invertible,"(1,0,2)(0,1,1)12: smallest root 1.00070"
 7,long-V2b,SARIMA,1970-11-01,non-stationary or non-invertible,"(2,0,1)(0,1,1)12: smallest root 1.00061"
 7,short-clean,SARIMA,1969-12-01,non-stationary or non-invertible,"(0,0,2)(1,1,0)12 + constant: smallest root 1.00040"
@@ -2161,7 +2156,6 @@ window,condition,model,origin_date,event,detail
 7,short-V2a,SARIMA,1970-01-01,non-stationary or non-invertible,"(2,0,0)(1,1,0)12 + constant: smallest root 1.00015"
 7,short-V2a,SARIMA,1970-01-01,non-stationary or non-invertible,"(2,0,1)(0,1,1)12: smallest root 1.00002"
 7,short-V2a,SARIMA,1970-01-01,non-stationary or non-invertible,"(2,0,1)(1,1,0)12 + constant: smallest root 1.00018"
-7,short-V2a,HW-multiplicative,1970-01-01,convergence warning,damped
 7,short-V2a,SARIMA,1970-02-01,non-stationary or non-invertible,"(1,0,2)(0,1,0)12 + constant: smallest root 1.00100"
 7,short-V2a,SARIMA,1970-02-01,non-stationary or non-invertible,"(1,0,2)(0,1,1)12 + constant: smallest root 1.00087"
 7,short-V2a,SARIMA,1970-03-01,non-stationary or non-invertible,"(1,0,2)(0,1,1)12 + constant: smallest root 1.00096"
@@ -2899,7 +2893,6 @@ window,condition,model,origin_date,event,detail
 11,short-clean,SARIMA,1974-05-01,non-stationary or non-invertible,"(2,0,1)(0,1,1)12: smallest root 1.00017"
 11,short-clean,SARIMA,1974-05-01,non-stationary or non-invertible,"(2,0,1)(1,1,0)12: smallest root 1.00014"
 11,short-clean,SARIMA,1974-08-01,not converged,"(0,0,2)(0,1,0)12 + constant"
-11,short-clean,HW-multiplicative,1974-08-01,convergence warning,damped
 11,short-clean,SARIMA,1974-09-01,non-stationary or non-invertible,"(0,0,2)(0,1,0)12: smallest root 1.00080"
 11,short-clean,SARIMA,1974-09-01,non-stationary or non-invertible,"(0,0,2)(1,1,0)12: smallest root 1.00086"
 11,short-clean,SARIMA,1974-09-01,non-stationary or non-invertible,"(2,0,1)(0,1,0)12 + constant: smallest root 1.00061"
@@ -3055,11 +3048,10 @@ window,condition,model,origin_date,event,detail
 12,short-clean,SARIMA,1975-05-01,non-stationary or non-invertible,"(0,0,1)(1,1,0)12: smallest root 1.00028"
 12,short-clean,SARIMA,1975-06-01,non-stationary or non-invertible,"(1,0,0)(0,1,1)12 + constant: smallest root 1.00030"
 12,short-clean,SARIMA,1975-06-01,non-stationary or non-invertible,"(1,0,2)(0,1,1)12 + constant: smallest root 1.00019"
-12,short-clean,HW-multiplicative,1975-07-01,convergence warning,damped
-12,short-clean,HW-multiplicative,1975-08-01,convergence warning,undamped
 12,short-clean,SARIMA,1975-09-01,non-stationary or non-invertible,"(0,0,0)(0,1,1)12 + constant: smallest root 1.00100"
 12,short-clean,SARIMA,1975-09-01,not converged,"(1,0,1)(0,1,1)12 + constant"
 12,short-clean,SARIMA,1975-10-01,non-stationary or non-invertible,"(1,0,0)(0,1,1)12: smallest root 1.00074"
+12,short-clean,HW-multiplicative,1975-10-01,convergence warning,undamped
 12,short-clean,SARIMA,1975-11-01,non-stationary or non-invertible,"(1,0,0)(0,1,1)12: smallest root 1.00007"
 12,short-V2a,SARIMA,1974-12-01,non-stationary or non-invertible,"(1,0,1)(1,1,0)12 + constant: smallest root 1.00039"
 12,short-V2a,SARIMA,1974-12-01,non-stationary or non-invertible,"(2,0,1)(1,1,0)12 + constant: smallest root 1.00056"
