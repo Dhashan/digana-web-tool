@@ -1,0 +1,13 @@
+method,scope,band_pct,n_events,n_product_months,events_caught,events_over,events_under,false_alarms,false_alarms_per_100,false_alarms_over,false_alarms_under,flags_over,flags_under,false_alarms_without_sterilised,most_false_alarms_product,most_false_alarms_n
+"sales, 2023–2025","9 events, 864 product-months",5,9,864,9,9,0,81,9.473684,81,0,90,0,76,Fruit & Nut Ice Cream 2 L; Processed Cheese 50 g,6
+"sales, 2023–2025","9 events, 864 product-months",10,9,864,9,9,0,0,0.0,0,0,9,0,0,,0
+"sales, 2023–2025","9 events, 864 product-months",15,9,864,4,4,0,0,0.0,0,0,4,0,0,,0
+"sales, 2025","4 events, 288 product-months",5,4,288,4,4,0,31,10.915493,31,0,35,0,29,Coffee Ice Cream 1 L; Fruit & Nut Ice Cream 2 L; Passion Fruit Ice Cream 500 ml,3
+"sales, 2025","4 events, 288 product-months",10,4,288,4,4,0,0,0.0,0,0,4,0,0,,0
+"sales, 2025","4 events, 288 product-months",15,4,288,2,2,0,0,0.0,0,0,2,0,0,,0
+"forecast HW, 2025","4 events, 288 product-months",5,4,288,0,0,0,101,35.56338,55,46,55,46,90,Sterilised Milk Flavoured 250 ml,11
+"forecast HW, 2025","4 events, 288 product-months",10,4,288,0,0,0,23,8.098592,14,9,14,9,12,Sterilised Milk Flavoured 250 ml,11
+"forecast HW, 2025","4 events, 288 product-months",15,4,288,0,0,0,14,4.929577,9,5,9,5,4,Sterilised Milk Flavoured 250 ml,10
+"forecast best, 2025","4 events, 288 product-months",5,4,288,0,0,0,102,35.915493,69,33,69,33,94,Mixed Berry with White Chocolate Chips Ice Cream 500 ml; Plastic Container (Chocolate) 4 L; Sterilised Milk Flavoured 250 ml,8
+"forecast best, 2025","4 events, 288 product-months",10,4,288,0,0,0,23,8.098592,18,5,18,5,17,Sterilised Milk Flavoured 250 ml,6
+"forecast best, 2025","4 events, 288 product-months",15,4,288,0,0,0,8,2.816901,7,1,7,1,3,Sterilised Milk Flavoured 250 ml,5

@@ -1,0 +1,5 @@
+method,scope,smallest_event_ratio,largest_event_ratio,smallest_event_deviation_pct,largest_other_deviation_pct,largest_other_product,largest_other_month,gap_points,separable,band_from_pct,band_below_pct
+"sales, 2023–2025","9 events, 864 product-months",1.136363,1.25,13.6363,6.3724,Fruit & Nut Ice Cream 2 L,2023-05,7.2639,True,6.3724,13.6363
+"sales, 2025","4 events, 288 product-months",1.136364,1.25,13.6364,6.3597,Coffee Ice Cream 1 L,2025-11,7.2767,True,6.3597,13.6364
+"forecast HW, 2025","4 events, 288 product-months",0.978593,1.036714,1.91,288.201,Sterilised Milk Flavoured 250 ml,2025-04,-286.291,False,,
+"forecast best, 2025","4 events, 288 product-months",0.978593,1.047664,2.1407,362.2942,Sterilised Milk Flavoured 250 ml,2025-08,-360.1535,False,,
