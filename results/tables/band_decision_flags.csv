@@ -1,0 +1,1174 @@
+band_pct,check,product,month,ratio,flag,kind
+5,against sales,Cheese Spread 170 g,2023-08-01,1.05816,over,false alarm
+5,against sales,Cheese Spread 170 g,2024-10-01,1.062427,over,false alarm
+5,against sales,Cheese Spread 170 g,2025-03-01,0.774481,under,S1
+5,against sales,Cheese Spread 170 g,2025-10-01,1.05501,over,false alarm
+5,against sales,Cheese Spread 170 g,2025-11-01,1.052397,over,false alarm
+5,against sales,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-06-01,1.050797,over,false alarm
+5,against sales,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-11-01,1.25,over,over-production event
+5,against sales,Coffee Ice Cream 1 L,2024-11-01,1.057173,over,false alarm
+5,against sales,Coffee Ice Cream 1 L,2024-12-01,1.05082,over,false alarm
+5,against sales,Coffee Ice Cream 1 L,2025-06-01,1.055143,over,false alarm
+5,against sales,Coffee Ice Cream 1 L,2025-10-01,1.052777,over,false alarm
+5,against sales,Coffee Ice Cream 1 L,2025-11-01,1.063597,over,false alarm
+5,against sales,Fruit & Nut Ice Cream 2 L,2023-05-01,1.063724,over,false alarm
+5,against sales,Fruit & Nut Ice Cream 2 L,2023-06-01,1.053382,over,false alarm
+5,against sales,Fruit & Nut Ice Cream 2 L,2024-10-01,1.050331,over,false alarm
+5,against sales,Fruit & Nut Ice Cream 2 L,2025-04-01,1.060062,over,false alarm
+5,against sales,Fruit & Nut Ice Cream 2 L,2025-07-01,1.06179,over,false alarm
+5,against sales,Fruit & Nut Ice Cream 2 L,2025-10-01,1.062142,over,false alarm
+5,against sales,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-08-01,1.063113,over,false alarm
+5,against sales,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2023-01-01,1.050117,over,false alarm
+5,against sales,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2023-05-01,1.051948,over,false alarm
+5,against sales,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2023-10-01,1.051273,over,false alarm
+5,against sales,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-10-01,1.057108,over,false alarm
+5,against sales,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-11-01,1.249901,over,over-production event
+5,against sales,Passion Fruit Ice Cream 500 ml,2024-08-01,1.061095,over,false alarm
+5,against sales,Passion Fruit Ice Cream 500 ml,2025-02-01,1.060317,over,false alarm
+5,against sales,Passion Fruit Ice Cream 500 ml,2025-06-01,1.052523,over,false alarm
+5,against sales,Passion Fruit Ice Cream 500 ml,2025-08-01,1.050146,over,false alarm
+5,against sales,Plastic Container (Chocolate) 1 L,2023-07-01,1.060621,over,false alarm
+5,against sales,Plastic Container (Chocolate) 1 L,2023-11-01,1.061048,over,false alarm
+5,against sales,Plastic Container (Chocolate) 1 L,2024-11-01,1.061043,over,false alarm
+5,against sales,Plastic Container (Chocolate) 1 L,2025-06-01,1.061143,over,false alarm
+5,against sales,Plastic Container (Chocolate) 4 L,2023-11-01,1.061815,over,false alarm
+5,against sales,Plastic Container (Chocolate) 4 L,2024-11-01,1.059513,over,false alarm
+5,against sales,Plastic Container (Chocolate) 4 L,2025-02-01,1.057341,over,false alarm
+5,against sales,Plastic Container (Chocolate) 4 L,2025-04-01,1.054067,over,false alarm
+5,against sales,Plastic Container (Vanilla/Strawberry) 1 L,2023-02-01,1.060724,over,false alarm
+5,against sales,Plastic Container (Vanilla/Strawberry) 1 L,2023-03-01,1.0512,over,false alarm
+5,against sales,Plastic Container (Vanilla/Strawberry) 1 L,2023-05-01,1.055897,over,false alarm
+5,against sales,Plastic Container (Vanilla/Strawberry) 1 L,2023-11-01,1.051922,over,false alarm
+5,against sales,Plastic Container (Vanilla/Strawberry) 1 L,2025-09-01,1.059398,over,false alarm
+5,against sales,Plastic Container (Vanilla/Strawberry) 4 L,2023-04-01,1.059766,over,false alarm
+5,against sales,Plastic Container (Vanilla/Strawberry) 4 L,2024-01-01,1.060325,over,false alarm
+5,against sales,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2023-12-01,1.060873,over,false alarm
+5,against sales,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-08-01,1.054449,over,false alarm
+5,against sales,Processed Cheese 1 kg,2023-03-01,1.057906,over,false alarm
+5,against sales,Processed Cheese 1 kg,2023-07-01,1.057663,over,false alarm
+5,against sales,Processed Cheese 1 kg,2024-05-01,1.062733,over,false alarm
+5,against sales,Processed Cheese 1 kg,2024-09-01,1.062547,over,false alarm
+5,against sales,Processed Cheese 1 kg,2024-10-01,1.052043,over,false alarm
+5,against sales,Processed Cheese 100 g,2023-03-01,1.060678,over,false alarm
+5,against sales,Processed Cheese 100 g,2023-07-01,1.062079,over,false alarm
+5,against sales,Processed Cheese 100 g,2023-11-01,1.056045,over,false alarm
+5,against sales,Processed Cheese 100 g,2025-10-01,1.058448,over,false alarm
+5,against sales,Processed Cheese 200 g,2024-10-01,1.054072,over,false alarm
+5,against sales,Processed Cheese 200 g,2025-06-01,1.05515,over,false alarm
+5,against sales,Processed Cheese 50 g,2023-07-01,1.050794,over,false alarm
+5,against sales,Processed Cheese 50 g,2023-10-01,1.050354,over,false alarm
+5,against sales,Processed Cheese 50 g,2024-04-01,1.06156,over,false alarm
+5,against sales,Processed Cheese 50 g,2024-12-01,1.052659,over,false alarm
+5,against sales,Processed Cheese 50 g,2025-04-01,1.052522,over,false alarm
+5,against sales,Processed Cheese 50 g,2025-08-01,1.060569,over,false alarm
+5,against sales,Real Strawberry Ice Cream 500 ml,2023-05-01,1.062036,over,false alarm
+5,against sales,Real Strawberry Ice Cream 500 ml,2024-04-01,1.053359,over,false alarm
+5,against sales,Real Strawberry Ice Cream 500 ml,2024-09-01,1.059226,over,false alarm
+5,against sales,Real Strawberry Ice Cream 500 ml,2025-01-01,0.839841,under,S2
+5,against sales,Real Strawberry Ice Cream 500 ml,2025-02-01,0.897888,under,S2
+5,against sales,Real Wood Apple Ice Cream 500 ml,2024-02-01,1.062365,over,false alarm
+5,against sales,Real Wood Apple Ice Cream 500 ml,2025-08-01,1.050797,over,false alarm
+5,against sales,Set Yoghurt Flavoured 80 g,2023-08-01,1.136363,over,over-production event
+5,against sales,Set Yoghurt Flavoured 80 g,2024-11-01,1.149426,over,over-production event
+5,against sales,Set Yoghurt Flavoured 80 g,2025-07-01,1.136364,over,over-production event
+5,against sales,Set Yoghurt Plain 80 g,2023-08-01,1.149425,over,over-production event
+5,against sales,Set Yoghurt Plain 80 g,2024-11-01,1.162791,over,over-production event
+5,against sales,Set Yoghurt Plain 80 g,2025-07-01,1.149425,over,over-production event
+5,against sales,Sterilised Milk Flavoured 250 ml,2023-09-01,1.054137,over,false alarm
+5,against sales,Sterilised Milk Flavoured 250 ml,2024-06-01,1.063589,over,false alarm
+5,against sales,Sterilised Milk Flavoured 250 ml,2024-07-01,1.052961,over,false alarm
+5,against sales,Sterilised Milk Flavoured 250 ml,2025-02-01,1.059541,over,false alarm
+5,against sales,Sterilised Milk Flavoured 250 ml,2025-03-01,1.058854,over,false alarm
+5,against sales,UHT Milk Chocolate 180 ml,2024-07-01,1.053653,over,false alarm
+5,against sales,UHT Milk Chocolate 180 ml,2024-10-01,1.061623,over,false alarm
+5,against sales,UHT Milk Chocolate 180 ml,2024-12-01,1.055855,over,false alarm
+5,against sales,UHT Milk Chocolate 180 ml,2025-02-01,1.056282,over,false alarm
+5,against sales,UHT Milk Chocolate 180 ml,2025-10-01,1.058008,over,false alarm
+5,against sales,UHT Milk Full Cream 450 ml,2023-06-01,1.05359,over,false alarm
+5,against sales,UHT Milk Full Cream 450 ml,2024-05-01,1.058675,over,false alarm
+5,against sales,UHT Milk Full Cream 450 ml,2024-10-01,1.190474,over,over-production event
+5,against sales,UHT Milk Full Cream 450 ml,2025-08-01,1.059607,over,false alarm
+5,against sales,UHT Milk Vanilla 180 ml,2024-02-01,1.060925,over,false alarm
+5,against sales,UHT Milk Vanilla 180 ml,2024-04-01,1.05345,over,false alarm
+5,against sales,UHT Milk Vanilla 180 ml,2025-06-01,1.051729,over,false alarm
+5,against sales,UHT Milk Vanilla 180 ml,2025-10-01,1.052606,over,false alarm
+5,against the HW forecast,Cheese Spread 170 g,2025-01-01,0.90774,under,false alarm
+5,against the HW forecast,Cheese Spread 170 g,2025-02-01,0.943484,under,false alarm
+5,against the HW forecast,Cheese Spread 170 g,2025-03-01,0.776999,under,S1
+5,against the HW forecast,Cheese Spread 170 g,2025-11-01,1.073893,over,false alarm
+5,against the HW forecast,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-07-01,1.062715,over,false alarm
+5,against the HW forecast,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-10-01,0.921402,under,false alarm
+5,against the HW forecast,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-12-01,1.09868,over,false alarm
+5,against the HW forecast,Coffee Ice Cream 1 L,2025-02-01,0.947267,under,false alarm
+5,against the HW forecast,Coffee Ice Cream 1 L,2025-08-01,0.949334,under,false alarm
+5,against the HW forecast,Fruit & Nut Ice Cream 2 L,2025-02-01,0.94376,under,false alarm
+5,against the HW forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-06-01,0.925977,under,false alarm
+5,against the HW forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-08-01,1.067145,over,false alarm
+5,against the HW forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-12-01,0.805605,under,S3
+5,against the HW forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-01-01,0.947531,under,false alarm
+5,against the HW forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-05-01,0.887006,under,false alarm
+5,against the HW forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-07-01,0.948639,under,false alarm
+5,against the HW forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-10-01,1.083825,over,false alarm
+5,against the HW forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-12-01,1.165241,over,false alarm
+5,against the HW forecast,Passion Fruit Ice Cream 500 ml,2025-03-01,1.113634,over,false alarm
+5,against the HW forecast,Passion Fruit Ice Cream 500 ml,2025-05-01,1.098235,over,false alarm
+5,against the HW forecast,Passion Fruit Ice Cream 500 ml,2025-08-01,1.054399,over,false alarm
+5,against the HW forecast,Passion Fruit Ice Cream 500 ml,2025-10-01,1.054474,over,false alarm
+5,against the HW forecast,Plastic Container (Chocolate) 1 L,2025-02-01,0.922089,under,false alarm
+5,against the HW forecast,Plastic Container (Chocolate) 1 L,2025-03-01,0.908572,under,false alarm
+5,against the HW forecast,Plastic Container (Chocolate) 1 L,2025-09-01,0.918355,under,false alarm
+5,against the HW forecast,Plastic Container (Chocolate) 1 L,2025-11-01,1.084043,over,false alarm
+5,against the HW forecast,Plastic Container (Chocolate) 1 L,2025-12-01,1.097997,over,false alarm
+5,against the HW forecast,Plastic Container (Chocolate) 4 L,2025-01-01,0.926522,under,false alarm
+5,against the HW forecast,Plastic Container (Chocolate) 4 L,2025-02-01,0.931811,under,false alarm
+5,against the HW forecast,Plastic Container (Chocolate) 4 L,2025-05-01,1.174267,over,false alarm
+5,against the HW forecast,Plastic Container (Chocolate) 4 L,2025-08-01,0.934836,under,false alarm
+5,against the HW forecast,Plastic Container (Chocolate) 4 L,2025-09-01,1.077882,over,false alarm
+5,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-01-01,0.844583,under,false alarm
+5,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-02-01,1.078123,over,false alarm
+5,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-05-01,1.090016,over,false alarm
+5,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-07-01,0.944056,under,false alarm
+5,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-09-01,1.142139,over,false alarm
+5,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-11-01,1.088341,over,false alarm
+5,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-12-01,0.944815,under,false alarm
+5,against the HW forecast,Plastic Container (Vanilla/Strawberry) 4 L,2025-04-01,1.089819,over,false alarm
+5,against the HW forecast,Plastic Container (Vanilla/Strawberry) 4 L,2025-12-01,1.06506,over,false alarm
+5,against the HW forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-01-01,0.897158,under,false alarm
+5,against the HW forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-03-01,1.084169,over,false alarm
+5,against the HW forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-04-01,0.935791,under,false alarm
+5,against the HW forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-07-01,1.070311,over,false alarm
+5,against the HW forecast,Processed Cheese 1 kg,2025-02-01,0.917895,under,false alarm
+5,against the HW forecast,Processed Cheese 1 kg,2025-09-01,1.076303,over,false alarm
+5,against the HW forecast,Processed Cheese 1 kg,2025-10-01,1.075931,over,false alarm
+5,against the HW forecast,Processed Cheese 100 g,2025-09-01,0.926864,under,false alarm
+5,against the HW forecast,Processed Cheese 100 g,2025-10-01,0.919705,under,false alarm
+5,against the HW forecast,Processed Cheese 200 g,2025-02-01,1.060638,over,false alarm
+5,against the HW forecast,Processed Cheese 200 g,2025-06-01,0.945014,under,false alarm
+5,against the HW forecast,Processed Cheese 50 g,2025-03-01,0.925119,under,false alarm
+5,against the HW forecast,Processed Cheese 50 g,2025-04-01,1.091236,over,false alarm
+5,against the HW forecast,Processed Cheese 50 g,2025-07-01,1.078434,over,false alarm
+5,against the HW forecast,Processed Cheese 50 g,2025-09-01,0.924885,under,false alarm
+5,against the HW forecast,Processed Cheese 50 g,2025-11-01,0.927105,under,false alarm
+5,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-01-01,0.881556,under,S2
+5,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-02-01,0.854921,under,S2
+5,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-03-01,0.853295,under,false alarm
+5,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-05-01,1.093958,over,false alarm
+5,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-07-01,0.875675,under,false alarm
+5,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-10-01,0.941813,under,false alarm
+5,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-11-01,0.916829,under,false alarm
+5,against the HW forecast,Real Wood Apple Ice Cream 500 ml,2025-02-01,1.060301,over,false alarm
+5,against the HW forecast,Real Wood Apple Ice Cream 500 ml,2025-03-01,0.909517,under,false alarm
+5,against the HW forecast,Real Wood Apple Ice Cream 500 ml,2025-04-01,0.923329,under,false alarm
+5,against the HW forecast,Real Wood Apple Ice Cream 500 ml,2025-08-01,0.943807,under,false alarm
+5,against the HW forecast,Real Wood Apple Ice Cream 500 ml,2025-09-01,0.924534,under,false alarm
+5,against the HW forecast,Real Wood Apple Ice Cream 500 ml,2025-10-01,1.057339,over,false alarm
+5,against the HW forecast,Real Wood Apple Ice Cream 500 ml,2025-12-01,0.941391,under,false alarm
+5,against the HW forecast,Set Yoghurt Flavoured 80 g,2025-08-01,1.076464,over,false alarm
+5,against the HW forecast,Set Yoghurt Flavoured 80 g,2025-11-01,1.089461,over,false alarm
+5,against the HW forecast,Set Yoghurt Plain 80 g,2025-05-01,1.059122,over,false alarm
+5,against the HW forecast,Set Yoghurt Plain 80 g,2025-08-01,1.093904,over,false alarm
+5,against the HW forecast,Set Yoghurt Plain 80 g,2025-09-01,1.062828,over,false alarm
+5,against the HW forecast,Set Yoghurt Plain 80 g,2025-11-01,1.105831,over,false alarm
+5,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-02-01,1.584206,over,false alarm
+5,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-03-01,0.807267,under,false alarm
+5,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-04-01,3.88201,over,false alarm
+5,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-05-01,0.804699,under,false alarm
+5,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-06-01,1.466254,over,false alarm
+5,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-07-01,3.601772,over,false alarm
+5,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-08-01,1.624808,over,false alarm
+5,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-09-01,1.260463,over,false alarm
+5,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-10-01,1.141196,over,false alarm
+5,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-11-01,1.347644,over,false alarm
+5,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-12-01,0.525656,under,false alarm
+5,against the HW forecast,UHT Milk Chocolate 180 ml,2025-02-01,1.051465,over,false alarm
+5,against the HW forecast,UHT Milk Chocolate 180 ml,2025-04-01,1.072973,over,false alarm
+5,against the HW forecast,UHT Milk Chocolate 180 ml,2025-05-01,0.947338,under,false alarm
+5,against the HW forecast,UHT Milk Chocolate 180 ml,2025-07-01,1.063845,over,false alarm
+5,against the HW forecast,UHT Milk Chocolate 180 ml,2025-08-01,0.91434,under,false alarm
+5,against the HW forecast,UHT Milk Chocolate 180 ml,2025-10-01,1.096226,over,false alarm
+5,against the HW forecast,UHT Milk Chocolate 180 ml,2025-12-01,1.061964,over,false alarm
+5,against the HW forecast,UHT Milk Full Cream 450 ml,2025-05-01,0.93797,under,false alarm
+5,against the HW forecast,UHT Milk Full Cream 450 ml,2025-06-01,1.093966,over,false alarm
+5,against the HW forecast,UHT Milk Full Cream 450 ml,2025-09-01,1.067885,over,false alarm
+5,against the HW forecast,UHT Milk Full Cream 450 ml,2025-10-01,1.149903,over,false alarm
+5,against the HW forecast,UHT Milk Full Cream 450 ml,2025-12-01,1.053701,over,false alarm
+5,against the HW forecast,UHT Milk Vanilla 180 ml,2025-02-01,0.916751,under,false alarm
+5,against the HW forecast,UHT Milk Vanilla 180 ml,2025-03-01,0.839711,under,false alarm
+5,against the HW forecast,UHT Milk Vanilla 180 ml,2025-05-01,0.901613,under,false alarm
+5,against the HW forecast,UHT Milk Vanilla 180 ml,2025-06-01,1.087918,over,false alarm
+5,against the HW forecast,UHT Milk Vanilla 180 ml,2025-11-01,1.070055,over,false alarm
+5,against the best-model forecast,Cheese Spread 170 g,2025-01-01,0.878443,under,false alarm
+5,against the best-model forecast,Cheese Spread 170 g,2025-03-01,0.810438,under,S1
+5,against the best-model forecast,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-07-01,1.062715,over,false alarm
+5,against the best-model forecast,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-10-01,0.921402,under,false alarm
+5,against the best-model forecast,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-12-01,1.09868,over,false alarm
+5,against the best-model forecast,Coffee Ice Cream 1 L,2025-02-01,0.947267,under,false alarm
+5,against the best-model forecast,Coffee Ice Cream 1 L,2025-08-01,0.949334,under,false alarm
+5,against the best-model forecast,Fruit & Nut Ice Cream 2 L,2025-02-01,0.94376,under,false alarm
+5,against the best-model forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-06-01,0.925977,under,false alarm
+5,against the best-model forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-08-01,1.067145,over,false alarm
+5,against the best-model forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-12-01,0.805605,under,S3
+5,against the best-model forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-01-01,1.05146,over,false alarm
+5,against the best-model forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-02-01,1.082762,over,false alarm
+5,against the best-model forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-03-01,1.10877,over,false alarm
+5,against the best-model forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-04-01,1.073432,over,false alarm
+5,against the best-model forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-05-01,0.93456,under,false alarm
+5,against the best-model forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-06-01,1.063621,over,false alarm
+5,against the best-model forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-10-01,1.071429,over,false alarm
+5,against the best-model forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-12-01,1.066345,over,false alarm
+5,against the best-model forecast,Passion Fruit Ice Cream 500 ml,2025-03-01,1.113634,over,false alarm
+5,against the best-model forecast,Passion Fruit Ice Cream 500 ml,2025-05-01,1.098235,over,false alarm
+5,against the best-model forecast,Passion Fruit Ice Cream 500 ml,2025-08-01,1.054399,over,false alarm
+5,against the best-model forecast,Passion Fruit Ice Cream 500 ml,2025-10-01,1.054474,over,false alarm
+5,against the best-model forecast,Plastic Container (Chocolate) 1 L,2025-02-01,0.922089,under,false alarm
+5,against the best-model forecast,Plastic Container (Chocolate) 1 L,2025-03-01,0.908572,under,false alarm
+5,against the best-model forecast,Plastic Container (Chocolate) 1 L,2025-09-01,0.918355,under,false alarm
+5,against the best-model forecast,Plastic Container (Chocolate) 1 L,2025-11-01,1.084043,over,false alarm
+5,against the best-model forecast,Plastic Container (Chocolate) 1 L,2025-12-01,1.097997,over,false alarm
+5,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-01-01,1.074359,over,false alarm
+5,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-03-01,1.051765,over,false alarm
+5,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-05-01,1.116243,over,false alarm
+5,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-06-01,1.061038,over,false alarm
+5,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-09-01,1.15312,over,false alarm
+5,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-10-01,1.142736,over,false alarm
+5,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-11-01,1.102795,over,false alarm
+5,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-12-01,1.051411,over,false alarm
+5,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-02-01,1.055093,over,false alarm
+5,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-05-01,1.078779,over,false alarm
+5,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-07-01,1.057225,over,false alarm
+5,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-09-01,1.154024,over,false alarm
+5,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-10-01,1.053106,over,false alarm
+5,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-11-01,1.125542,over,false alarm
+5,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 4 L,2025-04-01,1.089819,over,false alarm
+5,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 4 L,2025-12-01,1.06506,over,false alarm
+5,against the best-model forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-01-01,0.897158,under,false alarm
+5,against the best-model forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-03-01,1.084169,over,false alarm
+5,against the best-model forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-04-01,0.935791,under,false alarm
+5,against the best-model forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-07-01,1.070311,over,false alarm
+5,against the best-model forecast,Processed Cheese 1 kg,2025-02-01,0.917895,under,false alarm
+5,against the best-model forecast,Processed Cheese 1 kg,2025-09-01,1.076303,over,false alarm
+5,against the best-model forecast,Processed Cheese 1 kg,2025-10-01,1.075931,over,false alarm
+5,against the best-model forecast,Processed Cheese 100 g,2025-09-01,0.926864,under,false alarm
+5,against the best-model forecast,Processed Cheese 100 g,2025-10-01,0.919705,under,false alarm
+5,against the best-model forecast,Processed Cheese 200 g,2025-02-01,1.060638,over,false alarm
+5,against the best-model forecast,Processed Cheese 200 g,2025-06-01,0.945014,under,false alarm
+5,against the best-model forecast,Processed Cheese 50 g,2025-03-01,0.925119,under,false alarm
+5,against the best-model forecast,Processed Cheese 50 g,2025-04-01,1.091236,over,false alarm
+5,against the best-model forecast,Processed Cheese 50 g,2025-07-01,1.078434,over,false alarm
+5,against the best-model forecast,Processed Cheese 50 g,2025-09-01,0.924885,under,false alarm
+5,against the best-model forecast,Processed Cheese 50 g,2025-11-01,0.927105,under,false alarm
+5,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-01-01,0.881556,under,S2
+5,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-02-01,0.854921,under,S2
+5,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-03-01,0.853295,under,false alarm
+5,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-05-01,1.093958,over,false alarm
+5,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-07-01,0.875675,under,false alarm
+5,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-10-01,0.941813,under,false alarm
+5,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-11-01,0.916829,under,false alarm
+5,against the best-model forecast,Real Wood Apple Ice Cream 500 ml,2025-02-01,1.060301,over,false alarm
+5,against the best-model forecast,Real Wood Apple Ice Cream 500 ml,2025-03-01,0.909517,under,false alarm
+5,against the best-model forecast,Real Wood Apple Ice Cream 500 ml,2025-04-01,0.923329,under,false alarm
+5,against the best-model forecast,Real Wood Apple Ice Cream 500 ml,2025-08-01,0.943807,under,false alarm
+5,against the best-model forecast,Real Wood Apple Ice Cream 500 ml,2025-09-01,0.924534,under,false alarm
+5,against the best-model forecast,Real Wood Apple Ice Cream 500 ml,2025-10-01,1.057339,over,false alarm
+5,against the best-model forecast,Real Wood Apple Ice Cream 500 ml,2025-12-01,0.941391,under,false alarm
+5,against the best-model forecast,Set Yoghurt Flavoured 80 g,2025-03-01,1.066796,over,false alarm
+5,against the best-model forecast,Set Yoghurt Flavoured 80 g,2025-08-01,1.072645,over,false alarm
+5,against the best-model forecast,Set Yoghurt Flavoured 80 g,2025-11-01,1.067039,over,false alarm
+5,against the best-model forecast,Set Yoghurt Plain 80 g,2025-05-01,1.060708,over,false alarm
+5,against the best-model forecast,Set Yoghurt Plain 80 g,2025-08-01,1.089395,over,false alarm
+5,against the best-model forecast,Set Yoghurt Plain 80 g,2025-09-01,1.066476,over,false alarm
+5,against the best-model forecast,Set Yoghurt Plain 80 g,2025-10-01,1.052322,over,false alarm
+5,against the best-model forecast,Set Yoghurt Plain 80 g,2025-11-01,1.079568,over,false alarm
+5,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-02-01,1.083364,over,false alarm
+5,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-03-01,0.524738,under,false alarm
+5,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-04-01,2.610985,over,false alarm
+5,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-05-01,1.080821,over,false alarm
+5,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-06-01,1.127003,over,false alarm
+5,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-07-01,4.323845,over,false alarm
+5,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-08-01,4.622942,over,false alarm
+5,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-10-01,1.388595,over,false alarm
+5,against the best-model forecast,UHT Milk Chocolate 180 ml,2025-01-01,0.930635,under,false alarm
+5,against the best-model forecast,UHT Milk Chocolate 180 ml,2025-02-01,1.059152,over,false alarm
+5,against the best-model forecast,UHT Milk Chocolate 180 ml,2025-10-01,1.095324,over,false alarm
+5,against the best-model forecast,UHT Milk Chocolate 180 ml,2025-11-01,0.904947,under,false alarm
+5,against the best-model forecast,UHT Milk Chocolate 180 ml,2025-12-01,1.132602,over,false alarm
+5,against the best-model forecast,UHT Milk Full Cream 450 ml,2025-05-01,0.93797,under,false alarm
+5,against the best-model forecast,UHT Milk Full Cream 450 ml,2025-06-01,1.093966,over,false alarm
+5,against the best-model forecast,UHT Milk Full Cream 450 ml,2025-09-01,1.067885,over,false alarm
+5,against the best-model forecast,UHT Milk Full Cream 450 ml,2025-10-01,1.149903,over,false alarm
+5,against the best-model forecast,UHT Milk Full Cream 450 ml,2025-12-01,1.053701,over,false alarm
+5,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-01-01,1.150189,over,false alarm
+5,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-02-01,1.097462,over,false alarm
+5,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-03-01,0.926044,under,false alarm
+5,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-04-01,1.114743,over,false alarm
+5,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-06-01,1.100197,over,false alarm
+6,against sales,Cheese Spread 170 g,2024-10-01,1.062427,over,false alarm
+6,against sales,Cheese Spread 170 g,2025-03-01,0.774481,under,S1
+6,against sales,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-11-01,1.25,over,over-production event
+6,against sales,Coffee Ice Cream 1 L,2025-11-01,1.063597,over,false alarm
+6,against sales,Fruit & Nut Ice Cream 2 L,2023-05-01,1.063724,over,false alarm
+6,against sales,Fruit & Nut Ice Cream 2 L,2025-04-01,1.060062,over,false alarm
+6,against sales,Fruit & Nut Ice Cream 2 L,2025-07-01,1.06179,over,false alarm
+6,against sales,Fruit & Nut Ice Cream 2 L,2025-10-01,1.062142,over,false alarm
+6,against sales,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-08-01,1.063113,over,false alarm
+6,against sales,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-11-01,1.249901,over,over-production event
+6,against sales,Passion Fruit Ice Cream 500 ml,2024-08-01,1.061095,over,false alarm
+6,against sales,Passion Fruit Ice Cream 500 ml,2025-02-01,1.060317,over,false alarm
+6,against sales,Plastic Container (Chocolate) 1 L,2023-07-01,1.060621,over,false alarm
+6,against sales,Plastic Container (Chocolate) 1 L,2023-11-01,1.061048,over,false alarm
+6,against sales,Plastic Container (Chocolate) 1 L,2024-11-01,1.061043,over,false alarm
+6,against sales,Plastic Container (Chocolate) 1 L,2025-06-01,1.061143,over,false alarm
+6,against sales,Plastic Container (Chocolate) 4 L,2023-11-01,1.061815,over,false alarm
+6,against sales,Plastic Container (Vanilla/Strawberry) 1 L,2023-02-01,1.060724,over,false alarm
+6,against sales,Plastic Container (Vanilla/Strawberry) 4 L,2024-01-01,1.060325,over,false alarm
+6,against sales,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2023-12-01,1.060873,over,false alarm
+6,against sales,Processed Cheese 1 kg,2024-05-01,1.062733,over,false alarm
+6,against sales,Processed Cheese 1 kg,2024-09-01,1.062547,over,false alarm
+6,against sales,Processed Cheese 100 g,2023-03-01,1.060678,over,false alarm
+6,against sales,Processed Cheese 100 g,2023-07-01,1.062079,over,false alarm
+6,against sales,Processed Cheese 50 g,2024-04-01,1.06156,over,false alarm
+6,against sales,Processed Cheese 50 g,2025-08-01,1.060569,over,false alarm
+6,against sales,Real Strawberry Ice Cream 500 ml,2023-05-01,1.062036,over,false alarm
+6,against sales,Real Strawberry Ice Cream 500 ml,2025-01-01,0.839841,under,S2
+6,against sales,Real Strawberry Ice Cream 500 ml,2025-02-01,0.897888,under,S2
+6,against sales,Real Wood Apple Ice Cream 500 ml,2024-02-01,1.062365,over,false alarm
+6,against sales,Set Yoghurt Flavoured 80 g,2023-08-01,1.136363,over,over-production event
+6,against sales,Set Yoghurt Flavoured 80 g,2024-11-01,1.149426,over,over-production event
+6,against sales,Set Yoghurt Flavoured 80 g,2025-07-01,1.136364,over,over-production event
+6,against sales,Set Yoghurt Plain 80 g,2023-08-01,1.149425,over,over-production event
+6,against sales,Set Yoghurt Plain 80 g,2024-11-01,1.162791,over,over-production event
+6,against sales,Set Yoghurt Plain 80 g,2025-07-01,1.149425,over,over-production event
+6,against sales,Sterilised Milk Flavoured 250 ml,2024-06-01,1.063589,over,false alarm
+6,against sales,UHT Milk Chocolate 180 ml,2024-10-01,1.061623,over,false alarm
+6,against sales,UHT Milk Full Cream 450 ml,2024-10-01,1.190474,over,over-production event
+6,against sales,UHT Milk Vanilla 180 ml,2024-02-01,1.060925,over,false alarm
+6,against the HW forecast,Cheese Spread 170 g,2025-01-01,0.90774,under,false alarm
+6,against the HW forecast,Cheese Spread 170 g,2025-03-01,0.776999,under,S1
+6,against the HW forecast,Cheese Spread 170 g,2025-11-01,1.073893,over,false alarm
+6,against the HW forecast,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-07-01,1.062715,over,false alarm
+6,against the HW forecast,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-10-01,0.921402,under,false alarm
+6,against the HW forecast,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-12-01,1.09868,over,false alarm
+6,against the HW forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-06-01,0.925977,under,false alarm
+6,against the HW forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-08-01,1.067145,over,false alarm
+6,against the HW forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-12-01,0.805605,under,S3
+6,against the HW forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-05-01,0.887006,under,false alarm
+6,against the HW forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-10-01,1.083825,over,false alarm
+6,against the HW forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-12-01,1.165241,over,false alarm
+6,against the HW forecast,Passion Fruit Ice Cream 500 ml,2025-03-01,1.113634,over,false alarm
+6,against the HW forecast,Passion Fruit Ice Cream 500 ml,2025-05-01,1.098235,over,false alarm
+6,against the HW forecast,Plastic Container (Chocolate) 1 L,2025-02-01,0.922089,under,false alarm
+6,against the HW forecast,Plastic Container (Chocolate) 1 L,2025-03-01,0.908572,under,false alarm
+6,against the HW forecast,Plastic Container (Chocolate) 1 L,2025-09-01,0.918355,under,false alarm
+6,against the HW forecast,Plastic Container (Chocolate) 1 L,2025-11-01,1.084043,over,false alarm
+6,against the HW forecast,Plastic Container (Chocolate) 1 L,2025-12-01,1.097997,over,false alarm
+6,against the HW forecast,Plastic Container (Chocolate) 4 L,2025-01-01,0.926522,under,false alarm
+6,against the HW forecast,Plastic Container (Chocolate) 4 L,2025-02-01,0.931811,under,false alarm
+6,against the HW forecast,Plastic Container (Chocolate) 4 L,2025-05-01,1.174267,over,false alarm
+6,against the HW forecast,Plastic Container (Chocolate) 4 L,2025-08-01,0.934836,under,false alarm
+6,against the HW forecast,Plastic Container (Chocolate) 4 L,2025-09-01,1.077882,over,false alarm
+6,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-01-01,0.844583,under,false alarm
+6,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-02-01,1.078123,over,false alarm
+6,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-05-01,1.090016,over,false alarm
+6,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-09-01,1.142139,over,false alarm
+6,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-11-01,1.088341,over,false alarm
+6,against the HW forecast,Plastic Container (Vanilla/Strawberry) 4 L,2025-04-01,1.089819,over,false alarm
+6,against the HW forecast,Plastic Container (Vanilla/Strawberry) 4 L,2025-12-01,1.06506,over,false alarm
+6,against the HW forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-01-01,0.897158,under,false alarm
+6,against the HW forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-03-01,1.084169,over,false alarm
+6,against the HW forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-04-01,0.935791,under,false alarm
+6,against the HW forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-07-01,1.070311,over,false alarm
+6,against the HW forecast,Processed Cheese 1 kg,2025-02-01,0.917895,under,false alarm
+6,against the HW forecast,Processed Cheese 1 kg,2025-09-01,1.076303,over,false alarm
+6,against the HW forecast,Processed Cheese 1 kg,2025-10-01,1.075931,over,false alarm
+6,against the HW forecast,Processed Cheese 100 g,2025-09-01,0.926864,under,false alarm
+6,against the HW forecast,Processed Cheese 100 g,2025-10-01,0.919705,under,false alarm
+6,against the HW forecast,Processed Cheese 200 g,2025-02-01,1.060638,over,false alarm
+6,against the HW forecast,Processed Cheese 50 g,2025-03-01,0.925119,under,false alarm
+6,against the HW forecast,Processed Cheese 50 g,2025-04-01,1.091236,over,false alarm
+6,against the HW forecast,Processed Cheese 50 g,2025-07-01,1.078434,over,false alarm
+6,against the HW forecast,Processed Cheese 50 g,2025-09-01,0.924885,under,false alarm
+6,against the HW forecast,Processed Cheese 50 g,2025-11-01,0.927105,under,false alarm
+6,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-01-01,0.881556,under,S2
+6,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-02-01,0.854921,under,S2
+6,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-03-01,0.853295,under,false alarm
+6,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-05-01,1.093958,over,false alarm
+6,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-07-01,0.875675,under,false alarm
+6,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-11-01,0.916829,under,false alarm
+6,against the HW forecast,Real Wood Apple Ice Cream 500 ml,2025-02-01,1.060301,over,false alarm
+6,against the HW forecast,Real Wood Apple Ice Cream 500 ml,2025-03-01,0.909517,under,false alarm
+6,against the HW forecast,Real Wood Apple Ice Cream 500 ml,2025-04-01,0.923329,under,false alarm
+6,against the HW forecast,Real Wood Apple Ice Cream 500 ml,2025-09-01,0.924534,under,false alarm
+6,against the HW forecast,Set Yoghurt Flavoured 80 g,2025-08-01,1.076464,over,false alarm
+6,against the HW forecast,Set Yoghurt Flavoured 80 g,2025-11-01,1.089461,over,false alarm
+6,against the HW forecast,Set Yoghurt Plain 80 g,2025-08-01,1.093904,over,false alarm
+6,against the HW forecast,Set Yoghurt Plain 80 g,2025-09-01,1.062828,over,false alarm
+6,against the HW forecast,Set Yoghurt Plain 80 g,2025-11-01,1.105831,over,false alarm
+6,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-02-01,1.584206,over,false alarm
+6,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-03-01,0.807267,under,false alarm
+6,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-04-01,3.88201,over,false alarm
+6,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-05-01,0.804699,under,false alarm
+6,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-06-01,1.466254,over,false alarm
+6,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-07-01,3.601772,over,false alarm
+6,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-08-01,1.624808,over,false alarm
+6,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-09-01,1.260463,over,false alarm
+6,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-10-01,1.141196,over,false alarm
+6,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-11-01,1.347644,over,false alarm
+6,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-12-01,0.525656,under,false alarm
+6,against the HW forecast,UHT Milk Chocolate 180 ml,2025-04-01,1.072973,over,false alarm
+6,against the HW forecast,UHT Milk Chocolate 180 ml,2025-07-01,1.063845,over,false alarm
+6,against the HW forecast,UHT Milk Chocolate 180 ml,2025-08-01,0.91434,under,false alarm
+6,against the HW forecast,UHT Milk Chocolate 180 ml,2025-10-01,1.096226,over,false alarm
+6,against the HW forecast,UHT Milk Chocolate 180 ml,2025-12-01,1.061964,over,false alarm
+6,against the HW forecast,UHT Milk Full Cream 450 ml,2025-05-01,0.93797,under,false alarm
+6,against the HW forecast,UHT Milk Full Cream 450 ml,2025-06-01,1.093966,over,false alarm
+6,against the HW forecast,UHT Milk Full Cream 450 ml,2025-09-01,1.067885,over,false alarm
+6,against the HW forecast,UHT Milk Full Cream 450 ml,2025-10-01,1.149903,over,false alarm
+6,against the HW forecast,UHT Milk Vanilla 180 ml,2025-02-01,0.916751,under,false alarm
+6,against the HW forecast,UHT Milk Vanilla 180 ml,2025-03-01,0.839711,under,false alarm
+6,against the HW forecast,UHT Milk Vanilla 180 ml,2025-05-01,0.901613,under,false alarm
+6,against the HW forecast,UHT Milk Vanilla 180 ml,2025-06-01,1.087918,over,false alarm
+6,against the HW forecast,UHT Milk Vanilla 180 ml,2025-11-01,1.070055,over,false alarm
+6,against the best-model forecast,Cheese Spread 170 g,2025-01-01,0.878443,under,false alarm
+6,against the best-model forecast,Cheese Spread 170 g,2025-03-01,0.810438,under,S1
+6,against the best-model forecast,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-07-01,1.062715,over,false alarm
+6,against the best-model forecast,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-10-01,0.921402,under,false alarm
+6,against the best-model forecast,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-12-01,1.09868,over,false alarm
+6,against the best-model forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-06-01,0.925977,under,false alarm
+6,against the best-model forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-08-01,1.067145,over,false alarm
+6,against the best-model forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-12-01,0.805605,under,S3
+6,against the best-model forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-02-01,1.082762,over,false alarm
+6,against the best-model forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-03-01,1.10877,over,false alarm
+6,against the best-model forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-04-01,1.073432,over,false alarm
+6,against the best-model forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-05-01,0.93456,under,false alarm
+6,against the best-model forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-06-01,1.063621,over,false alarm
+6,against the best-model forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-10-01,1.071429,over,false alarm
+6,against the best-model forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-12-01,1.066345,over,false alarm
+6,against the best-model forecast,Passion Fruit Ice Cream 500 ml,2025-03-01,1.113634,over,false alarm
+6,against the best-model forecast,Passion Fruit Ice Cream 500 ml,2025-05-01,1.098235,over,false alarm
+6,against the best-model forecast,Plastic Container (Chocolate) 1 L,2025-02-01,0.922089,under,false alarm
+6,against the best-model forecast,Plastic Container (Chocolate) 1 L,2025-03-01,0.908572,under,false alarm
+6,against the best-model forecast,Plastic Container (Chocolate) 1 L,2025-09-01,0.918355,under,false alarm
+6,against the best-model forecast,Plastic Container (Chocolate) 1 L,2025-11-01,1.084043,over,false alarm
+6,against the best-model forecast,Plastic Container (Chocolate) 1 L,2025-12-01,1.097997,over,false alarm
+6,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-01-01,1.074359,over,false alarm
+6,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-05-01,1.116243,over,false alarm
+6,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-06-01,1.061038,over,false alarm
+6,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-09-01,1.15312,over,false alarm
+6,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-10-01,1.142736,over,false alarm
+6,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-11-01,1.102795,over,false alarm
+6,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-05-01,1.078779,over,false alarm
+6,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-09-01,1.154024,over,false alarm
+6,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-11-01,1.125542,over,false alarm
+6,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 4 L,2025-04-01,1.089819,over,false alarm
+6,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 4 L,2025-12-01,1.06506,over,false alarm
+6,against the best-model forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-01-01,0.897158,under,false alarm
+6,against the best-model forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-03-01,1.084169,over,false alarm
+6,against the best-model forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-04-01,0.935791,under,false alarm
+6,against the best-model forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-07-01,1.070311,over,false alarm
+6,against the best-model forecast,Processed Cheese 1 kg,2025-02-01,0.917895,under,false alarm
+6,against the best-model forecast,Processed Cheese 1 kg,2025-09-01,1.076303,over,false alarm
+6,against the best-model forecast,Processed Cheese 1 kg,2025-10-01,1.075931,over,false alarm
+6,against the best-model forecast,Processed Cheese 100 g,2025-09-01,0.926864,under,false alarm
+6,against the best-model forecast,Processed Cheese 100 g,2025-10-01,0.919705,under,false alarm
+6,against the best-model forecast,Processed Cheese 200 g,2025-02-01,1.060638,over,false alarm
+6,against the best-model forecast,Processed Cheese 50 g,2025-03-01,0.925119,under,false alarm
+6,against the best-model forecast,Processed Cheese 50 g,2025-04-01,1.091236,over,false alarm
+6,against the best-model forecast,Processed Cheese 50 g,2025-07-01,1.078434,over,false alarm
+6,against the best-model forecast,Processed Cheese 50 g,2025-09-01,0.924885,under,false alarm
+6,against the best-model forecast,Processed Cheese 50 g,2025-11-01,0.927105,under,false alarm
+6,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-01-01,0.881556,under,S2
+6,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-02-01,0.854921,under,S2
+6,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-03-01,0.853295,under,false alarm
+6,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-05-01,1.093958,over,false alarm
+6,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-07-01,0.875675,under,false alarm
+6,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-11-01,0.916829,under,false alarm
+6,against the best-model forecast,Real Wood Apple Ice Cream 500 ml,2025-02-01,1.060301,over,false alarm
+6,against the best-model forecast,Real Wood Apple Ice Cream 500 ml,2025-03-01,0.909517,under,false alarm
+6,against the best-model forecast,Real Wood Apple Ice Cream 500 ml,2025-04-01,0.923329,under,false alarm
+6,against the best-model forecast,Real Wood Apple Ice Cream 500 ml,2025-09-01,0.924534,under,false alarm
+6,against the best-model forecast,Set Yoghurt Flavoured 80 g,2025-03-01,1.066796,over,false alarm
+6,against the best-model forecast,Set Yoghurt Flavoured 80 g,2025-08-01,1.072645,over,false alarm
+6,against the best-model forecast,Set Yoghurt Flavoured 80 g,2025-11-01,1.067039,over,false alarm
+6,against the best-model forecast,Set Yoghurt Plain 80 g,2025-05-01,1.060708,over,false alarm
+6,against the best-model forecast,Set Yoghurt Plain 80 g,2025-08-01,1.089395,over,false alarm
+6,against the best-model forecast,Set Yoghurt Plain 80 g,2025-09-01,1.066476,over,false alarm
+6,against the best-model forecast,Set Yoghurt Plain 80 g,2025-11-01,1.079568,over,false alarm
+6,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-02-01,1.083364,over,false alarm
+6,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-03-01,0.524738,under,false alarm
+6,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-04-01,2.610985,over,false alarm
+6,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-05-01,1.080821,over,false alarm
+6,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-06-01,1.127003,over,false alarm
+6,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-07-01,4.323845,over,false alarm
+6,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-08-01,4.622942,over,false alarm
+6,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-10-01,1.388595,over,false alarm
+6,against the best-model forecast,UHT Milk Chocolate 180 ml,2025-01-01,0.930635,under,false alarm
+6,against the best-model forecast,UHT Milk Chocolate 180 ml,2025-10-01,1.095324,over,false alarm
+6,against the best-model forecast,UHT Milk Chocolate 180 ml,2025-11-01,0.904947,under,false alarm
+6,against the best-model forecast,UHT Milk Chocolate 180 ml,2025-12-01,1.132602,over,false alarm
+6,against the best-model forecast,UHT Milk Full Cream 450 ml,2025-05-01,0.93797,under,false alarm
+6,against the best-model forecast,UHT Milk Full Cream 450 ml,2025-06-01,1.093966,over,false alarm
+6,against the best-model forecast,UHT Milk Full Cream 450 ml,2025-09-01,1.067885,over,false alarm
+6,against the best-model forecast,UHT Milk Full Cream 450 ml,2025-10-01,1.149903,over,false alarm
+6,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-01-01,1.150189,over,false alarm
+6,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-02-01,1.097462,over,false alarm
+6,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-03-01,0.926044,under,false alarm
+6,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-04-01,1.114743,over,false alarm
+6,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-06-01,1.100197,over,false alarm
+7,against sales,Cheese Spread 170 g,2025-03-01,0.774481,under,S1
+7,against sales,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-11-01,1.25,over,over-production event
+7,against sales,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-11-01,1.249901,over,over-production event
+7,against sales,Real Strawberry Ice Cream 500 ml,2025-01-01,0.839841,under,S2
+7,against sales,Real Strawberry Ice Cream 500 ml,2025-02-01,0.897888,under,S2
+7,against sales,Set Yoghurt Flavoured 80 g,2023-08-01,1.136363,over,over-production event
+7,against sales,Set Yoghurt Flavoured 80 g,2024-11-01,1.149426,over,over-production event
+7,against sales,Set Yoghurt Flavoured 80 g,2025-07-01,1.136364,over,over-production event
+7,against sales,Set Yoghurt Plain 80 g,2023-08-01,1.149425,over,over-production event
+7,against sales,Set Yoghurt Plain 80 g,2024-11-01,1.162791,over,over-production event
+7,against sales,Set Yoghurt Plain 80 g,2025-07-01,1.149425,over,over-production event
+7,against sales,UHT Milk Full Cream 450 ml,2024-10-01,1.190474,over,over-production event
+7,against the HW forecast,Cheese Spread 170 g,2025-01-01,0.90774,under,false alarm
+7,against the HW forecast,Cheese Spread 170 g,2025-03-01,0.776999,under,S1
+7,against the HW forecast,Cheese Spread 170 g,2025-11-01,1.073893,over,false alarm
+7,against the HW forecast,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-10-01,0.921402,under,false alarm
+7,against the HW forecast,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-12-01,1.09868,over,false alarm
+7,against the HW forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-06-01,0.925977,under,false alarm
+7,against the HW forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-12-01,0.805605,under,S3
+7,against the HW forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-05-01,0.887006,under,false alarm
+7,against the HW forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-10-01,1.083825,over,false alarm
+7,against the HW forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-12-01,1.165241,over,false alarm
+7,against the HW forecast,Passion Fruit Ice Cream 500 ml,2025-03-01,1.113634,over,false alarm
+7,against the HW forecast,Passion Fruit Ice Cream 500 ml,2025-05-01,1.098235,over,false alarm
+7,against the HW forecast,Plastic Container (Chocolate) 1 L,2025-02-01,0.922089,under,false alarm
+7,against the HW forecast,Plastic Container (Chocolate) 1 L,2025-03-01,0.908572,under,false alarm
+7,against the HW forecast,Plastic Container (Chocolate) 1 L,2025-09-01,0.918355,under,false alarm
+7,against the HW forecast,Plastic Container (Chocolate) 1 L,2025-11-01,1.084043,over,false alarm
+7,against the HW forecast,Plastic Container (Chocolate) 1 L,2025-12-01,1.097997,over,false alarm
+7,against the HW forecast,Plastic Container (Chocolate) 4 L,2025-01-01,0.926522,under,false alarm
+7,against the HW forecast,Plastic Container (Chocolate) 4 L,2025-05-01,1.174267,over,false alarm
+7,against the HW forecast,Plastic Container (Chocolate) 4 L,2025-09-01,1.077882,over,false alarm
+7,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-01-01,0.844583,under,false alarm
+7,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-02-01,1.078123,over,false alarm
+7,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-05-01,1.090016,over,false alarm
+7,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-09-01,1.142139,over,false alarm
+7,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-11-01,1.088341,over,false alarm
+7,against the HW forecast,Plastic Container (Vanilla/Strawberry) 4 L,2025-04-01,1.089819,over,false alarm
+7,against the HW forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-01-01,0.897158,under,false alarm
+7,against the HW forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-03-01,1.084169,over,false alarm
+7,against the HW forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-07-01,1.070311,over,false alarm
+7,against the HW forecast,Processed Cheese 1 kg,2025-02-01,0.917895,under,false alarm
+7,against the HW forecast,Processed Cheese 1 kg,2025-09-01,1.076303,over,false alarm
+7,against the HW forecast,Processed Cheese 1 kg,2025-10-01,1.075931,over,false alarm
+7,against the HW forecast,Processed Cheese 100 g,2025-09-01,0.926864,under,false alarm
+7,against the HW forecast,Processed Cheese 100 g,2025-10-01,0.919705,under,false alarm
+7,against the HW forecast,Processed Cheese 50 g,2025-03-01,0.925119,under,false alarm
+7,against the HW forecast,Processed Cheese 50 g,2025-04-01,1.091236,over,false alarm
+7,against the HW forecast,Processed Cheese 50 g,2025-07-01,1.078434,over,false alarm
+7,against the HW forecast,Processed Cheese 50 g,2025-09-01,0.924885,under,false alarm
+7,against the HW forecast,Processed Cheese 50 g,2025-11-01,0.927105,under,false alarm
+7,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-01-01,0.881556,under,S2
+7,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-02-01,0.854921,under,S2
+7,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-03-01,0.853295,under,false alarm
+7,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-05-01,1.093958,over,false alarm
+7,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-07-01,0.875675,under,false alarm
+7,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-11-01,0.916829,under,false alarm
+7,against the HW forecast,Real Wood Apple Ice Cream 500 ml,2025-03-01,0.909517,under,false alarm
+7,against the HW forecast,Real Wood Apple Ice Cream 500 ml,2025-04-01,0.923329,under,false alarm
+7,against the HW forecast,Real Wood Apple Ice Cream 500 ml,2025-09-01,0.924534,under,false alarm
+7,against the HW forecast,Set Yoghurt Flavoured 80 g,2025-08-01,1.076464,over,false alarm
+7,against the HW forecast,Set Yoghurt Flavoured 80 g,2025-11-01,1.089461,over,false alarm
+7,against the HW forecast,Set Yoghurt Plain 80 g,2025-08-01,1.093904,over,false alarm
+7,against the HW forecast,Set Yoghurt Plain 80 g,2025-11-01,1.105831,over,false alarm
+7,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-02-01,1.584206,over,false alarm
+7,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-03-01,0.807267,under,false alarm
+7,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-04-01,3.88201,over,false alarm
+7,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-05-01,0.804699,under,false alarm
+7,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-06-01,1.466254,over,false alarm
+7,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-07-01,3.601772,over,false alarm
+7,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-08-01,1.624808,over,false alarm
+7,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-09-01,1.260463,over,false alarm
+7,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-10-01,1.141196,over,false alarm
+7,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-11-01,1.347644,over,false alarm
+7,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-12-01,0.525656,under,false alarm
+7,against the HW forecast,UHT Milk Chocolate 180 ml,2025-04-01,1.072973,over,false alarm
+7,against the HW forecast,UHT Milk Chocolate 180 ml,2025-08-01,0.91434,under,false alarm
+7,against the HW forecast,UHT Milk Chocolate 180 ml,2025-10-01,1.096226,over,false alarm
+7,against the HW forecast,UHT Milk Full Cream 450 ml,2025-06-01,1.093966,over,false alarm
+7,against the HW forecast,UHT Milk Full Cream 450 ml,2025-10-01,1.149903,over,false alarm
+7,against the HW forecast,UHT Milk Vanilla 180 ml,2025-02-01,0.916751,under,false alarm
+7,against the HW forecast,UHT Milk Vanilla 180 ml,2025-03-01,0.839711,under,false alarm
+7,against the HW forecast,UHT Milk Vanilla 180 ml,2025-05-01,0.901613,under,false alarm
+7,against the HW forecast,UHT Milk Vanilla 180 ml,2025-06-01,1.087918,over,false alarm
+7,against the HW forecast,UHT Milk Vanilla 180 ml,2025-11-01,1.070055,over,false alarm
+7,against the best-model forecast,Cheese Spread 170 g,2025-01-01,0.878443,under,false alarm
+7,against the best-model forecast,Cheese Spread 170 g,2025-03-01,0.810438,under,S1
+7,against the best-model forecast,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-10-01,0.921402,under,false alarm
+7,against the best-model forecast,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-12-01,1.09868,over,false alarm
+7,against the best-model forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-06-01,0.925977,under,false alarm
+7,against the best-model forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-12-01,0.805605,under,S3
+7,against the best-model forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-02-01,1.082762,over,false alarm
+7,against the best-model forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-03-01,1.10877,over,false alarm
+7,against the best-model forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-04-01,1.073432,over,false alarm
+7,against the best-model forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-10-01,1.071429,over,false alarm
+7,against the best-model forecast,Passion Fruit Ice Cream 500 ml,2025-03-01,1.113634,over,false alarm
+7,against the best-model forecast,Passion Fruit Ice Cream 500 ml,2025-05-01,1.098235,over,false alarm
+7,against the best-model forecast,Plastic Container (Chocolate) 1 L,2025-02-01,0.922089,under,false alarm
+7,against the best-model forecast,Plastic Container (Chocolate) 1 L,2025-03-01,0.908572,under,false alarm
+7,against the best-model forecast,Plastic Container (Chocolate) 1 L,2025-09-01,0.918355,under,false alarm
+7,against the best-model forecast,Plastic Container (Chocolate) 1 L,2025-11-01,1.084043,over,false alarm
+7,against the best-model forecast,Plastic Container (Chocolate) 1 L,2025-12-01,1.097997,over,false alarm
+7,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-01-01,1.074359,over,false alarm
+7,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-05-01,1.116243,over,false alarm
+7,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-09-01,1.15312,over,false alarm
+7,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-10-01,1.142736,over,false alarm
+7,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-11-01,1.102795,over,false alarm
+7,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-05-01,1.078779,over,false alarm
+7,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-09-01,1.154024,over,false alarm
+7,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-11-01,1.125542,over,false alarm
+7,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 4 L,2025-04-01,1.089819,over,false alarm
+7,against the best-model forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-01-01,0.897158,under,false alarm
+7,against the best-model forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-03-01,1.084169,over,false alarm
+7,against the best-model forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-07-01,1.070311,over,false alarm
+7,against the best-model forecast,Processed Cheese 1 kg,2025-02-01,0.917895,under,false alarm
+7,against the best-model forecast,Processed Cheese 1 kg,2025-09-01,1.076303,over,false alarm
+7,against the best-model forecast,Processed Cheese 1 kg,2025-10-01,1.075931,over,false alarm
+7,against the best-model forecast,Processed Cheese 100 g,2025-09-01,0.926864,under,false alarm
+7,against the best-model forecast,Processed Cheese 100 g,2025-10-01,0.919705,under,false alarm
+7,against the best-model forecast,Processed Cheese 50 g,2025-03-01,0.925119,under,false alarm
+7,against the best-model forecast,Processed Cheese 50 g,2025-04-01,1.091236,over,false alarm
+7,against the best-model forecast,Processed Cheese 50 g,2025-07-01,1.078434,over,false alarm
+7,against the best-model forecast,Processed Cheese 50 g,2025-09-01,0.924885,under,false alarm
+7,against the best-model forecast,Processed Cheese 50 g,2025-11-01,0.927105,under,false alarm
+7,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-01-01,0.881556,under,S2
+7,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-02-01,0.854921,under,S2
+7,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-03-01,0.853295,under,false alarm
+7,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-05-01,1.093958,over,false alarm
+7,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-07-01,0.875675,under,false alarm
+7,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-11-01,0.916829,under,false alarm
+7,against the best-model forecast,Real Wood Apple Ice Cream 500 ml,2025-03-01,0.909517,under,false alarm
+7,against the best-model forecast,Real Wood Apple Ice Cream 500 ml,2025-04-01,0.923329,under,false alarm
+7,against the best-model forecast,Real Wood Apple Ice Cream 500 ml,2025-09-01,0.924534,under,false alarm
+7,against the best-model forecast,Set Yoghurt Flavoured 80 g,2025-08-01,1.072645,over,false alarm
+7,against the best-model forecast,Set Yoghurt Plain 80 g,2025-08-01,1.089395,over,false alarm
+7,against the best-model forecast,Set Yoghurt Plain 80 g,2025-11-01,1.079568,over,false alarm
+7,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-02-01,1.083364,over,false alarm
+7,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-03-01,0.524738,under,false alarm
+7,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-04-01,2.610985,over,false alarm
+7,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-05-01,1.080821,over,false alarm
+7,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-06-01,1.127003,over,false alarm
+7,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-07-01,4.323845,over,false alarm
+7,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-08-01,4.622942,over,false alarm
+7,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-10-01,1.388595,over,false alarm
+7,against the best-model forecast,UHT Milk Chocolate 180 ml,2025-10-01,1.095324,over,false alarm
+7,against the best-model forecast,UHT Milk Chocolate 180 ml,2025-11-01,0.904947,under,false alarm
+7,against the best-model forecast,UHT Milk Chocolate 180 ml,2025-12-01,1.132602,over,false alarm
+7,against the best-model forecast,UHT Milk Full Cream 450 ml,2025-06-01,1.093966,over,false alarm
+7,against the best-model forecast,UHT Milk Full Cream 450 ml,2025-10-01,1.149903,over,false alarm
+7,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-01-01,1.150189,over,false alarm
+7,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-02-01,1.097462,over,false alarm
+7,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-03-01,0.926044,under,false alarm
+7,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-04-01,1.114743,over,false alarm
+7,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-06-01,1.100197,over,false alarm
+8,against sales,Cheese Spread 170 g,2025-03-01,0.774481,under,S1
+8,against sales,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-11-01,1.25,over,over-production event
+8,against sales,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-11-01,1.249901,over,over-production event
+8,against sales,Real Strawberry Ice Cream 500 ml,2025-01-01,0.839841,under,S2
+8,against sales,Real Strawberry Ice Cream 500 ml,2025-02-01,0.897888,under,S2
+8,against sales,Set Yoghurt Flavoured 80 g,2023-08-01,1.136363,over,over-production event
+8,against sales,Set Yoghurt Flavoured 80 g,2024-11-01,1.149426,over,over-production event
+8,against sales,Set Yoghurt Flavoured 80 g,2025-07-01,1.136364,over,over-production event
+8,against sales,Set Yoghurt Plain 80 g,2023-08-01,1.149425,over,over-production event
+8,against sales,Set Yoghurt Plain 80 g,2024-11-01,1.162791,over,over-production event
+8,against sales,Set Yoghurt Plain 80 g,2025-07-01,1.149425,over,over-production event
+8,against sales,UHT Milk Full Cream 450 ml,2024-10-01,1.190474,over,over-production event
+8,against the HW forecast,Cheese Spread 170 g,2025-01-01,0.90774,under,false alarm
+8,against the HW forecast,Cheese Spread 170 g,2025-03-01,0.776999,under,S1
+8,against the HW forecast,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-12-01,1.09868,over,false alarm
+8,against the HW forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-12-01,0.805605,under,S3
+8,against the HW forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-05-01,0.887006,under,false alarm
+8,against the HW forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-10-01,1.083825,over,false alarm
+8,against the HW forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-12-01,1.165241,over,false alarm
+8,against the HW forecast,Passion Fruit Ice Cream 500 ml,2025-03-01,1.113634,over,false alarm
+8,against the HW forecast,Passion Fruit Ice Cream 500 ml,2025-05-01,1.098235,over,false alarm
+8,against the HW forecast,Plastic Container (Chocolate) 1 L,2025-03-01,0.908572,under,false alarm
+8,against the HW forecast,Plastic Container (Chocolate) 1 L,2025-09-01,0.918355,under,false alarm
+8,against the HW forecast,Plastic Container (Chocolate) 1 L,2025-11-01,1.084043,over,false alarm
+8,against the HW forecast,Plastic Container (Chocolate) 1 L,2025-12-01,1.097997,over,false alarm
+8,against the HW forecast,Plastic Container (Chocolate) 4 L,2025-05-01,1.174267,over,false alarm
+8,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-01-01,0.844583,under,false alarm
+8,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-05-01,1.090016,over,false alarm
+8,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-09-01,1.142139,over,false alarm
+8,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-11-01,1.088341,over,false alarm
+8,against the HW forecast,Plastic Container (Vanilla/Strawberry) 4 L,2025-04-01,1.089819,over,false alarm
+8,against the HW forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-01-01,0.897158,under,false alarm
+8,against the HW forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-03-01,1.084169,over,false alarm
+8,against the HW forecast,Processed Cheese 1 kg,2025-02-01,0.917895,under,false alarm
+8,against the HW forecast,Processed Cheese 100 g,2025-10-01,0.919705,under,false alarm
+8,against the HW forecast,Processed Cheese 50 g,2025-04-01,1.091236,over,false alarm
+8,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-01-01,0.881556,under,S2
+8,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-02-01,0.854921,under,S2
+8,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-03-01,0.853295,under,false alarm
+8,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-05-01,1.093958,over,false alarm
+8,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-07-01,0.875675,under,false alarm
+8,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-11-01,0.916829,under,false alarm
+8,against the HW forecast,Real Wood Apple Ice Cream 500 ml,2025-03-01,0.909517,under,false alarm
+8,against the HW forecast,Set Yoghurt Flavoured 80 g,2025-11-01,1.089461,over,false alarm
+8,against the HW forecast,Set Yoghurt Plain 80 g,2025-08-01,1.093904,over,false alarm
+8,against the HW forecast,Set Yoghurt Plain 80 g,2025-11-01,1.105831,over,false alarm
+8,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-02-01,1.584206,over,false alarm
+8,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-03-01,0.807267,under,false alarm
+8,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-04-01,3.88201,over,false alarm
+8,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-05-01,0.804699,under,false alarm
+8,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-06-01,1.466254,over,false alarm
+8,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-07-01,3.601772,over,false alarm
+8,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-08-01,1.624808,over,false alarm
+8,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-09-01,1.260463,over,false alarm
+8,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-10-01,1.141196,over,false alarm
+8,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-11-01,1.347644,over,false alarm
+8,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-12-01,0.525656,under,false alarm
+8,against the HW forecast,UHT Milk Chocolate 180 ml,2025-08-01,0.91434,under,false alarm
+8,against the HW forecast,UHT Milk Chocolate 180 ml,2025-10-01,1.096226,over,false alarm
+8,against the HW forecast,UHT Milk Full Cream 450 ml,2025-06-01,1.093966,over,false alarm
+8,against the HW forecast,UHT Milk Full Cream 450 ml,2025-10-01,1.149903,over,false alarm
+8,against the HW forecast,UHT Milk Vanilla 180 ml,2025-02-01,0.916751,under,false alarm
+8,against the HW forecast,UHT Milk Vanilla 180 ml,2025-03-01,0.839711,under,false alarm
+8,against the HW forecast,UHT Milk Vanilla 180 ml,2025-05-01,0.901613,under,false alarm
+8,against the HW forecast,UHT Milk Vanilla 180 ml,2025-06-01,1.087918,over,false alarm
+8,against the best-model forecast,Cheese Spread 170 g,2025-01-01,0.878443,under,false alarm
+8,against the best-model forecast,Cheese Spread 170 g,2025-03-01,0.810438,under,S1
+8,against the best-model forecast,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-12-01,1.09868,over,false alarm
+8,against the best-model forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-12-01,0.805605,under,S3
+8,against the best-model forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-02-01,1.082762,over,false alarm
+8,against the best-model forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-03-01,1.10877,over,false alarm
+8,against the best-model forecast,Passion Fruit Ice Cream 500 ml,2025-03-01,1.113634,over,false alarm
+8,against the best-model forecast,Passion Fruit Ice Cream 500 ml,2025-05-01,1.098235,over,false alarm
+8,against the best-model forecast,Plastic Container (Chocolate) 1 L,2025-03-01,0.908572,under,false alarm
+8,against the best-model forecast,Plastic Container (Chocolate) 1 L,2025-09-01,0.918355,under,false alarm
+8,against the best-model forecast,Plastic Container (Chocolate) 1 L,2025-11-01,1.084043,over,false alarm
+8,against the best-model forecast,Plastic Container (Chocolate) 1 L,2025-12-01,1.097997,over,false alarm
+8,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-05-01,1.116243,over,false alarm
+8,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-09-01,1.15312,over,false alarm
+8,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-10-01,1.142736,over,false alarm
+8,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-11-01,1.102795,over,false alarm
+8,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-09-01,1.154024,over,false alarm
+8,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-11-01,1.125542,over,false alarm
+8,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 4 L,2025-04-01,1.089819,over,false alarm
+8,against the best-model forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-01-01,0.897158,under,false alarm
+8,against the best-model forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-03-01,1.084169,over,false alarm
+8,against the best-model forecast,Processed Cheese 1 kg,2025-02-01,0.917895,under,false alarm
+8,against the best-model forecast,Processed Cheese 100 g,2025-10-01,0.919705,under,false alarm
+8,against the best-model forecast,Processed Cheese 50 g,2025-04-01,1.091236,over,false alarm
+8,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-01-01,0.881556,under,S2
+8,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-02-01,0.854921,under,S2
+8,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-03-01,0.853295,under,false alarm
+8,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-05-01,1.093958,over,false alarm
+8,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-07-01,0.875675,under,false alarm
+8,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-11-01,0.916829,under,false alarm
+8,against the best-model forecast,Real Wood Apple Ice Cream 500 ml,2025-03-01,0.909517,under,false alarm
+8,against the best-model forecast,Set Yoghurt Plain 80 g,2025-08-01,1.089395,over,false alarm
+8,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-02-01,1.083364,over,false alarm
+8,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-03-01,0.524738,under,false alarm
+8,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-04-01,2.610985,over,false alarm
+8,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-05-01,1.080821,over,false alarm
+8,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-06-01,1.127003,over,false alarm
+8,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-07-01,4.323845,over,false alarm
+8,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-08-01,4.622942,over,false alarm
+8,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-10-01,1.388595,over,false alarm
+8,against the best-model forecast,UHT Milk Chocolate 180 ml,2025-10-01,1.095324,over,false alarm
+8,against the best-model forecast,UHT Milk Chocolate 180 ml,2025-11-01,0.904947,under,false alarm
+8,against the best-model forecast,UHT Milk Chocolate 180 ml,2025-12-01,1.132602,over,false alarm
+8,against the best-model forecast,UHT Milk Full Cream 450 ml,2025-06-01,1.093966,over,false alarm
+8,against the best-model forecast,UHT Milk Full Cream 450 ml,2025-10-01,1.149903,over,false alarm
+8,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-01-01,1.150189,over,false alarm
+8,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-02-01,1.097462,over,false alarm
+8,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-04-01,1.114743,over,false alarm
+8,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-06-01,1.100197,over,false alarm
+9,against sales,Cheese Spread 170 g,2025-03-01,0.774481,under,S1
+9,against sales,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-11-01,1.25,over,over-production event
+9,against sales,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-11-01,1.249901,over,over-production event
+9,against sales,Real Strawberry Ice Cream 500 ml,2025-01-01,0.839841,under,S2
+9,against sales,Real Strawberry Ice Cream 500 ml,2025-02-01,0.897888,under,S2
+9,against sales,Set Yoghurt Flavoured 80 g,2023-08-01,1.136363,over,over-production event
+9,against sales,Set Yoghurt Flavoured 80 g,2024-11-01,1.149426,over,over-production event
+9,against sales,Set Yoghurt Flavoured 80 g,2025-07-01,1.136364,over,over-production event
+9,against sales,Set Yoghurt Plain 80 g,2023-08-01,1.149425,over,over-production event
+9,against sales,Set Yoghurt Plain 80 g,2024-11-01,1.162791,over,over-production event
+9,against sales,Set Yoghurt Plain 80 g,2025-07-01,1.149425,over,over-production event
+9,against sales,UHT Milk Full Cream 450 ml,2024-10-01,1.190474,over,over-production event
+9,against the HW forecast,Cheese Spread 170 g,2025-01-01,0.90774,under,false alarm
+9,against the HW forecast,Cheese Spread 170 g,2025-03-01,0.776999,under,S1
+9,against the HW forecast,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-12-01,1.09868,over,false alarm
+9,against the HW forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-12-01,0.805605,under,S3
+9,against the HW forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-05-01,0.887006,under,false alarm
+9,against the HW forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-12-01,1.165241,over,false alarm
+9,against the HW forecast,Passion Fruit Ice Cream 500 ml,2025-03-01,1.113634,over,false alarm
+9,against the HW forecast,Passion Fruit Ice Cream 500 ml,2025-05-01,1.098235,over,false alarm
+9,against the HW forecast,Plastic Container (Chocolate) 1 L,2025-03-01,0.908572,under,false alarm
+9,against the HW forecast,Plastic Container (Chocolate) 1 L,2025-12-01,1.097997,over,false alarm
+9,against the HW forecast,Plastic Container (Chocolate) 4 L,2025-05-01,1.174267,over,false alarm
+9,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-01-01,0.844583,under,false alarm
+9,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-05-01,1.090016,over,false alarm
+9,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-09-01,1.142139,over,false alarm
+9,against the HW forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-01-01,0.897158,under,false alarm
+9,against the HW forecast,Processed Cheese 50 g,2025-04-01,1.091236,over,false alarm
+9,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-01-01,0.881556,under,S2
+9,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-02-01,0.854921,under,S2
+9,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-03-01,0.853295,under,false alarm
+9,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-05-01,1.093958,over,false alarm
+9,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-07-01,0.875675,under,false alarm
+9,against the HW forecast,Real Wood Apple Ice Cream 500 ml,2025-03-01,0.909517,under,false alarm
+9,against the HW forecast,Set Yoghurt Plain 80 g,2025-08-01,1.093904,over,false alarm
+9,against the HW forecast,Set Yoghurt Plain 80 g,2025-11-01,1.105831,over,false alarm
+9,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-02-01,1.584206,over,false alarm
+9,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-03-01,0.807267,under,false alarm
+9,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-04-01,3.88201,over,false alarm
+9,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-05-01,0.804699,under,false alarm
+9,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-06-01,1.466254,over,false alarm
+9,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-07-01,3.601772,over,false alarm
+9,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-08-01,1.624808,over,false alarm
+9,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-09-01,1.260463,over,false alarm
+9,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-10-01,1.141196,over,false alarm
+9,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-11-01,1.347644,over,false alarm
+9,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-12-01,0.525656,under,false alarm
+9,against the HW forecast,UHT Milk Chocolate 180 ml,2025-10-01,1.096226,over,false alarm
+9,against the HW forecast,UHT Milk Full Cream 450 ml,2025-06-01,1.093966,over,false alarm
+9,against the HW forecast,UHT Milk Full Cream 450 ml,2025-10-01,1.149903,over,false alarm
+9,against the HW forecast,UHT Milk Vanilla 180 ml,2025-03-01,0.839711,under,false alarm
+9,against the HW forecast,UHT Milk Vanilla 180 ml,2025-05-01,0.901613,under,false alarm
+9,against the best-model forecast,Cheese Spread 170 g,2025-01-01,0.878443,under,false alarm
+9,against the best-model forecast,Cheese Spread 170 g,2025-03-01,0.810438,under,S1
+9,against the best-model forecast,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-12-01,1.09868,over,false alarm
+9,against the best-model forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-12-01,0.805605,under,S3
+9,against the best-model forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-03-01,1.10877,over,false alarm
+9,against the best-model forecast,Passion Fruit Ice Cream 500 ml,2025-03-01,1.113634,over,false alarm
+9,against the best-model forecast,Passion Fruit Ice Cream 500 ml,2025-05-01,1.098235,over,false alarm
+9,against the best-model forecast,Plastic Container (Chocolate) 1 L,2025-03-01,0.908572,under,false alarm
+9,against the best-model forecast,Plastic Container (Chocolate) 1 L,2025-12-01,1.097997,over,false alarm
+9,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-05-01,1.116243,over,false alarm
+9,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-09-01,1.15312,over,false alarm
+9,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-10-01,1.142736,over,false alarm
+9,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-11-01,1.102795,over,false alarm
+9,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-09-01,1.154024,over,false alarm
+9,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-11-01,1.125542,over,false alarm
+9,against the best-model forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-01-01,0.897158,under,false alarm
+9,against the best-model forecast,Processed Cheese 50 g,2025-04-01,1.091236,over,false alarm
+9,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-01-01,0.881556,under,S2
+9,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-02-01,0.854921,under,S2
+9,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-03-01,0.853295,under,false alarm
+9,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-05-01,1.093958,over,false alarm
+9,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-07-01,0.875675,under,false alarm
+9,against the best-model forecast,Real Wood Apple Ice Cream 500 ml,2025-03-01,0.909517,under,false alarm
+9,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-03-01,0.524738,under,false alarm
+9,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-04-01,2.610985,over,false alarm
+9,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-06-01,1.127003,over,false alarm
+9,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-07-01,4.323845,over,false alarm
+9,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-08-01,4.622942,over,false alarm
+9,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-10-01,1.388595,over,false alarm
+9,against the best-model forecast,UHT Milk Chocolate 180 ml,2025-10-01,1.095324,over,false alarm
+9,against the best-model forecast,UHT Milk Chocolate 180 ml,2025-11-01,0.904947,under,false alarm
+9,against the best-model forecast,UHT Milk Chocolate 180 ml,2025-12-01,1.132602,over,false alarm
+9,against the best-model forecast,UHT Milk Full Cream 450 ml,2025-06-01,1.093966,over,false alarm
+9,against the best-model forecast,UHT Milk Full Cream 450 ml,2025-10-01,1.149903,over,false alarm
+9,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-01-01,1.150189,over,false alarm
+9,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-02-01,1.097462,over,false alarm
+9,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-04-01,1.114743,over,false alarm
+9,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-06-01,1.100197,over,false alarm
+10,against sales,Cheese Spread 170 g,2025-03-01,0.774481,under,S1
+10,against sales,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-11-01,1.25,over,over-production event
+10,against sales,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-11-01,1.249901,over,over-production event
+10,against sales,Real Strawberry Ice Cream 500 ml,2025-01-01,0.839841,under,S2
+10,against sales,Real Strawberry Ice Cream 500 ml,2025-02-01,0.897888,under,S2
+10,against sales,Set Yoghurt Flavoured 80 g,2023-08-01,1.136363,over,over-production event
+10,against sales,Set Yoghurt Flavoured 80 g,2024-11-01,1.149426,over,over-production event
+10,against sales,Set Yoghurt Flavoured 80 g,2025-07-01,1.136364,over,over-production event
+10,against sales,Set Yoghurt Plain 80 g,2023-08-01,1.149425,over,over-production event
+10,against sales,Set Yoghurt Plain 80 g,2024-11-01,1.162791,over,over-production event
+10,against sales,Set Yoghurt Plain 80 g,2025-07-01,1.149425,over,over-production event
+10,against sales,UHT Milk Full Cream 450 ml,2024-10-01,1.190474,over,over-production event
+10,against the HW forecast,Cheese Spread 170 g,2025-03-01,0.776999,under,S1
+10,against the HW forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-12-01,0.805605,under,S3
+10,against the HW forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-05-01,0.887006,under,false alarm
+10,against the HW forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-12-01,1.165241,over,false alarm
+10,against the HW forecast,Passion Fruit Ice Cream 500 ml,2025-03-01,1.113634,over,false alarm
+10,against the HW forecast,Plastic Container (Chocolate) 4 L,2025-05-01,1.174267,over,false alarm
+10,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-01-01,0.844583,under,false alarm
+10,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-09-01,1.142139,over,false alarm
+10,against the HW forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-01-01,0.897158,under,false alarm
+10,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-01-01,0.881556,under,S2
+10,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-02-01,0.854921,under,S2
+10,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-03-01,0.853295,under,false alarm
+10,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-07-01,0.875675,under,false alarm
+10,against the HW forecast,Set Yoghurt Plain 80 g,2025-11-01,1.105831,over,false alarm
+10,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-02-01,1.584206,over,false alarm
+10,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-03-01,0.807267,under,false alarm
+10,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-04-01,3.88201,over,false alarm
+10,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-05-01,0.804699,under,false alarm
+10,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-06-01,1.466254,over,false alarm
+10,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-07-01,3.601772,over,false alarm
+10,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-08-01,1.624808,over,false alarm
+10,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-09-01,1.260463,over,false alarm
+10,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-10-01,1.141196,over,false alarm
+10,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-11-01,1.347644,over,false alarm
+10,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-12-01,0.525656,under,false alarm
+10,against the HW forecast,UHT Milk Full Cream 450 ml,2025-10-01,1.149903,over,false alarm
+10,against the HW forecast,UHT Milk Vanilla 180 ml,2025-03-01,0.839711,under,false alarm
+10,against the best-model forecast,Cheese Spread 170 g,2025-01-01,0.878443,under,false alarm
+10,against the best-model forecast,Cheese Spread 170 g,2025-03-01,0.810438,under,S1
+10,against the best-model forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-12-01,0.805605,under,S3
+10,against the best-model forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-03-01,1.10877,over,false alarm
+10,against the best-model forecast,Passion Fruit Ice Cream 500 ml,2025-03-01,1.113634,over,false alarm
+10,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-05-01,1.116243,over,false alarm
+10,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-09-01,1.15312,over,false alarm
+10,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-10-01,1.142736,over,false alarm
+10,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-11-01,1.102795,over,false alarm
+10,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-09-01,1.154024,over,false alarm
+10,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-11-01,1.125542,over,false alarm
+10,against the best-model forecast,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-01-01,0.897158,under,false alarm
+10,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-01-01,0.881556,under,S2
+10,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-02-01,0.854921,under,S2
+10,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-03-01,0.853295,under,false alarm
+10,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-07-01,0.875675,under,false alarm
+10,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-03-01,0.524738,under,false alarm
+10,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-04-01,2.610985,over,false alarm
+10,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-06-01,1.127003,over,false alarm
+10,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-07-01,4.323845,over,false alarm
+10,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-08-01,4.622942,over,false alarm
+10,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-10-01,1.388595,over,false alarm
+10,against the best-model forecast,UHT Milk Chocolate 180 ml,2025-12-01,1.132602,over,false alarm
+10,against the best-model forecast,UHT Milk Full Cream 450 ml,2025-10-01,1.149903,over,false alarm
+10,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-01-01,1.150189,over,false alarm
+10,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-04-01,1.114743,over,false alarm
+10,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-06-01,1.100197,over,false alarm
+11,against sales,Cheese Spread 170 g,2025-03-01,0.774481,under,S1
+11,against sales,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-11-01,1.25,over,over-production event
+11,against sales,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-11-01,1.249901,over,over-production event
+11,against sales,Real Strawberry Ice Cream 500 ml,2025-01-01,0.839841,under,S2
+11,against sales,Set Yoghurt Flavoured 80 g,2023-08-01,1.136363,over,over-production event
+11,against sales,Set Yoghurt Flavoured 80 g,2024-11-01,1.149426,over,over-production event
+11,against sales,Set Yoghurt Flavoured 80 g,2025-07-01,1.136364,over,over-production event
+11,against sales,Set Yoghurt Plain 80 g,2023-08-01,1.149425,over,over-production event
+11,against sales,Set Yoghurt Plain 80 g,2024-11-01,1.162791,over,over-production event
+11,against sales,Set Yoghurt Plain 80 g,2025-07-01,1.149425,over,over-production event
+11,against sales,UHT Milk Full Cream 450 ml,2024-10-01,1.190474,over,over-production event
+11,against the HW forecast,Cheese Spread 170 g,2025-03-01,0.776999,under,S1
+11,against the HW forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-12-01,0.805605,under,S3
+11,against the HW forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-05-01,0.887006,under,false alarm
+11,against the HW forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-12-01,1.165241,over,false alarm
+11,against the HW forecast,Passion Fruit Ice Cream 500 ml,2025-03-01,1.113634,over,false alarm
+11,against the HW forecast,Plastic Container (Chocolate) 4 L,2025-05-01,1.174267,over,false alarm
+11,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-01-01,0.844583,under,false alarm
+11,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-09-01,1.142139,over,false alarm
+11,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-01-01,0.881556,under,S2
+11,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-02-01,0.854921,under,S2
+11,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-03-01,0.853295,under,false alarm
+11,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-07-01,0.875675,under,false alarm
+11,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-02-01,1.584206,over,false alarm
+11,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-03-01,0.807267,under,false alarm
+11,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-04-01,3.88201,over,false alarm
+11,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-05-01,0.804699,under,false alarm
+11,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-06-01,1.466254,over,false alarm
+11,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-07-01,3.601772,over,false alarm
+11,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-08-01,1.624808,over,false alarm
+11,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-09-01,1.260463,over,false alarm
+11,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-10-01,1.141196,over,false alarm
+11,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-11-01,1.347644,over,false alarm
+11,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-12-01,0.525656,under,false alarm
+11,against the HW forecast,UHT Milk Full Cream 450 ml,2025-10-01,1.149903,over,false alarm
+11,against the HW forecast,UHT Milk Vanilla 180 ml,2025-03-01,0.839711,under,false alarm
+11,against the best-model forecast,Cheese Spread 170 g,2025-01-01,0.878443,under,false alarm
+11,against the best-model forecast,Cheese Spread 170 g,2025-03-01,0.810438,under,S1
+11,against the best-model forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-12-01,0.805605,under,S3
+11,against the best-model forecast,Passion Fruit Ice Cream 500 ml,2025-03-01,1.113634,over,false alarm
+11,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-05-01,1.116243,over,false alarm
+11,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-09-01,1.15312,over,false alarm
+11,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-10-01,1.142736,over,false alarm
+11,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-09-01,1.154024,over,false alarm
+11,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-11-01,1.125542,over,false alarm
+11,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-01-01,0.881556,under,S2
+11,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-02-01,0.854921,under,S2
+11,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-03-01,0.853295,under,false alarm
+11,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-07-01,0.875675,under,false alarm
+11,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-03-01,0.524738,under,false alarm
+11,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-04-01,2.610985,over,false alarm
+11,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-06-01,1.127003,over,false alarm
+11,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-07-01,4.323845,over,false alarm
+11,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-08-01,4.622942,over,false alarm
+11,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-10-01,1.388595,over,false alarm
+11,against the best-model forecast,UHT Milk Chocolate 180 ml,2025-12-01,1.132602,over,false alarm
+11,against the best-model forecast,UHT Milk Full Cream 450 ml,2025-10-01,1.149903,over,false alarm
+11,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-01-01,1.150189,over,false alarm
+11,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-04-01,1.114743,over,false alarm
+12,against sales,Cheese Spread 170 g,2025-03-01,0.774481,under,S1
+12,against sales,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-11-01,1.25,over,over-production event
+12,against sales,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-11-01,1.249901,over,over-production event
+12,against sales,Real Strawberry Ice Cream 500 ml,2025-01-01,0.839841,under,S2
+12,against sales,Set Yoghurt Flavoured 80 g,2023-08-01,1.136363,over,over-production event
+12,against sales,Set Yoghurt Flavoured 80 g,2024-11-01,1.149426,over,over-production event
+12,against sales,Set Yoghurt Flavoured 80 g,2025-07-01,1.136364,over,over-production event
+12,against sales,Set Yoghurt Plain 80 g,2023-08-01,1.149425,over,over-production event
+12,against sales,Set Yoghurt Plain 80 g,2024-11-01,1.162791,over,over-production event
+12,against sales,Set Yoghurt Plain 80 g,2025-07-01,1.149425,over,over-production event
+12,against sales,UHT Milk Full Cream 450 ml,2024-10-01,1.190474,over,over-production event
+12,against the HW forecast,Cheese Spread 170 g,2025-03-01,0.776999,under,S1
+12,against the HW forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-12-01,0.805605,under,S3
+12,against the HW forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-12-01,1.165241,over,false alarm
+12,against the HW forecast,Plastic Container (Chocolate) 4 L,2025-05-01,1.174267,over,false alarm
+12,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-01-01,0.844583,under,false alarm
+12,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-09-01,1.142139,over,false alarm
+12,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-02-01,0.854921,under,S2
+12,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-03-01,0.853295,under,false alarm
+12,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-07-01,0.875675,under,false alarm
+12,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-02-01,1.584206,over,false alarm
+12,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-03-01,0.807267,under,false alarm
+12,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-04-01,3.88201,over,false alarm
+12,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-05-01,0.804699,under,false alarm
+12,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-06-01,1.466254,over,false alarm
+12,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-07-01,3.601772,over,false alarm
+12,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-08-01,1.624808,over,false alarm
+12,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-09-01,1.260463,over,false alarm
+12,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-10-01,1.141196,over,false alarm
+12,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-11-01,1.347644,over,false alarm
+12,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-12-01,0.525656,under,false alarm
+12,against the HW forecast,UHT Milk Full Cream 450 ml,2025-10-01,1.149903,over,false alarm
+12,against the HW forecast,UHT Milk Vanilla 180 ml,2025-03-01,0.839711,under,false alarm
+12,against the best-model forecast,Cheese Spread 170 g,2025-01-01,0.878443,under,false alarm
+12,against the best-model forecast,Cheese Spread 170 g,2025-03-01,0.810438,under,S1
+12,against the best-model forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-12-01,0.805605,under,S3
+12,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-09-01,1.15312,over,false alarm
+12,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-10-01,1.142736,over,false alarm
+12,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-09-01,1.154024,over,false alarm
+12,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-11-01,1.125542,over,false alarm
+12,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-02-01,0.854921,under,S2
+12,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-03-01,0.853295,under,false alarm
+12,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-07-01,0.875675,under,false alarm
+12,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-03-01,0.524738,under,false alarm
+12,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-04-01,2.610985,over,false alarm
+12,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-06-01,1.127003,over,false alarm
+12,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-07-01,4.323845,over,false alarm
+12,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-08-01,4.622942,over,false alarm
+12,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-10-01,1.388595,over,false alarm
+12,against the best-model forecast,UHT Milk Chocolate 180 ml,2025-12-01,1.132602,over,false alarm
+12,against the best-model forecast,UHT Milk Full Cream 450 ml,2025-10-01,1.149903,over,false alarm
+12,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-01-01,1.150189,over,false alarm
+13,against sales,Cheese Spread 170 g,2025-03-01,0.774481,under,S1
+13,against sales,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-11-01,1.25,over,over-production event
+13,against sales,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-11-01,1.249901,over,over-production event
+13,against sales,Real Strawberry Ice Cream 500 ml,2025-01-01,0.839841,under,S2
+13,against sales,Set Yoghurt Flavoured 80 g,2023-08-01,1.136363,over,over-production event
+13,against sales,Set Yoghurt Flavoured 80 g,2024-11-01,1.149426,over,over-production event
+13,against sales,Set Yoghurt Flavoured 80 g,2025-07-01,1.136364,over,over-production event
+13,against sales,Set Yoghurt Plain 80 g,2023-08-01,1.149425,over,over-production event
+13,against sales,Set Yoghurt Plain 80 g,2024-11-01,1.162791,over,over-production event
+13,against sales,Set Yoghurt Plain 80 g,2025-07-01,1.149425,over,over-production event
+13,against sales,UHT Milk Full Cream 450 ml,2024-10-01,1.190474,over,over-production event
+13,against the HW forecast,Cheese Spread 170 g,2025-03-01,0.776999,under,S1
+13,against the HW forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-12-01,0.805605,under,S3
+13,against the HW forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-12-01,1.165241,over,false alarm
+13,against the HW forecast,Plastic Container (Chocolate) 4 L,2025-05-01,1.174267,over,false alarm
+13,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-01-01,0.844583,under,false alarm
+13,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-09-01,1.142139,over,false alarm
+13,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-02-01,0.854921,under,S2
+13,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-03-01,0.853295,under,false alarm
+13,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-02-01,1.584206,over,false alarm
+13,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-03-01,0.807267,under,false alarm
+13,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-04-01,3.88201,over,false alarm
+13,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-05-01,0.804699,under,false alarm
+13,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-06-01,1.466254,over,false alarm
+13,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-07-01,3.601772,over,false alarm
+13,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-08-01,1.624808,over,false alarm
+13,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-09-01,1.260463,over,false alarm
+13,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-10-01,1.141196,over,false alarm
+13,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-11-01,1.347644,over,false alarm
+13,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-12-01,0.525656,under,false alarm
+13,against the HW forecast,UHT Milk Full Cream 450 ml,2025-10-01,1.149903,over,false alarm
+13,against the HW forecast,UHT Milk Vanilla 180 ml,2025-03-01,0.839711,under,false alarm
+13,against the best-model forecast,Cheese Spread 170 g,2025-03-01,0.810438,under,S1
+13,against the best-model forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-12-01,0.805605,under,S3
+13,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-09-01,1.15312,over,false alarm
+13,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-10-01,1.142736,over,false alarm
+13,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-09-01,1.154024,over,false alarm
+13,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-02-01,0.854921,under,S2
+13,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-03-01,0.853295,under,false alarm
+13,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-03-01,0.524738,under,false alarm
+13,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-04-01,2.610985,over,false alarm
+13,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-07-01,4.323845,over,false alarm
+13,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-08-01,4.622942,over,false alarm
+13,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-10-01,1.388595,over,false alarm
+13,against the best-model forecast,UHT Milk Chocolate 180 ml,2025-12-01,1.132602,over,false alarm
+13,against the best-model forecast,UHT Milk Full Cream 450 ml,2025-10-01,1.149903,over,false alarm
+13,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-01-01,1.150189,over,false alarm
+14,against sales,Cheese Spread 170 g,2025-03-01,0.774481,under,S1
+14,against sales,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-11-01,1.25,over,over-production event
+14,against sales,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-11-01,1.249901,over,over-production event
+14,against sales,Real Strawberry Ice Cream 500 ml,2025-01-01,0.839841,under,S2
+14,against sales,Set Yoghurt Flavoured 80 g,2024-11-01,1.149426,over,over-production event
+14,against sales,Set Yoghurt Plain 80 g,2023-08-01,1.149425,over,over-production event
+14,against sales,Set Yoghurt Plain 80 g,2024-11-01,1.162791,over,over-production event
+14,against sales,Set Yoghurt Plain 80 g,2025-07-01,1.149425,over,over-production event
+14,against sales,UHT Milk Full Cream 450 ml,2024-10-01,1.190474,over,over-production event
+14,against the HW forecast,Cheese Spread 170 g,2025-03-01,0.776999,under,S1
+14,against the HW forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-12-01,0.805605,under,S3
+14,against the HW forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-12-01,1.165241,over,false alarm
+14,against the HW forecast,Plastic Container (Chocolate) 4 L,2025-05-01,1.174267,over,false alarm
+14,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-01-01,0.844583,under,false alarm
+14,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-09-01,1.142139,over,false alarm
+14,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-02-01,0.854921,under,S2
+14,against the HW forecast,Real Strawberry Ice Cream 500 ml,2025-03-01,0.853295,under,false alarm
+14,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-02-01,1.584206,over,false alarm
+14,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-03-01,0.807267,under,false alarm
+14,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-04-01,3.88201,over,false alarm
+14,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-05-01,0.804699,under,false alarm
+14,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-06-01,1.466254,over,false alarm
+14,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-07-01,3.601772,over,false alarm
+14,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-08-01,1.624808,over,false alarm
+14,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-09-01,1.260463,over,false alarm
+14,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-10-01,1.141196,over,false alarm
+14,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-11-01,1.347644,over,false alarm
+14,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-12-01,0.525656,under,false alarm
+14,against the HW forecast,UHT Milk Full Cream 450 ml,2025-10-01,1.149903,over,false alarm
+14,against the HW forecast,UHT Milk Vanilla 180 ml,2025-03-01,0.839711,under,false alarm
+14,against the best-model forecast,Cheese Spread 170 g,2025-03-01,0.810438,under,S1
+14,against the best-model forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-12-01,0.805605,under,S3
+14,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-09-01,1.15312,over,false alarm
+14,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-10-01,1.142736,over,false alarm
+14,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-09-01,1.154024,over,false alarm
+14,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-02-01,0.854921,under,S2
+14,against the best-model forecast,Real Strawberry Ice Cream 500 ml,2025-03-01,0.853295,under,false alarm
+14,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-03-01,0.524738,under,false alarm
+14,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-04-01,2.610985,over,false alarm
+14,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-07-01,4.323845,over,false alarm
+14,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-08-01,4.622942,over,false alarm
+14,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-10-01,1.388595,over,false alarm
+14,against the best-model forecast,UHT Milk Full Cream 450 ml,2025-10-01,1.149903,over,false alarm
+14,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-01-01,1.150189,over,false alarm
+15,against sales,Cheese Spread 170 g,2025-03-01,0.774481,under,S1
+15,against sales,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-11-01,1.25,over,over-production event
+15,against sales,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-11-01,1.249901,over,over-production event
+15,against sales,Real Strawberry Ice Cream 500 ml,2025-01-01,0.839841,under,S2
+15,against sales,Set Yoghurt Plain 80 g,2024-11-01,1.162791,over,over-production event
+15,against sales,UHT Milk Full Cream 450 ml,2024-10-01,1.190474,over,over-production event
+15,against the HW forecast,Cheese Spread 170 g,2025-03-01,0.776999,under,S1
+15,against the HW forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-12-01,0.805605,under,S3
+15,against the HW forecast,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-12-01,1.165241,over,false alarm
+15,against the HW forecast,Plastic Container (Chocolate) 4 L,2025-05-01,1.174267,over,false alarm
+15,against the HW forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-01-01,0.844583,under,false alarm
+15,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-02-01,1.584206,over,false alarm
+15,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-03-01,0.807267,under,false alarm
+15,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-04-01,3.88201,over,false alarm
+15,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-05-01,0.804699,under,false alarm
+15,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-06-01,1.466254,over,false alarm
+15,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-07-01,3.601772,over,false alarm
+15,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-08-01,1.624808,over,false alarm
+15,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-09-01,1.260463,over,false alarm
+15,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-11-01,1.347644,over,false alarm
+15,against the HW forecast,Sterilised Milk Flavoured 250 ml,2025-12-01,0.525656,under,false alarm
+15,against the HW forecast,UHT Milk Vanilla 180 ml,2025-03-01,0.839711,under,false alarm
+15,against the best-model forecast,Cheese Spread 170 g,2025-03-01,0.810438,under,S1
+15,against the best-model forecast,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-12-01,0.805605,under,S3
+15,against the best-model forecast,Plastic Container (Chocolate) 4 L,2025-09-01,1.15312,over,false alarm
+15,against the best-model forecast,Plastic Container (Vanilla/Strawberry) 1 L,2025-09-01,1.154024,over,false alarm
+15,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-03-01,0.524738,under,false alarm
+15,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-04-01,2.610985,over,false alarm
+15,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-07-01,4.323845,over,false alarm
+15,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-08-01,4.622942,over,false alarm
+15,against the best-model forecast,Sterilised Milk Flavoured 250 ml,2025-10-01,1.388595,over,false alarm
+15,against the best-model forecast,UHT Milk Vanilla 180 ml,2025-01-01,1.150189,over,false alarm
