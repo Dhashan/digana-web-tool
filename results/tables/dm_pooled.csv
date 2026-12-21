@@ -1,0 +1,81 @@
+family,scope,horizon,loss,products,model_a,model_b,n,mean_differential,dm_statistic,p_value,months_a_better,variance_fallback,p_holm,significant_5pct,better
+main,all 24 products,1,absolute,24,HW-selected,seasonal naive,12,-0.226464,-5.601774,0.00016,12,False,0.000959,True,HW-selected
+main,all 24 products,1,absolute,24,SARIMA,seasonal naive,12,-0.110078,-1.815476,0.096781,9,False,0.290343,False,
+main,all 24 products,1,absolute,24,Prophet,seasonal naive,12,-0.162113,-3.54916,0.004559,10,False,0.022794,True,Prophet
+main,all 24 products,1,absolute,24,HW-selected,SARIMA,12,-0.116386,-3.490546,0.005054,9,False,0.022794,True,HW-selected
+main,all 24 products,1,absolute,24,HW-selected,Prophet,12,-0.064351,-1.308778,0.217292,7,False,0.434585,False,
+main,all 24 products,1,absolute,24,SARIMA,Prophet,12,0.052035,0.733163,0.478793,4,False,0.478793,False,
+main,without Sterilised Milk,1,absolute,23,HW-selected,seasonal naive,12,-0.245542,-5.112609,0.000337,10,False,0.002024,True,HW-selected
+main,without Sterilised Milk,1,absolute,23,SARIMA,seasonal naive,12,-0.134968,-2.123633,0.057208,9,False,0.171625,False,
+main,without Sterilised Milk,1,absolute,23,Prophet,seasonal naive,12,-0.177679,-3.898301,0.002484,10,False,0.012419,True,Prophet
+main,without Sterilised Milk,1,absolute,23,HW-selected,SARIMA,12,-0.110574,-3.4735,0.005208,9,False,0.020831,True,HW-selected
+main,without Sterilised Milk,1,absolute,23,HW-selected,Prophet,12,-0.067863,-1.369575,0.198129,7,False,0.396259,False,
+main,without Sterilised Milk,1,absolute,23,SARIMA,Prophet,12,0.042712,0.64036,0.53505,4,False,0.53505,False,
+main,all 24 products,1,squared,24,HW-selected,seasonal naive,12,-0.471215,-4.2919,0.001273,12,False,0.007639,True,HW-selected
+main,all 24 products,1,squared,24,SARIMA,seasonal naive,12,-0.18973,-1.284162,0.225473,7,False,0.676419,False,
+main,all 24 products,1,squared,24,Prophet,seasonal naive,12,-0.410966,-3.932068,0.002344,11,False,0.011719,True,Prophet
+main,all 24 products,1,squared,24,HW-selected,SARIMA,12,-0.281485,-1.756744,0.106724,9,False,0.426895,False,
+main,all 24 products,1,squared,24,HW-selected,Prophet,12,-0.060249,-0.631105,0.540864,5,False,0.676419,False,
+main,all 24 products,1,squared,24,SARIMA,Prophet,12,0.221236,1.160333,0.270477,4,False,0.676419,False,
+main,without Sterilised Milk,1,squared,23,HW-selected,seasonal naive,12,-0.497807,-3.905531,0.002453,11,False,0.014719,True,HW-selected
+main,without Sterilised Milk,1,squared,23,SARIMA,seasonal naive,12,-0.218063,-1.421271,0.182963,7,False,0.548888,False,
+main,without Sterilised Milk,1,squared,23,Prophet,seasonal naive,12,-0.420099,-3.832695,0.002781,10,False,0.014719,True,Prophet
+main,without Sterilised Milk,1,squared,23,HW-selected,SARIMA,12,-0.279743,-1.752024,0.107561,9,False,0.430246,False,
+main,without Sterilised Milk,1,squared,23,HW-selected,Prophet,12,-0.077708,-0.788291,0.447182,5,False,0.625289,False,
+main,without Sterilised Milk,1,squared,23,SARIMA,Prophet,12,0.202036,1.05821,0.312645,4,False,0.625289,False,
+main,all 24 products,3,absolute,24,HW-selected,seasonal naive,10,-0.222728,-4.912102,0.000834,10,False,0.004168,True,HW-selected
+main,all 24 products,3,absolute,24,SARIMA,seasonal naive,10,-0.09801,-1.725115,0.118591,8,False,0.355772,False,
+main,all 24 products,3,absolute,24,Prophet,seasonal naive,10,-0.183604,-6.552545,0.000105,9,False,0.000629,True,Prophet
+main,all 24 products,3,absolute,24,HW-selected,SARIMA,10,-0.124718,-2.987543,0.015262,9,True,0.061047,False,
+main,all 24 products,3,absolute,24,HW-selected,Prophet,10,-0.039124,-0.657892,0.527075,3,False,0.527075,False,
+main,all 24 products,3,absolute,24,SARIMA,Prophet,10,0.085594,1.559579,0.15329,2,False,0.355772,False,
+main,without Sterilised Milk,3,absolute,23,HW-selected,seasonal naive,10,-0.243274,-4.31708,0.001941,8,False,0.007766,True,HW-selected
+main,without Sterilised Milk,3,absolute,23,SARIMA,seasonal naive,10,-0.115712,-1.607063,0.142503,8,False,0.427508,False,
+main,without Sterilised Milk,3,absolute,23,Prophet,seasonal naive,10,-0.198045,-9.315843,6e-06,9,False,3.9e-05,True,Prophet
+main,without Sterilised Milk,3,absolute,23,HW-selected,SARIMA,10,-0.127562,-7.191798,5.1e-05,9,False,0.000256,True,HW-selected
+main,without Sterilised Milk,3,absolute,23,HW-selected,Prophet,10,-0.045229,-0.771238,0.460334,3,False,0.460334,False,
+main,without Sterilised Milk,3,absolute,23,SARIMA,Prophet,10,0.082333,1.389374,0.198129,2,False,0.427508,False,
+main,all 24 products,3,squared,24,HW-selected,seasonal naive,10,-0.498662,-2.327305,0.044945,9,False,0.134835,False,
+main,all 24 products,3,squared,24,SARIMA,seasonal naive,10,-0.263591,-2.247191,0.051238,8,False,0.134835,False,
+main,all 24 products,3,squared,24,Prophet,seasonal naive,10,-0.467877,-3.707382,0.004865,9,False,0.023436,True,Prophet
+main,all 24 products,3,squared,24,HW-selected,SARIMA,10,-0.235071,-3.731415,0.004687,8,False,0.023436,True,HW-selected
+main,all 24 products,3,squared,24,HW-selected,Prophet,10,-0.030785,-0.236048,0.81868,3,False,0.81868,False,
+main,all 24 products,3,squared,24,SARIMA,Prophet,10,0.204286,5.320585,0.000481,3,False,0.002884,True,Prophet
+main,without Sterilised Milk,3,squared,23,HW-selected,seasonal naive,10,-0.530991,-2.241174,0.051744,8,False,0.25872,False,
+main,without Sterilised Milk,3,squared,23,SARIMA,seasonal naive,10,-0.276125,-1.824982,0.101299,8,False,0.405198,False,
+main,without Sterilised Milk,3,squared,23,Prophet,seasonal naive,10,-0.480206,-3.370865,0.008246,9,False,0.049474,True,Prophet
+main,without Sterilised Milk,3,squared,23,HW-selected,SARIMA,10,-0.254866,-1.72062,0.119429,8,True,0.405198,False,
+main,without Sterilised Milk,3,squared,23,HW-selected,Prophet,10,-0.050786,-0.403409,0.696063,3,False,0.750907,False,
+main,without Sterilised Milk,3,squared,23,SARIMA,Prophet,10,0.20408,0.932425,0.375454,3,True,0.750907,False,
+secondary (descriptive),all 24 products,1,absolute,24,HW-additive,seasonal naive,12,-0.239579,-5.470229,0.000195,11,False,,,
+secondary (descriptive),all 24 products,1,absolute,24,HW-additive,HW-selected,12,-0.013115,-0.886222,0.39446,8,False,,,
+secondary (descriptive),all 24 products,1,absolute,24,HW-additive,SARIMA,12,-0.129501,-4.079029,0.001823,10,False,,,
+secondary (descriptive),all 24 products,1,absolute,24,HW-additive,Prophet,12,-0.077466,-1.516487,0.157595,5,False,,,
+secondary (descriptive),all 24 products,1,absolute,24,HW-multiplicative,seasonal naive,12,-0.218604,-5.188614,0.0003,11,False,,,
+secondary (descriptive),all 24 products,1,absolute,24,HW-multiplicative,HW-selected,12,0.007859,0.852292,0.412224,6,False,,,
+secondary (descriptive),all 24 products,1,absolute,24,HW-multiplicative,SARIMA,12,-0.108527,-2.993359,0.012224,8,False,,,
+secondary (descriptive),all 24 products,1,absolute,24,HW-multiplicative,Prophet,12,-0.056491,-1.187452,0.260059,7,False,,,
+secondary (descriptive),all 24 products,1,absolute,24,Prophet-no-regressor,seasonal naive,12,0.011403,0.118543,0.907775,7,False,,,
+secondary (descriptive),all 24 products,1,absolute,24,Prophet-no-regressor,HW-selected,12,0.237867,2.093622,0.060262,5,False,,,
+secondary (descriptive),all 24 products,1,absolute,24,Prophet-no-regressor,SARIMA,12,0.121481,0.979118,0.348565,7,False,,,
+secondary (descriptive),all 24 products,1,absolute,24,Prophet-no-regressor,Prophet,12,0.173516,1.97248,0.074217,3,False,,,
+secondary (descriptive),8 products with SARIMA-alt,1,absolute,8,SARIMA-alt,seasonal naive,12,0.068535,0.727404,0.482174,3,False,,,
+secondary (descriptive),8 products with SARIMA-alt,1,absolute,8,SARIMA-alt,HW-selected,12,0.125803,1.652644,0.126631,4,False,,,
+secondary (descriptive),8 products with SARIMA-alt,1,absolute,8,SARIMA-alt,SARIMA,12,-0.015788,-0.15033,0.883225,4,False,,,
+secondary (descriptive),8 products with SARIMA-alt,1,absolute,8,SARIMA-alt,Prophet,12,0.048741,0.646496,0.531215,5,False,,,
+secondary (descriptive),all 24 products,3,absolute,24,HW-additive,seasonal naive,10,-0.21431,-4.583055,0.001322,9,False,,,
+secondary (descriptive),all 24 products,3,absolute,24,HW-additive,HW-selected,10,0.008418,0.548538,0.596665,5,False,,,
+secondary (descriptive),all 24 products,3,absolute,24,HW-additive,SARIMA,10,-0.1163,-3.599628,0.005752,9,False,,,
+secondary (descriptive),all 24 products,3,absolute,24,HW-additive,Prophet,10,-0.030706,-0.434216,0.674356,3,False,,,
+secondary (descriptive),all 24 products,3,absolute,24,HW-multiplicative,seasonal naive,10,-0.214611,-4.407669,0.001701,9,False,,,
+secondary (descriptive),all 24 products,3,absolute,24,HW-multiplicative,HW-selected,10,0.008117,1.330546,0.216064,4,False,,,
+secondary (descriptive),all 24 products,3,absolute,24,HW-multiplicative,SARIMA,10,-0.116601,-2.608905,0.028322,9,True,,,
+secondary (descriptive),all 24 products,3,absolute,24,HW-multiplicative,Prophet,10,-0.031007,-0.544187,0.599533,3,False,,,
+secondary (descriptive),all 24 products,3,absolute,24,Prophet-no-regressor,seasonal naive,10,-0.018829,-0.166234,0.871648,5,False,,,
+secondary (descriptive),all 24 products,3,absolute,24,Prophet-no-regressor,HW-selected,10,0.203899,1.338971,0.213414,2,False,,,
+secondary (descriptive),all 24 products,3,absolute,24,Prophet-no-regressor,SARIMA,10,0.079181,0.466206,0.652146,6,False,,,
+secondary (descriptive),all 24 products,3,absolute,24,Prophet-no-regressor,Prophet,10,0.164775,1.644303,0.134525,2,False,,,
+secondary (descriptive),8 products with SARIMA-alt,3,absolute,8,SARIMA-alt,seasonal naive,10,0.179534,1.805443,0.104486,2,False,,,
+secondary (descriptive),8 products with SARIMA-alt,3,absolute,8,SARIMA-alt,HW-selected,10,0.186283,1.109255,0.296079,4,False,,,
+secondary (descriptive),8 products with SARIMA-alt,3,absolute,8,SARIMA-alt,SARIMA,10,0.00404,0.028062,0.978225,4,False,,,
+secondary (descriptive),8 products with SARIMA-alt,3,absolute,8,SARIMA-alt,Prophet,10,0.132076,1.432475,0.185812,5,False,,,

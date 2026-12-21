@@ -1,0 +1,39 @@
+set,horizon,model,average_rank,n_rank_1,median_mase,n_products,n_models,friedman_chi2,friedman_p,iman_davenport_f,iman_davenport_p,q,cd,significantly_different_from
+main,1,HW-selected,1.666667,12,0.591998,24,4,17.95,0.00045,7.638298,0.000176,2.569032,0.957422,SARIMA; seasonal naive
+main,1,Prophet,2.416667,6,0.603183,24,4,17.95,0.00045,7.638298,0.000176,2.569032,0.957422,
+main,1,SARIMA,2.708333,1,0.710636,24,4,17.95,0.00045,7.638298,0.000176,2.569032,0.957422,HW-selected
+main,1,seasonal naive,3.208333,5,0.903676,24,4,17.95,0.00045,7.638298,0.000176,2.569032,0.957422,HW-selected
+main,3,HW-selected,1.791667,9,0.533149,24,4,16.45,0.000917,6.810981,0.000435,2.569032,0.957422,SARIMA; seasonal naive
+main,3,Prophet,2.208333,9,0.595286,24,4,16.45,0.000917,6.810981,0.000435,2.569032,0.957422,seasonal naive
+main,3,SARIMA,2.833333,3,0.657776,24,4,16.45,0.000917,6.810981,0.000435,2.569032,0.957422,HW-selected
+main,3,seasonal naive,3.166667,3,0.914004,24,4,16.45,0.000917,6.810981,0.000435,2.569032,0.957422,HW-selected; Prophet
+"secondary, 7 models",1,HW-additive,2.541667,8,0.558491,24,7,49.810384,0.0,12.163112,0.0,2.94832,1.838601,SARIMA; seasonal naive; Prophet-no-regressor
+"secondary, 7 models",1,HW-selected,2.854167,0,0.591998,24,7,49.810384,0.0,12.163112,0.0,2.94832,1.838601,SARIMA; seasonal naive; Prophet-no-regressor
+"secondary, 7 models",1,HW-multiplicative,2.979167,3,0.591998,24,7,49.810384,0.0,12.163112,0.0,2.94832,1.838601,seasonal naive; Prophet-no-regressor
+"secondary, 7 models",1,Prophet,3.916667,3,0.603183,24,7,49.810384,0.0,12.163112,0.0,2.94832,1.838601,
+"secondary, 7 models",1,SARIMA,4.708333,0,0.710636,24,7,49.810384,0.0,12.163112,0.0,2.94832,1.838601,HW-additive; HW-selected
+"secondary, 7 models",1,seasonal naive,5.291667,4,0.903676,24,7,49.810384,0.0,12.163112,0.0,2.94832,1.838601,HW-additive; HW-selected; HW-multiplicative
+"secondary, 7 models",1,Prophet-no-regressor,5.708333,1,0.821971,24,7,49.810384,0.0,12.163112,0.0,2.94832,1.838601,HW-additive; HW-selected; HW-multiplicative
+"secondary, 7 models",3,HW-selected,2.895833,0,0.533149,24,7,46.955539,0.0,11.128687,0.0,2.94832,1.838601,SARIMA; seasonal naive; Prophet-no-regressor
+"secondary, 7 models",3,HW-additive,3.0,5,0.587212,24,7,46.955539,0.0,11.128687,0.0,2.94832,1.838601,seasonal naive; Prophet-no-regressor
+"secondary, 7 models",3,HW-multiplicative,3.020833,1,0.548157,24,7,46.955539,0.0,11.128687,0.0,2.94832,1.838601,seasonal naive; Prophet-no-regressor
+"secondary, 7 models",3,Prophet,3.291667,6,0.595286,24,7,46.955539,0.0,11.128687,0.0,2.94832,1.838601,seasonal naive; Prophet-no-regressor
+"secondary, 7 models",3,SARIMA,4.75,1,0.657776,24,7,46.955539,0.0,11.128687,0.0,2.94832,1.838601,HW-selected
+"secondary, 7 models",3,seasonal naive,5.25,3,0.914004,24,7,46.955539,0.0,11.128687,0.0,2.94832,1.838601,HW-selected; HW-additive; HW-multiplicative; Prophet
+"secondary, 7 models",3,Prophet-no-regressor,5.791667,1,0.793664,24,7,46.955539,0.0,11.128687,0.0,2.94832,1.838601,HW-selected; HW-additive; HW-multiplicative; Prophet
+"secondary, 8 models on 8 products",1,HW-selected,3.25,0,0.561149,8,8,8.208709,0.314551,1.202331,0.319367,3.030878,3.712053,
+"secondary, 8 models on 8 products",1,HW-multiplicative,3.5625,0,0.56961,8,8,8.208709,0.314551,1.202331,0.319367,3.030878,3.712053,
+"secondary, 8 models on 8 products",1,HW-additive,3.9375,0,0.562296,8,8,8.208709,0.314551,1.202331,0.319367,3.030878,3.712053,
+"secondary, 8 models on 8 products",1,seasonal naive,4.0,3,0.57518,8,8,8.208709,0.314551,1.202331,0.319367,3.030878,3.712053,
+"secondary, 8 models on 8 products",1,Prophet,4.875,1,0.594629,8,8,8.208709,0.314551,1.202331,0.319367,3.030878,3.712053,
+"secondary, 8 models on 8 products",1,SARIMA,5.125,0,0.645067,8,8,8.208709,0.314551,1.202331,0.319367,3.030878,3.712053,
+"secondary, 8 models on 8 products",1,SARIMA-alt,5.5,0,0.691192,8,8,8.208709,0.314551,1.202331,0.319367,3.030878,3.712053,
+"secondary, 8 models on 8 products",1,Prophet-no-regressor,5.75,1,0.72605,8,8,8.208709,0.314551,1.202331,0.319367,3.030878,3.712053,
+"secondary, 8 models on 8 products",3,HW-selected,2.75,0,0.526552,8,8,21.283784,0.003372,4.291553,0.000908,3.030878,3.712053,SARIMA-alt
+"secondary, 8 models on 8 products",3,HW-multiplicative,3.0625,0,0.569038,8,8,21.283784,0.003372,4.291553,0.000908,3.030878,3.712053,
+"secondary, 8 models on 8 products",3,HW-additive,3.6875,0,0.600544,8,8,21.283784,0.003372,4.291553,0.000908,3.030878,3.712053,
+"secondary, 8 models on 8 products",3,seasonal naive,3.875,2,0.531397,8,8,21.283784,0.003372,4.291553,0.000908,3.030878,3.712053,
+"secondary, 8 models on 8 products",3,Prophet,4.0,2,0.592616,8,8,21.283784,0.003372,4.291553,0.000908,3.030878,3.712053,
+"secondary, 8 models on 8 products",3,SARIMA,5.625,0,0.686359,8,8,21.283784,0.003372,4.291553,0.000908,3.030878,3.712053,
+"secondary, 8 models on 8 products",3,Prophet-no-regressor,6.25,1,0.734336,8,8,21.283784,0.003372,4.291553,0.000908,3.030878,3.712053,
+"secondary, 8 models on 8 products",3,SARIMA-alt,6.75,0,0.754686,8,8,21.283784,0.003372,4.291553,0.000908,3.030878,3.712053,HW-selected

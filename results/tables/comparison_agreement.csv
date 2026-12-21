@@ -1,0 +1,7 @@
+model_a,model_b,rank_difference,cd,nemenyi,dm_p_holm,pooled_dm,wilcoxon_p_holm,wilcoxon,tests_agree,same_direction
+HW-selected,seasonal naive,1.541667,0.957422,HW-selected,0.000959,HW-selected,0.001391,HW-selected,True,True
+SARIMA,seasonal naive,0.5,0.957422,no difference,0.290343,no difference,0.129299,no difference,True,True
+Prophet,seasonal naive,0.791667,0.957422,no difference,0.022794,Prophet,0.021322,Prophet,False,True
+HW-selected,SARIMA,1.041667,0.957422,HW-selected,0.022794,HW-selected,2.4e-05,HW-selected,True,True
+HW-selected,Prophet,0.75,0.957422,no difference,0.434585,no difference,0.031523,HW-selected,False,True
+SARIMA,Prophet,-0.291667,0.957422,no difference,0.478793,no difference,0.264343,no difference,True,True

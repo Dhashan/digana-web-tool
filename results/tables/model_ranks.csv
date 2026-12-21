@@ -1,0 +1,657 @@
+set,horizon,product,model,mase,rank
+main,1,Set Yoghurt Plain 80 g,seasonal naive,1.109362,2.0
+main,1,Set Yoghurt Plain 80 g,HW-selected,1.142058,3.0
+main,1,Set Yoghurt Plain 80 g,SARIMA,1.277371,4.0
+main,1,Set Yoghurt Plain 80 g,Prophet,0.997497,1.0
+main,1,UHT Milk Full Cream 450 ml,seasonal naive,1.087335,4.0
+main,1,UHT Milk Full Cream 450 ml,HW-selected,0.720164,1.0
+main,1,UHT Milk Full Cream 450 ml,SARIMA,0.797408,2.0
+main,1,UHT Milk Full Cream 450 ml,Prophet,0.81647,3.0
+main,1,Sterilised Milk Flavoured 250 ml,seasonal naive,0.887077,1.0
+main,1,Sterilised Milk Flavoured 250 ml,HW-selected,1.099415,3.0
+main,1,Sterilised Milk Flavoured 250 ml,SARIMA,1.349478,4.0
+main,1,Sterilised Milk Flavoured 250 ml,Prophet,1.082992,2.0
+main,1,Processed Cheese 100 g,seasonal naive,0.612615,4.0
+main,1,Processed Cheese 100 g,HW-selected,0.367534,1.0
+main,1,Processed Cheese 100 g,SARIMA,0.460252,2.0
+main,1,Processed Cheese 100 g,Prophet,0.509376,3.0
+main,1,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,seasonal naive,0.936616,4.0
+main,1,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,0.456395,1.0
+main,1,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,SARIMA,0.472573,2.0
+main,1,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Prophet,0.592524,3.0
+main,1,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,0.537745,1.0
+main,1,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,HW-selected,0.684572,2.0
+main,1,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,SARIMA,0.796595,3.0
+main,1,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Prophet,0.921959,4.0
+main,1,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,seasonal naive,1.110881,4.0
+main,1,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,HW-selected,0.666528,2.0
+main,1,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,SARIMA,0.901964,3.0
+main,1,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Prophet,0.653528,1.0
+main,1,Coffee Ice Cream 1 L,seasonal naive,0.682162,4.0
+main,1,Coffee Ice Cream 1 L,HW-selected,0.363062,1.0
+main,1,Coffee Ice Cream 1 L,SARIMA,0.539232,2.0
+main,1,Coffee Ice Cream 1 L,Prophet,0.548294,3.0
+main,1,Fruit & Nut Ice Cream 2 L,seasonal naive,0.499281,3.0
+main,1,Fruit & Nut Ice Cream 2 L,HW-selected,0.43181,1.0
+main,1,Fruit & Nut Ice Cream 2 L,SARIMA,0.465987,2.0
+main,1,Fruit & Nut Ice Cream 2 L,Prophet,0.537894,4.0
+main,1,Passion Fruit Ice Cream 500 ml,seasonal naive,0.98211,4.0
+main,1,Passion Fruit Ice Cream 500 ml,HW-selected,0.587172,1.0
+main,1,Passion Fruit Ice Cream 500 ml,SARIMA,0.71914,2.0
+main,1,Passion Fruit Ice Cream 500 ml,Prophet,0.812913,3.0
+main,1,Plastic Container (Chocolate) 1 L,seasonal naive,0.833122,4.0
+main,1,Plastic Container (Chocolate) 1 L,HW-selected,0.583868,1.0
+main,1,Plastic Container (Chocolate) 1 L,SARIMA,0.757807,3.0
+main,1,Plastic Container (Chocolate) 1 L,Prophet,0.597911,2.0
+main,1,Plastic Container (Chocolate) 4 L,seasonal naive,0.817561,1.0
+main,1,Plastic Container (Chocolate) 4 L,HW-selected,0.884444,3.0
+main,1,Plastic Container (Chocolate) 4 L,SARIMA,0.990233,4.0
+main,1,Plastic Container (Chocolate) 4 L,Prophet,0.848254,2.0
+main,1,Plastic Container (Vanilla/Strawberry) 1 L,seasonal naive,0.433126,1.0
+main,1,Plastic Container (Vanilla/Strawberry) 1 L,HW-selected,0.657532,3.0
+main,1,Plastic Container (Vanilla/Strawberry) 1 L,SARIMA,0.588002,2.0
+main,1,Plastic Container (Vanilla/Strawberry) 1 L,Prophet,0.719086,4.0
+main,1,Plastic Container (Vanilla/Strawberry) 4 L,seasonal naive,0.920274,4.0
+main,1,Plastic Container (Vanilla/Strawberry) 4 L,HW-selected,0.396425,1.0
+main,1,Plastic Container (Vanilla/Strawberry) 4 L,SARIMA,0.495349,2.0
+main,1,Plastic Container (Vanilla/Strawberry) 4 L,Prophet,0.553297,3.0
+main,1,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,seasonal naive,0.924124,4.0
+main,1,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,HW-selected,0.596824,2.0
+main,1,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,SARIMA,0.591883,1.0
+main,1,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Prophet,0.719001,3.0
+main,1,Real Strawberry Ice Cream 500 ml,seasonal naive,0.816508,4.0
+main,1,Real Strawberry Ice Cream 500 ml,HW-selected,0.668309,2.0
+main,1,Real Strawberry Ice Cream 500 ml,SARIMA,0.763246,3.0
+main,1,Real Strawberry Ice Cream 500 ml,Prophet,0.657877,1.0
+main,1,Real Wood Apple Ice Cream 500 ml,seasonal naive,0.634048,4.0
+main,1,Real Wood Apple Ice Cream 500 ml,HW-selected,0.451306,1.0
+main,1,Real Wood Apple Ice Cream 500 ml,SARIMA,0.477528,2.0
+main,1,Real Wood Apple Ice Cream 500 ml,Prophet,0.522337,3.0
+main,1,Cheese Spread 170 g,seasonal naive,0.772003,4.0
+main,1,Cheese Spread 170 g,HW-selected,0.61129,2.0
+main,1,Cheese Spread 170 g,SARIMA,0.759644,3.0
+main,1,Cheese Spread 170 g,Prophet,0.533386,1.0
+main,1,Processed Cheese 1 kg,seasonal naive,1.012584,4.0
+main,1,Processed Cheese 1 kg,HW-selected,0.40049,1.0
+main,1,Processed Cheese 1 kg,SARIMA,0.462769,2.0
+main,1,Processed Cheese 1 kg,Prophet,0.597561,3.0
+main,1,Processed Cheese 200 g,seasonal naive,1.008279,4.0
+main,1,Processed Cheese 200 g,HW-selected,0.47042,1.0
+main,1,Processed Cheese 200 g,SARIMA,0.61728,3.0
+main,1,Processed Cheese 200 g,Prophet,0.539817,2.0
+main,1,Processed Cheese 50 g,seasonal naive,0.926861,4.0
+main,1,Processed Cheese 50 g,HW-selected,0.507328,1.0
+main,1,Processed Cheese 50 g,SARIMA,0.569223,3.0
+main,1,Processed Cheese 50 g,Prophet,0.526405,2.0
+main,1,UHT Milk Chocolate 180 ml,seasonal naive,1.192622,4.0
+main,1,UHT Milk Chocolate 180 ml,HW-selected,0.784636,2.0
+main,1,UHT Milk Chocolate 180 ml,SARIMA,0.820027,3.0
+main,1,UHT Milk Chocolate 180 ml,Prophet,0.758661,1.0
+main,1,UHT Milk Vanilla 180 ml,seasonal naive,0.395971,1.0
+main,1,UHT Milk Vanilla 180 ml,HW-selected,0.464765,2.0
+main,1,UHT Milk Vanilla 180 ml,SARIMA,0.702131,4.0
+main,1,UHT Milk Vanilla 180 ml,Prophet,0.580802,3.0
+main,1,Set Yoghurt Flavoured 80 g,seasonal naive,0.994746,3.0
+main,1,Set Yoghurt Flavoured 80 g,HW-selected,0.695533,2.0
+main,1,Set Yoghurt Flavoured 80 g,SARIMA,1.110026,4.0
+main,1,Set Yoghurt Flavoured 80 g,Prophet,0.608455,1.0
+main,3,Set Yoghurt Plain 80 g,seasonal naive,1.14745,3.0
+main,3,Set Yoghurt Plain 80 g,HW-selected,1.130637,2.0
+main,3,Set Yoghurt Plain 80 g,SARIMA,1.190655,4.0
+main,3,Set Yoghurt Plain 80 g,Prophet,1.081082,1.0
+main,3,UHT Milk Full Cream 450 ml,seasonal naive,1.147332,4.0
+main,3,UHT Milk Full Cream 450 ml,HW-selected,0.85086,2.0
+main,3,UHT Milk Full Cream 450 ml,SARIMA,0.814154,1.0
+main,3,UHT Milk Full Cream 450 ml,Prophet,0.863087,3.0
+main,3,Sterilised Milk Flavoured 250 ml,seasonal naive,1.019454,1.0
+main,3,Sterilised Milk Flavoured 250 ml,HW-selected,1.269276,3.0
+main,3,Sterilised Milk Flavoured 250 ml,SARIMA,1.328595,4.0
+main,3,Sterilised Milk Flavoured 250 ml,Prophet,1.167996,2.0
+main,3,Processed Cheese 100 g,seasonal naive,0.559219,3.0
+main,3,Processed Cheese 100 g,HW-selected,0.420838,1.0
+main,3,Processed Cheese 100 g,SARIMA,0.641128,4.0
+main,3,Processed Cheese 100 g,Prophet,0.517041,2.0
+main,3,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,seasonal naive,1.008521,4.0
+main,3,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,0.372582,1.0
+main,3,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,SARIMA,0.460155,2.0
+main,3,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Prophet,0.487961,3.0
+main,3,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,0.503574,1.0
+main,3,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,HW-selected,0.801818,2.0
+main,3,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,SARIMA,0.961814,3.0
+main,3,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Prophet,1.012053,4.0
+main,3,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,seasonal naive,1.025366,4.0
+main,3,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,HW-selected,0.705226,1.0
+main,3,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,SARIMA,0.872146,3.0
+main,3,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Prophet,0.776883,2.0
+main,3,Coffee Ice Cream 1 L,seasonal naive,0.662238,4.0
+main,3,Coffee Ice Cream 1 L,HW-selected,0.451695,1.0
+main,3,Coffee Ice Cream 1 L,SARIMA,0.45807,2.0
+main,3,Coffee Ice Cream 1 L,Prophet,0.539113,3.0
+main,3,Fruit & Nut Ice Cream 2 L,seasonal naive,0.432902,2.0
+main,3,Fruit & Nut Ice Cream 2 L,HW-selected,0.396836,1.0
+main,3,Fruit & Nut Ice Cream 2 L,SARIMA,0.438402,3.0
+main,3,Fruit & Nut Ice Cream 2 L,Prophet,0.440871,4.0
+main,3,Passion Fruit Ice Cream 500 ml,seasonal naive,1.03801,4.0
+main,3,Passion Fruit Ice Cream 500 ml,HW-selected,0.499052,2.0
+main,3,Passion Fruit Ice Cream 500 ml,SARIMA,0.467255,1.0
+main,3,Passion Fruit Ice Cream 500 ml,Prophet,0.587824,3.0
+main,3,Plastic Container (Chocolate) 1 L,seasonal naive,0.808716,3.0
+main,3,Plastic Container (Chocolate) 1 L,HW-selected,0.615074,2.0
+main,3,Plastic Container (Chocolate) 1 L,SARIMA,0.809566,4.0
+main,3,Plastic Container (Chocolate) 1 L,Prophet,0.595654,1.0
+main,3,Plastic Container (Chocolate) 4 L,seasonal naive,0.828688,2.0
+main,3,Plastic Container (Chocolate) 4 L,HW-selected,0.854927,3.0
+main,3,Plastic Container (Chocolate) 4 L,SARIMA,0.994339,4.0
+main,3,Plastic Container (Chocolate) 4 L,Prophet,0.796017,1.0
+main,3,Plastic Container (Vanilla/Strawberry) 1 L,seasonal naive,0.449314,2.0
+main,3,Plastic Container (Vanilla/Strawberry) 1 L,HW-selected,0.560931,3.0
+main,3,Plastic Container (Vanilla/Strawberry) 1 L,SARIMA,0.731589,4.0
+main,3,Plastic Container (Vanilla/Strawberry) 1 L,Prophet,0.438472,1.0
+main,3,Plastic Container (Vanilla/Strawberry) 4 L,seasonal naive,0.914279,4.0
+main,3,Plastic Container (Vanilla/Strawberry) 4 L,HW-selected,0.380729,1.0
+main,3,Plastic Container (Vanilla/Strawberry) 4 L,SARIMA,0.460585,2.0
+main,3,Plastic Container (Vanilla/Strawberry) 4 L,Prophet,0.594918,3.0
+main,3,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,seasonal naive,0.924002,4.0
+main,3,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,HW-selected,0.496077,1.0
+main,3,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,SARIMA,0.634943,2.0
+main,3,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Prophet,0.654878,3.0
+main,3,Real Strawberry Ice Cream 500 ml,seasonal naive,0.795222,4.0
+main,3,Real Strawberry Ice Cream 500 ml,HW-selected,0.637873,1.0
+main,3,Real Strawberry Ice Cream 500 ml,SARIMA,0.752237,3.0
+main,3,Real Strawberry Ice Cream 500 ml,Prophet,0.674172,2.0
+main,3,Real Wood Apple Ice Cream 500 ml,seasonal naive,0.553791,3.0
+main,3,Real Wood Apple Ice Cream 500 ml,HW-selected,0.486817,2.0
+main,3,Real Wood Apple Ice Cream 500 ml,SARIMA,0.674424,4.0
+main,3,Real Wood Apple Ice Cream 500 ml,Prophet,0.47844,1.0
+main,3,Cheese Spread 170 g,seasonal naive,0.776886,4.0
+main,3,Cheese Spread 170 g,HW-selected,0.499929,3.0
+main,3,Cheese Spread 170 g,SARIMA,0.460512,2.0
+main,3,Cheese Spread 170 g,Prophet,0.369725,1.0
+main,3,Processed Cheese 1 kg,seasonal naive,1.14632,4.0
+main,3,Processed Cheese 1 kg,HW-selected,0.336291,1.0
+main,3,Processed Cheese 1 kg,SARIMA,0.467604,2.0
+main,3,Processed Cheese 1 kg,Prophet,0.503143,3.0
+main,3,Processed Cheese 200 g,seasonal naive,1.019839,4.0
+main,3,Processed Cheese 200 g,HW-selected,0.510163,2.0
+main,3,Processed Cheese 200 g,SARIMA,0.492491,1.0
+main,3,Processed Cheese 200 g,Prophet,0.56593,3.0
+main,3,Processed Cheese 50 g,seasonal naive,0.913729,4.0
+main,3,Processed Cheese 50 g,HW-selected,0.556135,2.0
+main,3,Processed Cheese 50 g,SARIMA,0.60069,3.0
+main,3,Processed Cheese 50 g,Prophet,0.502999,1.0
+main,3,UHT Milk Chocolate 180 ml,seasonal naive,1.250636,4.0
+main,3,UHT Milk Chocolate 180 ml,HW-selected,0.808303,2.0
+main,3,UHT Milk Chocolate 180 ml,SARIMA,1.124916,3.0
+main,3,UHT Milk Chocolate 180 ml,Prophet,0.765016,1.0
+main,3,UHT Milk Vanilla 180 ml,seasonal naive,0.302415,1.0
+main,3,UHT Milk Vanilla 180 ml,HW-selected,0.492174,2.0
+main,3,UHT Milk Vanilla 180 ml,SARIMA,0.597141,3.0
+main,3,UHT Milk Vanilla 180 ml,Prophet,0.730623,4.0
+main,3,Set Yoghurt Flavoured 80 g,seasonal naive,0.968598,3.0
+main,3,Set Yoghurt Flavoured 80 g,HW-selected,0.716792,2.0
+main,3,Set Yoghurt Flavoured 80 g,SARIMA,1.410862,4.0
+main,3,Set Yoghurt Flavoured 80 g,Prophet,0.646118,1.0
+"secondary, 7 models",1,Set Yoghurt Plain 80 g,seasonal naive,1.109362,3.0
+"secondary, 7 models",1,Set Yoghurt Plain 80 g,HW-selected,1.142058,4.5
+"secondary, 7 models",1,Set Yoghurt Plain 80 g,SARIMA,1.277371,7.0
+"secondary, 7 models",1,Set Yoghurt Plain 80 g,Prophet,0.997497,1.0
+"secondary, 7 models",1,Set Yoghurt Plain 80 g,HW-additive,1.142058,4.5
+"secondary, 7 models",1,Set Yoghurt Plain 80 g,HW-multiplicative,1.148494,6.0
+"secondary, 7 models",1,Set Yoghurt Plain 80 g,Prophet-no-regressor,1.064326,2.0
+"secondary, 7 models",1,UHT Milk Full Cream 450 ml,seasonal naive,1.087335,6.0
+"secondary, 7 models",1,UHT Milk Full Cream 450 ml,HW-selected,0.720164,2.0
+"secondary, 7 models",1,UHT Milk Full Cream 450 ml,SARIMA,0.797408,4.0
+"secondary, 7 models",1,UHT Milk Full Cream 450 ml,Prophet,0.81647,5.0
+"secondary, 7 models",1,UHT Milk Full Cream 450 ml,HW-additive,0.643702,1.0
+"secondary, 7 models",1,UHT Milk Full Cream 450 ml,HW-multiplicative,0.720732,3.0
+"secondary, 7 models",1,UHT Milk Full Cream 450 ml,Prophet-no-regressor,1.184505,7.0
+"secondary, 7 models",1,Sterilised Milk Flavoured 250 ml,seasonal naive,0.887077,1.0
+"secondary, 7 models",1,Sterilised Milk Flavoured 250 ml,HW-selected,1.099415,4.0
+"secondary, 7 models",1,Sterilised Milk Flavoured 250 ml,SARIMA,1.349478,7.0
+"secondary, 7 models",1,Sterilised Milk Flavoured 250 ml,Prophet,1.082992,3.0
+"secondary, 7 models",1,Sterilised Milk Flavoured 250 ml,HW-additive,1.007741,2.0
+"secondary, 7 models",1,Sterilised Milk Flavoured 250 ml,HW-multiplicative,1.108748,5.0
+"secondary, 7 models",1,Sterilised Milk Flavoured 250 ml,Prophet-no-regressor,1.153117,6.0
+"secondary, 7 models",1,Processed Cheese 100 g,seasonal naive,0.612615,6.0
+"secondary, 7 models",1,Processed Cheese 100 g,HW-selected,0.367534,1.5
+"secondary, 7 models",1,Processed Cheese 100 g,SARIMA,0.460252,3.0
+"secondary, 7 models",1,Processed Cheese 100 g,Prophet,0.509376,5.0
+"secondary, 7 models",1,Processed Cheese 100 g,HW-additive,0.465921,4.0
+"secondary, 7 models",1,Processed Cheese 100 g,HW-multiplicative,0.367534,1.5
+"secondary, 7 models",1,Processed Cheese 100 g,Prophet-no-regressor,0.698308,7.0
+"secondary, 7 models",1,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,seasonal naive,0.936616,7.0
+"secondary, 7 models",1,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,0.456395,3.0
+"secondary, 7 models",1,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,SARIMA,0.472573,4.0
+"secondary, 7 models",1,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Prophet,0.592524,5.0
+"secondary, 7 models",1,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-additive,0.421155,2.0
+"secondary, 7 models",1,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-multiplicative,0.366682,1.0
+"secondary, 7 models",1,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Prophet-no-regressor,0.782786,6.0
+"secondary, 7 models",1,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,0.537745,1.0
+"secondary, 7 models",1,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,HW-selected,0.684572,3.5
+"secondary, 7 models",1,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,SARIMA,0.796595,5.0
+"secondary, 7 models",1,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Prophet,0.921959,6.0
+"secondary, 7 models",1,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,HW-additive,0.610038,2.0
+"secondary, 7 models",1,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,HW-multiplicative,0.684572,3.5
+"secondary, 7 models",1,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Prophet-no-regressor,1.010338,7.0
+"secondary, 7 models",1,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,seasonal naive,1.110881,7.0
+"secondary, 7 models",1,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,HW-selected,0.666528,2.5
+"secondary, 7 models",1,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,SARIMA,0.901964,6.0
+"secondary, 7 models",1,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Prophet,0.653528,1.0
+"secondary, 7 models",1,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,HW-additive,0.666528,2.5
+"secondary, 7 models",1,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,HW-multiplicative,0.667287,4.0
+"secondary, 7 models",1,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Prophet-no-regressor,0.886793,5.0
+"secondary, 7 models",1,Coffee Ice Cream 1 L,seasonal naive,0.682162,7.0
+"secondary, 7 models",1,Coffee Ice Cream 1 L,HW-selected,0.363062,1.5
+"secondary, 7 models",1,Coffee Ice Cream 1 L,SARIMA,0.539232,4.0
+"secondary, 7 models",1,Coffee Ice Cream 1 L,Prophet,0.548294,5.0
+"secondary, 7 models",1,Coffee Ice Cream 1 L,HW-additive,0.363062,1.5
+"secondary, 7 models",1,Coffee Ice Cream 1 L,HW-multiplicative,0.404838,3.0
+"secondary, 7 models",1,Coffee Ice Cream 1 L,Prophet-no-regressor,0.591058,6.0
+"secondary, 7 models",1,Fruit & Nut Ice Cream 2 L,seasonal naive,0.499281,4.0
+"secondary, 7 models",1,Fruit & Nut Ice Cream 2 L,HW-selected,0.43181,1.5
+"secondary, 7 models",1,Fruit & Nut Ice Cream 2 L,SARIMA,0.465987,3.0
+"secondary, 7 models",1,Fruit & Nut Ice Cream 2 L,Prophet,0.537894,6.0
+"secondary, 7 models",1,Fruit & Nut Ice Cream 2 L,HW-additive,0.510714,5.0
+"secondary, 7 models",1,Fruit & Nut Ice Cream 2 L,HW-multiplicative,0.43181,1.5
+"secondary, 7 models",1,Fruit & Nut Ice Cream 2 L,Prophet-no-regressor,0.807063,7.0
+"secondary, 7 models",1,Passion Fruit Ice Cream 500 ml,seasonal naive,0.98211,7.0
+"secondary, 7 models",1,Passion Fruit Ice Cream 500 ml,HW-selected,0.587172,2.5
+"secondary, 7 models",1,Passion Fruit Ice Cream 500 ml,SARIMA,0.71914,4.0
+"secondary, 7 models",1,Passion Fruit Ice Cream 500 ml,Prophet,0.812913,5.0
+"secondary, 7 models",1,Passion Fruit Ice Cream 500 ml,HW-additive,0.502823,1.0
+"secondary, 7 models",1,Passion Fruit Ice Cream 500 ml,HW-multiplicative,0.587172,2.5
+"secondary, 7 models",1,Passion Fruit Ice Cream 500 ml,Prophet-no-regressor,0.84376,6.0
+"secondary, 7 models",1,Plastic Container (Chocolate) 1 L,seasonal naive,0.833122,7.0
+"secondary, 7 models",1,Plastic Container (Chocolate) 1 L,HW-selected,0.583868,3.0
+"secondary, 7 models",1,Plastic Container (Chocolate) 1 L,SARIMA,0.757807,5.0
+"secondary, 7 models",1,Plastic Container (Chocolate) 1 L,Prophet,0.597911,4.0
+"secondary, 7 models",1,Plastic Container (Chocolate) 1 L,HW-additive,0.548503,1.0
+"secondary, 7 models",1,Plastic Container (Chocolate) 1 L,HW-multiplicative,0.567513,2.0
+"secondary, 7 models",1,Plastic Container (Chocolate) 1 L,Prophet-no-regressor,0.823486,6.0
+"secondary, 7 models",1,Plastic Container (Chocolate) 4 L,seasonal naive,0.817561,2.0
+"secondary, 7 models",1,Plastic Container (Chocolate) 4 L,HW-selected,0.884444,4.5
+"secondary, 7 models",1,Plastic Container (Chocolate) 4 L,SARIMA,0.990233,6.0
+"secondary, 7 models",1,Plastic Container (Chocolate) 4 L,Prophet,0.848254,3.0
+"secondary, 7 models",1,Plastic Container (Chocolate) 4 L,HW-additive,0.693657,1.0
+"secondary, 7 models",1,Plastic Container (Chocolate) 4 L,HW-multiplicative,0.884444,4.5
+"secondary, 7 models",1,Plastic Container (Chocolate) 4 L,Prophet-no-regressor,1.015552,7.0
+"secondary, 7 models",1,Plastic Container (Vanilla/Strawberry) 1 L,seasonal naive,0.433126,1.0
+"secondary, 7 models",1,Plastic Container (Vanilla/Strawberry) 1 L,HW-selected,0.657532,5.0
+"secondary, 7 models",1,Plastic Container (Vanilla/Strawberry) 1 L,SARIMA,0.588002,2.0
+"secondary, 7 models",1,Plastic Container (Vanilla/Strawberry) 1 L,Prophet,0.719086,6.0
+"secondary, 7 models",1,Plastic Container (Vanilla/Strawberry) 1 L,HW-additive,0.65648,4.0
+"secondary, 7 models",1,Plastic Container (Vanilla/Strawberry) 1 L,HW-multiplicative,0.81417,7.0
+"secondary, 7 models",1,Plastic Container (Vanilla/Strawberry) 1 L,Prophet-no-regressor,0.654374,3.0
+"secondary, 7 models",1,Plastic Container (Vanilla/Strawberry) 4 L,seasonal naive,0.920274,7.0
+"secondary, 7 models",1,Plastic Container (Vanilla/Strawberry) 4 L,HW-selected,0.396425,1.5
+"secondary, 7 models",1,Plastic Container (Vanilla/Strawberry) 4 L,SARIMA,0.495349,4.0
+"secondary, 7 models",1,Plastic Container (Vanilla/Strawberry) 4 L,Prophet,0.553297,5.0
+"secondary, 7 models",1,Plastic Container (Vanilla/Strawberry) 4 L,HW-additive,0.396425,1.5
+"secondary, 7 models",1,Plastic Container (Vanilla/Strawberry) 4 L,HW-multiplicative,0.495327,3.0
+"secondary, 7 models",1,Plastic Container (Vanilla/Strawberry) 4 L,Prophet-no-regressor,0.8736,6.0
+"secondary, 7 models",1,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,seasonal naive,0.924124,7.0
+"secondary, 7 models",1,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,HW-selected,0.596824,3.5
+"secondary, 7 models",1,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,SARIMA,0.591883,2.0
+"secondary, 7 models",1,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Prophet,0.719001,5.0
+"secondary, 7 models",1,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,HW-additive,0.569524,1.0
+"secondary, 7 models",1,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,HW-multiplicative,0.596824,3.5
+"secondary, 7 models",1,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Prophet-no-regressor,0.820455,6.0
+"secondary, 7 models",1,Real Strawberry Ice Cream 500 ml,seasonal naive,0.816508,7.0
+"secondary, 7 models",1,Real Strawberry Ice Cream 500 ml,HW-selected,0.668309,2.5
+"secondary, 7 models",1,Real Strawberry Ice Cream 500 ml,SARIMA,0.763246,6.0
+"secondary, 7 models",1,Real Strawberry Ice Cream 500 ml,Prophet,0.657877,1.0
+"secondary, 7 models",1,Real Strawberry Ice Cream 500 ml,HW-additive,0.751251,5.0
+"secondary, 7 models",1,Real Strawberry Ice Cream 500 ml,HW-multiplicative,0.668309,2.5
+"secondary, 7 models",1,Real Strawberry Ice Cream 500 ml,Prophet-no-regressor,0.736505,4.0
+"secondary, 7 models",1,Real Wood Apple Ice Cream 500 ml,seasonal naive,0.634048,6.0
+"secondary, 7 models",1,Real Wood Apple Ice Cream 500 ml,HW-selected,0.451306,2.5
+"secondary, 7 models",1,Real Wood Apple Ice Cream 500 ml,SARIMA,0.477528,4.0
+"secondary, 7 models",1,Real Wood Apple Ice Cream 500 ml,Prophet,0.522337,5.0
+"secondary, 7 models",1,Real Wood Apple Ice Cream 500 ml,HW-additive,0.438157,1.0
+"secondary, 7 models",1,Real Wood Apple Ice Cream 500 ml,HW-multiplicative,0.451306,2.5
+"secondary, 7 models",1,Real Wood Apple Ice Cream 500 ml,Prophet-no-regressor,0.732142,7.0
+"secondary, 7 models",1,Cheese Spread 170 g,seasonal naive,0.772003,6.0
+"secondary, 7 models",1,Cheese Spread 170 g,HW-selected,0.61129,3.0
+"secondary, 7 models",1,Cheese Spread 170 g,SARIMA,0.759644,5.0
+"secondary, 7 models",1,Cheese Spread 170 g,Prophet,0.533386,2.0
+"secondary, 7 models",1,Cheese Spread 170 g,HW-additive,0.515485,1.0
+"secondary, 7 models",1,Cheese Spread 170 g,HW-multiplicative,0.630096,4.0
+"secondary, 7 models",1,Cheese Spread 170 g,Prophet-no-regressor,0.901979,7.0
+"secondary, 7 models",1,Processed Cheese 1 kg,seasonal naive,1.012584,7.0
+"secondary, 7 models",1,Processed Cheese 1 kg,HW-selected,0.40049,2.0
+"secondary, 7 models",1,Processed Cheese 1 kg,SARIMA,0.462769,4.0
+"secondary, 7 models",1,Processed Cheese 1 kg,Prophet,0.597561,5.0
+"secondary, 7 models",1,Processed Cheese 1 kg,HW-additive,0.40021,1.0
+"secondary, 7 models",1,Processed Cheese 1 kg,HW-multiplicative,0.413582,3.0
+"secondary, 7 models",1,Processed Cheese 1 kg,Prophet-no-regressor,0.66612,6.0
+"secondary, 7 models",1,Processed Cheese 200 g,seasonal naive,1.008279,7.0
+"secondary, 7 models",1,Processed Cheese 200 g,HW-selected,0.47042,1.5
+"secondary, 7 models",1,Processed Cheese 200 g,SARIMA,0.61728,5.0
+"secondary, 7 models",1,Processed Cheese 200 g,Prophet,0.539817,3.0
+"secondary, 7 models",1,Processed Cheese 200 g,HW-additive,0.568479,4.0
+"secondary, 7 models",1,Processed Cheese 200 g,HW-multiplicative,0.47042,1.5
+"secondary, 7 models",1,Processed Cheese 200 g,Prophet-no-regressor,0.983336,6.0
+"secondary, 7 models",1,Processed Cheese 50 g,seasonal naive,0.926861,7.0
+"secondary, 7 models",1,Processed Cheese 50 g,HW-selected,0.507328,2.5
+"secondary, 7 models",1,Processed Cheese 50 g,SARIMA,0.569223,5.0
+"secondary, 7 models",1,Processed Cheese 50 g,Prophet,0.526405,4.0
+"secondary, 7 models",1,Processed Cheese 50 g,HW-additive,0.507328,2.5
+"secondary, 7 models",1,Processed Cheese 50 g,HW-multiplicative,0.502955,1.0
+"secondary, 7 models",1,Processed Cheese 50 g,Prophet-no-regressor,0.708174,6.0
+"secondary, 7 models",1,UHT Milk Chocolate 180 ml,seasonal naive,1.192622,7.0
+"secondary, 7 models",1,UHT Milk Chocolate 180 ml,HW-selected,0.784636,3.0
+"secondary, 7 models",1,UHT Milk Chocolate 180 ml,SARIMA,0.820027,5.0
+"secondary, 7 models",1,UHT Milk Chocolate 180 ml,Prophet,0.758661,2.0
+"secondary, 7 models",1,UHT Milk Chocolate 180 ml,HW-additive,0.78779,4.0
+"secondary, 7 models",1,UHT Milk Chocolate 180 ml,HW-multiplicative,0.758469,1.0
+"secondary, 7 models",1,UHT Milk Chocolate 180 ml,Prophet-no-regressor,1.17376,6.0
+"secondary, 7 models",1,UHT Milk Vanilla 180 ml,seasonal naive,0.395971,1.0
+"secondary, 7 models",1,UHT Milk Vanilla 180 ml,HW-selected,0.464765,3.0
+"secondary, 7 models",1,UHT Milk Vanilla 180 ml,SARIMA,0.702131,6.0
+"secondary, 7 models",1,UHT Milk Vanilla 180 ml,Prophet,0.580802,5.0
+"secondary, 7 models",1,UHT Milk Vanilla 180 ml,HW-additive,0.514555,4.0
+"secondary, 7 models",1,UHT Milk Vanilla 180 ml,HW-multiplicative,0.462355,2.0
+"secondary, 7 models",1,UHT Milk Vanilla 180 ml,Prophet-no-regressor,0.753791,7.0
+"secondary, 7 models",1,Set Yoghurt Flavoured 80 g,seasonal naive,0.994746,6.0
+"secondary, 7 models",1,Set Yoghurt Flavoured 80 g,HW-selected,0.695533,4.5
+"secondary, 7 models",1,Set Yoghurt Flavoured 80 g,SARIMA,1.110026,7.0
+"secondary, 7 models",1,Set Yoghurt Flavoured 80 g,Prophet,0.608455,2.0
+"secondary, 7 models",1,Set Yoghurt Flavoured 80 g,HW-additive,0.695533,4.5
+"secondary, 7 models",1,Set Yoghurt Flavoured 80 g,HW-multiplicative,0.676866,3.0
+"secondary, 7 models",1,Set Yoghurt Flavoured 80 g,Prophet-no-regressor,0.535365,1.0
+"secondary, 7 models",3,Set Yoghurt Plain 80 g,seasonal naive,1.14745,5.0
+"secondary, 7 models",3,Set Yoghurt Plain 80 g,HW-selected,1.130637,3.5
+"secondary, 7 models",3,Set Yoghurt Plain 80 g,SARIMA,1.190655,7.0
+"secondary, 7 models",3,Set Yoghurt Plain 80 g,Prophet,1.081082,1.0
+"secondary, 7 models",3,Set Yoghurt Plain 80 g,HW-additive,1.130637,3.5
+"secondary, 7 models",3,Set Yoghurt Plain 80 g,HW-multiplicative,1.129472,2.0
+"secondary, 7 models",3,Set Yoghurt Plain 80 g,Prophet-no-regressor,1.168208,6.0
+"secondary, 7 models",3,UHT Milk Full Cream 450 ml,seasonal naive,1.147332,6.0
+"secondary, 7 models",3,UHT Milk Full Cream 450 ml,HW-selected,0.85086,4.0
+"secondary, 7 models",3,UHT Milk Full Cream 450 ml,SARIMA,0.814154,2.0
+"secondary, 7 models",3,UHT Milk Full Cream 450 ml,Prophet,0.863087,5.0
+"secondary, 7 models",3,UHT Milk Full Cream 450 ml,HW-additive,0.719261,1.0
+"secondary, 7 models",3,UHT Milk Full Cream 450 ml,HW-multiplicative,0.837756,3.0
+"secondary, 7 models",3,UHT Milk Full Cream 450 ml,Prophet-no-regressor,1.181896,7.0
+"secondary, 7 models",3,Sterilised Milk Flavoured 250 ml,seasonal naive,1.019454,1.0
+"secondary, 7 models",3,Sterilised Milk Flavoured 250 ml,HW-selected,1.269276,5.0
+"secondary, 7 models",3,Sterilised Milk Flavoured 250 ml,SARIMA,1.328595,7.0
+"secondary, 7 models",3,Sterilised Milk Flavoured 250 ml,Prophet,1.167996,2.0
+"secondary, 7 models",3,Sterilised Milk Flavoured 250 ml,HW-additive,1.17047,3.0
+"secondary, 7 models",3,Sterilised Milk Flavoured 250 ml,HW-multiplicative,1.288969,6.0
+"secondary, 7 models",3,Sterilised Milk Flavoured 250 ml,Prophet-no-regressor,1.187682,4.0
+"secondary, 7 models",3,Processed Cheese 100 g,seasonal naive,0.559219,5.0
+"secondary, 7 models",3,Processed Cheese 100 g,HW-selected,0.420838,1.5
+"secondary, 7 models",3,Processed Cheese 100 g,SARIMA,0.641128,6.0
+"secondary, 7 models",3,Processed Cheese 100 g,Prophet,0.517041,3.0
+"secondary, 7 models",3,Processed Cheese 100 g,HW-additive,0.51856,4.0
+"secondary, 7 models",3,Processed Cheese 100 g,HW-multiplicative,0.420838,1.5
+"secondary, 7 models",3,Processed Cheese 100 g,Prophet-no-regressor,0.665054,7.0
+"secondary, 7 models",3,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,seasonal naive,1.008521,7.0
+"secondary, 7 models",3,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,0.372582,2.0
+"secondary, 7 models",3,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,SARIMA,0.460155,4.0
+"secondary, 7 models",3,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Prophet,0.487961,5.0
+"secondary, 7 models",3,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-additive,0.373209,3.0
+"secondary, 7 models",3,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-multiplicative,0.309663,1.0
+"secondary, 7 models",3,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Prophet-no-regressor,0.640804,6.0
+"secondary, 7 models",3,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,0.503574,1.0
+"secondary, 7 models",3,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,HW-selected,0.801818,3.5
+"secondary, 7 models",3,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,SARIMA,0.961814,5.0
+"secondary, 7 models",3,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Prophet,1.012053,6.0
+"secondary, 7 models",3,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,HW-additive,0.700521,2.0
+"secondary, 7 models",3,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,HW-multiplicative,0.801818,3.5
+"secondary, 7 models",3,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Prophet-no-regressor,1.112563,7.0
+"secondary, 7 models",3,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,seasonal naive,1.025366,7.0
+"secondary, 7 models",3,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,HW-selected,0.705226,1.5
+"secondary, 7 models",3,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,SARIMA,0.872146,5.0
+"secondary, 7 models",3,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Prophet,0.776883,3.0
+"secondary, 7 models",3,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,HW-additive,0.705226,1.5
+"secondary, 7 models",3,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,HW-multiplicative,0.785605,4.0
+"secondary, 7 models",3,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Prophet-no-regressor,0.96178,6.0
+"secondary, 7 models",3,Coffee Ice Cream 1 L,seasonal naive,0.662238,7.0
+"secondary, 7 models",3,Coffee Ice Cream 1 L,HW-selected,0.451695,1.5
+"secondary, 7 models",3,Coffee Ice Cream 1 L,SARIMA,0.45807,3.0
+"secondary, 7 models",3,Coffee Ice Cream 1 L,Prophet,0.539113,5.0
+"secondary, 7 models",3,Coffee Ice Cream 1 L,HW-additive,0.451695,1.5
+"secondary, 7 models",3,Coffee Ice Cream 1 L,HW-multiplicative,0.466229,4.0
+"secondary, 7 models",3,Coffee Ice Cream 1 L,Prophet-no-regressor,0.550843,6.0
+"secondary, 7 models",3,Fruit & Nut Ice Cream 2 L,seasonal naive,0.432902,3.0
+"secondary, 7 models",3,Fruit & Nut Ice Cream 2 L,HW-selected,0.396836,1.5
+"secondary, 7 models",3,Fruit & Nut Ice Cream 2 L,SARIMA,0.438402,4.0
+"secondary, 7 models",3,Fruit & Nut Ice Cream 2 L,Prophet,0.440871,5.0
+"secondary, 7 models",3,Fruit & Nut Ice Cream 2 L,HW-additive,0.544162,6.0
+"secondary, 7 models",3,Fruit & Nut Ice Cream 2 L,HW-multiplicative,0.396836,1.5
+"secondary, 7 models",3,Fruit & Nut Ice Cream 2 L,Prophet-no-regressor,0.803618,7.0
+"secondary, 7 models",3,Passion Fruit Ice Cream 500 ml,seasonal naive,1.03801,7.0
+"secondary, 7 models",3,Passion Fruit Ice Cream 500 ml,HW-selected,0.499052,3.5
+"secondary, 7 models",3,Passion Fruit Ice Cream 500 ml,SARIMA,0.467255,2.0
+"secondary, 7 models",3,Passion Fruit Ice Cream 500 ml,Prophet,0.587824,5.0
+"secondary, 7 models",3,Passion Fruit Ice Cream 500 ml,HW-additive,0.388441,1.0
+"secondary, 7 models",3,Passion Fruit Ice Cream 500 ml,HW-multiplicative,0.499052,3.5
+"secondary, 7 models",3,Passion Fruit Ice Cream 500 ml,Prophet-no-regressor,0.63746,6.0
+"secondary, 7 models",3,Plastic Container (Chocolate) 1 L,seasonal naive,0.808716,5.0
+"secondary, 7 models",3,Plastic Container (Chocolate) 1 L,HW-selected,0.615074,3.5
+"secondary, 7 models",3,Plastic Container (Chocolate) 1 L,SARIMA,0.809566,6.0
+"secondary, 7 models",3,Plastic Container (Chocolate) 1 L,Prophet,0.595654,2.0
+"secondary, 7 models",3,Plastic Container (Chocolate) 1 L,HW-additive,0.494242,1.0
+"secondary, 7 models",3,Plastic Container (Chocolate) 1 L,HW-multiplicative,0.615074,3.5
+"secondary, 7 models",3,Plastic Container (Chocolate) 1 L,Prophet-no-regressor,0.822307,7.0
+"secondary, 7 models",3,Plastic Container (Chocolate) 4 L,seasonal naive,0.828688,2.0
+"secondary, 7 models",3,Plastic Container (Chocolate) 4 L,HW-selected,0.854927,3.5
+"secondary, 7 models",3,Plastic Container (Chocolate) 4 L,SARIMA,0.994339,7.0
+"secondary, 7 models",3,Plastic Container (Chocolate) 4 L,Prophet,0.796017,1.0
+"secondary, 7 models",3,Plastic Container (Chocolate) 4 L,HW-additive,0.967931,5.0
+"secondary, 7 models",3,Plastic Container (Chocolate) 4 L,HW-multiplicative,0.854927,3.5
+"secondary, 7 models",3,Plastic Container (Chocolate) 4 L,Prophet-no-regressor,0.972854,6.0
+"secondary, 7 models",3,Plastic Container (Vanilla/Strawberry) 1 L,seasonal naive,0.449314,2.0
+"secondary, 7 models",3,Plastic Container (Vanilla/Strawberry) 1 L,HW-selected,0.560931,4.0
+"secondary, 7 models",3,Plastic Container (Vanilla/Strawberry) 1 L,SARIMA,0.731589,7.0
+"secondary, 7 models",3,Plastic Container (Vanilla/Strawberry) 1 L,Prophet,0.438472,1.0
+"secondary, 7 models",3,Plastic Container (Vanilla/Strawberry) 1 L,HW-additive,0.554997,3.0
+"secondary, 7 models",3,Plastic Container (Vanilla/Strawberry) 1 L,HW-multiplicative,0.593929,6.0
+"secondary, 7 models",3,Plastic Container (Vanilla/Strawberry) 1 L,Prophet-no-regressor,0.578258,5.0
+"secondary, 7 models",3,Plastic Container (Vanilla/Strawberry) 4 L,seasonal naive,0.914279,7.0
+"secondary, 7 models",3,Plastic Container (Vanilla/Strawberry) 4 L,HW-selected,0.380729,1.5
+"secondary, 7 models",3,Plastic Container (Vanilla/Strawberry) 4 L,SARIMA,0.460585,3.0
+"secondary, 7 models",3,Plastic Container (Vanilla/Strawberry) 4 L,Prophet,0.594918,5.0
+"secondary, 7 models",3,Plastic Container (Vanilla/Strawberry) 4 L,HW-additive,0.380729,1.5
+"secondary, 7 models",3,Plastic Container (Vanilla/Strawberry) 4 L,HW-multiplicative,0.51739,4.0
+"secondary, 7 models",3,Plastic Container (Vanilla/Strawberry) 4 L,Prophet-no-regressor,0.83436,6.0
+"secondary, 7 models",3,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,seasonal naive,0.924002,7.0
+"secondary, 7 models",3,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,HW-selected,0.496077,1.5
+"secondary, 7 models",3,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,SARIMA,0.634943,4.0
+"secondary, 7 models",3,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Prophet,0.654878,5.0
+"secondary, 7 models",3,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,HW-additive,0.618288,3.0
+"secondary, 7 models",3,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,HW-multiplicative,0.496077,1.5
+"secondary, 7 models",3,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Prophet-no-regressor,0.78371,6.0
+"secondary, 7 models",3,Real Strawberry Ice Cream 500 ml,seasonal naive,0.795222,7.0
+"secondary, 7 models",3,Real Strawberry Ice Cream 500 ml,HW-selected,0.637873,1.5
+"secondary, 7 models",3,Real Strawberry Ice Cream 500 ml,SARIMA,0.752237,6.0
+"secondary, 7 models",3,Real Strawberry Ice Cream 500 ml,Prophet,0.674172,3.0
+"secondary, 7 models",3,Real Strawberry Ice Cream 500 ml,HW-additive,0.740531,5.0
+"secondary, 7 models",3,Real Strawberry Ice Cream 500 ml,HW-multiplicative,0.637873,1.5
+"secondary, 7 models",3,Real Strawberry Ice Cream 500 ml,Prophet-no-regressor,0.704282,4.0
+"secondary, 7 models",3,Real Wood Apple Ice Cream 500 ml,seasonal naive,0.553791,5.0
+"secondary, 7 models",3,Real Wood Apple Ice Cream 500 ml,HW-selected,0.486817,3.5
+"secondary, 7 models",3,Real Wood Apple Ice Cream 500 ml,SARIMA,0.674424,7.0
+"secondary, 7 models",3,Real Wood Apple Ice Cream 500 ml,Prophet,0.47844,2.0
+"secondary, 7 models",3,Real Wood Apple Ice Cream 500 ml,HW-additive,0.396942,1.0
+"secondary, 7 models",3,Real Wood Apple Ice Cream 500 ml,HW-multiplicative,0.486817,3.5
+"secondary, 7 models",3,Real Wood Apple Ice Cream 500 ml,Prophet-no-regressor,0.671121,6.0
+"secondary, 7 models",3,Cheese Spread 170 g,seasonal naive,0.776886,7.0
+"secondary, 7 models",3,Cheese Spread 170 g,HW-selected,0.499929,5.0
+"secondary, 7 models",3,Cheese Spread 170 g,SARIMA,0.460512,2.0
+"secondary, 7 models",3,Cheese Spread 170 g,Prophet,0.369725,1.0
+"secondary, 7 models",3,Cheese Spread 170 g,HW-additive,0.463931,3.0
+"secondary, 7 models",3,Cheese Spread 170 g,HW-multiplicative,0.466598,4.0
+"secondary, 7 models",3,Cheese Spread 170 g,Prophet-no-regressor,0.754744,6.0
+"secondary, 7 models",3,Processed Cheese 1 kg,seasonal naive,1.14632,7.0
+"secondary, 7 models",3,Processed Cheese 1 kg,HW-selected,0.336291,2.5
+"secondary, 7 models",3,Processed Cheese 1 kg,SARIMA,0.467604,4.0
+"secondary, 7 models",3,Processed Cheese 1 kg,Prophet,0.503143,5.0
+"secondary, 7 models",3,Processed Cheese 1 kg,HW-additive,0.329452,1.0
+"secondary, 7 models",3,Processed Cheese 1 kg,HW-multiplicative,0.336291,2.5
+"secondary, 7 models",3,Processed Cheese 1 kg,Prophet-no-regressor,0.567472,6.0
+"secondary, 7 models",3,Processed Cheese 200 g,seasonal naive,1.019839,7.0
+"secondary, 7 models",3,Processed Cheese 200 g,HW-selected,0.510163,2.5
+"secondary, 7 models",3,Processed Cheese 200 g,SARIMA,0.492491,1.0
+"secondary, 7 models",3,Processed Cheese 200 g,Prophet,0.56593,4.0
+"secondary, 7 models",3,Processed Cheese 200 g,HW-additive,0.620182,5.0
+"secondary, 7 models",3,Processed Cheese 200 g,HW-multiplicative,0.510163,2.5
+"secondary, 7 models",3,Processed Cheese 200 g,Prophet-no-regressor,1.005458,6.0
+"secondary, 7 models",3,Processed Cheese 50 g,seasonal naive,0.913729,7.0
+"secondary, 7 models",3,Processed Cheese 50 g,HW-selected,0.556135,3.5
+"secondary, 7 models",3,Processed Cheese 50 g,SARIMA,0.60069,5.0
+"secondary, 7 models",3,Processed Cheese 50 g,Prophet,0.502999,1.0
+"secondary, 7 models",3,Processed Cheese 50 g,HW-additive,0.556135,3.5
+"secondary, 7 models",3,Processed Cheese 50 g,HW-multiplicative,0.552168,2.0
+"secondary, 7 models",3,Processed Cheese 50 g,Prophet-no-regressor,0.673701,6.0
+"secondary, 7 models",3,UHT Milk Chocolate 180 ml,seasonal naive,1.250636,7.0
+"secondary, 7 models",3,UHT Milk Chocolate 180 ml,HW-selected,0.808303,3.0
+"secondary, 7 models",3,UHT Milk Chocolate 180 ml,SARIMA,1.124916,6.0
+"secondary, 7 models",3,UHT Milk Chocolate 180 ml,Prophet,0.765016,1.0
+"secondary, 7 models",3,UHT Milk Chocolate 180 ml,HW-additive,0.86464,4.0
+"secondary, 7 models",3,UHT Milk Chocolate 180 ml,HW-multiplicative,0.801069,2.0
+"secondary, 7 models",3,UHT Milk Chocolate 180 ml,Prophet-no-regressor,1.107096,5.0
+"secondary, 7 models",3,UHT Milk Vanilla 180 ml,seasonal naive,0.302415,1.0
+"secondary, 7 models",3,UHT Milk Vanilla 180 ml,HW-selected,0.492174,2.0
+"secondary, 7 models",3,UHT Milk Vanilla 180 ml,SARIMA,0.597141,4.0
+"secondary, 7 models",3,UHT Milk Vanilla 180 ml,Prophet,0.730623,6.0
+"secondary, 7 models",3,UHT Milk Vanilla 180 ml,HW-additive,0.646091,5.0
+"secondary, 7 models",3,UHT Milk Vanilla 180 ml,HW-multiplicative,0.544146,3.0
+"secondary, 7 models",3,UHT Milk Vanilla 180 ml,Prophet-no-regressor,0.835361,7.0
+"secondary, 7 models",3,Set Yoghurt Flavoured 80 g,seasonal naive,0.968598,6.0
+"secondary, 7 models",3,Set Yoghurt Flavoured 80 g,HW-selected,0.716792,4.5
+"secondary, 7 models",3,Set Yoghurt Flavoured 80 g,SARIMA,1.410862,7.0
+"secondary, 7 models",3,Set Yoghurt Flavoured 80 g,Prophet,0.646118,2.0
+"secondary, 7 models",3,Set Yoghurt Flavoured 80 g,HW-additive,0.716792,4.5
+"secondary, 7 models",3,Set Yoghurt Flavoured 80 g,HW-multiplicative,0.697087,3.0
+"secondary, 7 models",3,Set Yoghurt Flavoured 80 g,Prophet-no-regressor,0.523983,1.0
+"secondary, 8 models on 8 products",1,Set Yoghurt Plain 80 g,seasonal naive,1.109362,4.0
+"secondary, 8 models on 8 products",1,Set Yoghurt Plain 80 g,HW-selected,1.142058,5.5
+"secondary, 8 models on 8 products",1,Set Yoghurt Plain 80 g,SARIMA,1.277371,8.0
+"secondary, 8 models on 8 products",1,Set Yoghurt Plain 80 g,Prophet,0.997497,1.0
+"secondary, 8 models on 8 products",1,Set Yoghurt Plain 80 g,HW-additive,1.142058,5.5
+"secondary, 8 models on 8 products",1,Set Yoghurt Plain 80 g,HW-multiplicative,1.148494,7.0
+"secondary, 8 models on 8 products",1,Set Yoghurt Plain 80 g,Prophet-no-regressor,1.064326,3.0
+"secondary, 8 models on 8 products",1,Set Yoghurt Plain 80 g,SARIMA-alt,1.0447,2.0
+"secondary, 8 models on 8 products",1,Processed Cheese 100 g,seasonal naive,0.612615,7.0
+"secondary, 8 models on 8 products",1,Processed Cheese 100 g,HW-selected,0.367534,1.5
+"secondary, 8 models on 8 products",1,Processed Cheese 100 g,SARIMA,0.460252,3.0
+"secondary, 8 models on 8 products",1,Processed Cheese 100 g,Prophet,0.509376,5.0
+"secondary, 8 models on 8 products",1,Processed Cheese 100 g,HW-additive,0.465921,4.0
+"secondary, 8 models on 8 products",1,Processed Cheese 100 g,HW-multiplicative,0.367534,1.5
+"secondary, 8 models on 8 products",1,Processed Cheese 100 g,Prophet-no-regressor,0.698308,8.0
+"secondary, 8 models on 8 products",1,Processed Cheese 100 g,SARIMA-alt,0.584195,6.0
+"secondary, 8 models on 8 products",1,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,0.537745,1.0
+"secondary, 8 models on 8 products",1,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,HW-selected,0.684572,3.5
+"secondary, 8 models on 8 products",1,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,SARIMA,0.796595,5.0
+"secondary, 8 models on 8 products",1,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Prophet,0.921959,7.0
+"secondary, 8 models on 8 products",1,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,HW-additive,0.610038,2.0
+"secondary, 8 models on 8 products",1,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,HW-multiplicative,0.684572,3.5
+"secondary, 8 models on 8 products",1,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Prophet-no-regressor,1.010338,8.0
+"secondary, 8 models on 8 products",1,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,SARIMA-alt,0.798189,6.0
+"secondary, 8 models on 8 products",1,Coffee Ice Cream 1 L,seasonal naive,0.682162,8.0
+"secondary, 8 models on 8 products",1,Coffee Ice Cream 1 L,HW-selected,0.363062,1.5
+"secondary, 8 models on 8 products",1,Coffee Ice Cream 1 L,SARIMA,0.539232,5.0
+"secondary, 8 models on 8 products",1,Coffee Ice Cream 1 L,Prophet,0.548294,6.0
+"secondary, 8 models on 8 products",1,Coffee Ice Cream 1 L,HW-additive,0.363062,1.5
+"secondary, 8 models on 8 products",1,Coffee Ice Cream 1 L,HW-multiplicative,0.404838,3.0
+"secondary, 8 models on 8 products",1,Coffee Ice Cream 1 L,Prophet-no-regressor,0.591058,7.0
+"secondary, 8 models on 8 products",1,Coffee Ice Cream 1 L,SARIMA-alt,0.438378,4.0
+"secondary, 8 models on 8 products",1,Fruit & Nut Ice Cream 2 L,seasonal naive,0.499281,4.0
+"secondary, 8 models on 8 products",1,Fruit & Nut Ice Cream 2 L,HW-selected,0.43181,1.5
+"secondary, 8 models on 8 products",1,Fruit & Nut Ice Cream 2 L,SARIMA,0.465987,3.0
+"secondary, 8 models on 8 products",1,Fruit & Nut Ice Cream 2 L,Prophet,0.537894,6.0
+"secondary, 8 models on 8 products",1,Fruit & Nut Ice Cream 2 L,HW-additive,0.510714,5.0
+"secondary, 8 models on 8 products",1,Fruit & Nut Ice Cream 2 L,HW-multiplicative,0.43181,1.5
+"secondary, 8 models on 8 products",1,Fruit & Nut Ice Cream 2 L,Prophet-no-regressor,0.807063,8.0
+"secondary, 8 models on 8 products",1,Fruit & Nut Ice Cream 2 L,SARIMA-alt,0.540804,7.0
+"secondary, 8 models on 8 products",1,Plastic Container (Vanilla/Strawberry) 1 L,seasonal naive,0.433126,1.0
+"secondary, 8 models on 8 products",1,Plastic Container (Vanilla/Strawberry) 1 L,HW-selected,0.657532,5.0
+"secondary, 8 models on 8 products",1,Plastic Container (Vanilla/Strawberry) 1 L,SARIMA,0.588002,2.0
+"secondary, 8 models on 8 products",1,Plastic Container (Vanilla/Strawberry) 1 L,Prophet,0.719086,6.0
+"secondary, 8 models on 8 products",1,Plastic Container (Vanilla/Strawberry) 1 L,HW-additive,0.65648,4.0
+"secondary, 8 models on 8 products",1,Plastic Container (Vanilla/Strawberry) 1 L,HW-multiplicative,0.81417,7.0
+"secondary, 8 models on 8 products",1,Plastic Container (Vanilla/Strawberry) 1 L,Prophet-no-regressor,0.654374,3.0
+"secondary, 8 models on 8 products",1,Plastic Container (Vanilla/Strawberry) 1 L,SARIMA-alt,0.868044,8.0
+"secondary, 8 models on 8 products",1,UHT Milk Vanilla 180 ml,seasonal naive,0.395971,1.0
+"secondary, 8 models on 8 products",1,UHT Milk Vanilla 180 ml,HW-selected,0.464765,3.0
+"secondary, 8 models on 8 products",1,UHT Milk Vanilla 180 ml,SARIMA,0.702131,7.0
+"secondary, 8 models on 8 products",1,UHT Milk Vanilla 180 ml,Prophet,0.580802,6.0
+"secondary, 8 models on 8 products",1,UHT Milk Vanilla 180 ml,HW-additive,0.514555,5.0
+"secondary, 8 models on 8 products",1,UHT Milk Vanilla 180 ml,HW-multiplicative,0.462355,2.0
+"secondary, 8 models on 8 products",1,UHT Milk Vanilla 180 ml,Prophet-no-regressor,0.753791,8.0
+"secondary, 8 models on 8 products",1,UHT Milk Vanilla 180 ml,SARIMA-alt,0.499933,4.0
+"secondary, 8 models on 8 products",1,Set Yoghurt Flavoured 80 g,seasonal naive,0.994746,6.0
+"secondary, 8 models on 8 products",1,Set Yoghurt Flavoured 80 g,HW-selected,0.695533,4.5
+"secondary, 8 models on 8 products",1,Set Yoghurt Flavoured 80 g,SARIMA,1.110026,8.0
+"secondary, 8 models on 8 products",1,Set Yoghurt Flavoured 80 g,Prophet,0.608455,2.0
+"secondary, 8 models on 8 products",1,Set Yoghurt Flavoured 80 g,HW-additive,0.695533,4.5
+"secondary, 8 models on 8 products",1,Set Yoghurt Flavoured 80 g,HW-multiplicative,0.676866,3.0
+"secondary, 8 models on 8 products",1,Set Yoghurt Flavoured 80 g,Prophet-no-regressor,0.535365,1.0
+"secondary, 8 models on 8 products",1,Set Yoghurt Flavoured 80 g,SARIMA-alt,1.039048,7.0
+"secondary, 8 models on 8 products",3,Set Yoghurt Plain 80 g,seasonal naive,1.14745,5.0
+"secondary, 8 models on 8 products",3,Set Yoghurt Plain 80 g,HW-selected,1.130637,3.5
+"secondary, 8 models on 8 products",3,Set Yoghurt Plain 80 g,SARIMA,1.190655,7.0
+"secondary, 8 models on 8 products",3,Set Yoghurt Plain 80 g,Prophet,1.081082,1.0
+"secondary, 8 models on 8 products",3,Set Yoghurt Plain 80 g,HW-additive,1.130637,3.5
+"secondary, 8 models on 8 products",3,Set Yoghurt Plain 80 g,HW-multiplicative,1.129472,2.0
+"secondary, 8 models on 8 products",3,Set Yoghurt Plain 80 g,Prophet-no-regressor,1.168208,6.0
+"secondary, 8 models on 8 products",3,Set Yoghurt Plain 80 g,SARIMA-alt,1.207802,8.0
+"secondary, 8 models on 8 products",3,Processed Cheese 100 g,seasonal naive,0.559219,5.0
+"secondary, 8 models on 8 products",3,Processed Cheese 100 g,HW-selected,0.420838,1.5
+"secondary, 8 models on 8 products",3,Processed Cheese 100 g,SARIMA,0.641128,6.0
+"secondary, 8 models on 8 products",3,Processed Cheese 100 g,Prophet,0.517041,3.0
+"secondary, 8 models on 8 products",3,Processed Cheese 100 g,HW-additive,0.51856,4.0
+"secondary, 8 models on 8 products",3,Processed Cheese 100 g,HW-multiplicative,0.420838,1.5
+"secondary, 8 models on 8 products",3,Processed Cheese 100 g,Prophet-no-regressor,0.665054,7.0
+"secondary, 8 models on 8 products",3,Processed Cheese 100 g,SARIMA-alt,0.691346,8.0
+"secondary, 8 models on 8 products",3,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,0.503574,1.0
+"secondary, 8 models on 8 products",3,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,HW-selected,0.801818,3.5
+"secondary, 8 models on 8 products",3,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,SARIMA,0.961814,6.0
+"secondary, 8 models on 8 products",3,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Prophet,1.012053,7.0
+"secondary, 8 models on 8 products",3,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,HW-additive,0.700521,2.0
+"secondary, 8 models on 8 products",3,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,HW-multiplicative,0.801818,3.5
+"secondary, 8 models on 8 products",3,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Prophet-no-regressor,1.112563,8.0
+"secondary, 8 models on 8 products",3,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,SARIMA-alt,0.810005,5.0
+"secondary, 8 models on 8 products",3,Coffee Ice Cream 1 L,seasonal naive,0.662238,8.0
+"secondary, 8 models on 8 products",3,Coffee Ice Cream 1 L,HW-selected,0.451695,1.5
+"secondary, 8 models on 8 products",3,Coffee Ice Cream 1 L,SARIMA,0.45807,3.0
+"secondary, 8 models on 8 products",3,Coffee Ice Cream 1 L,Prophet,0.539113,6.0
+"secondary, 8 models on 8 products",3,Coffee Ice Cream 1 L,HW-additive,0.451695,1.5
+"secondary, 8 models on 8 products",3,Coffee Ice Cream 1 L,HW-multiplicative,0.466229,4.0
+"secondary, 8 models on 8 products",3,Coffee Ice Cream 1 L,Prophet-no-regressor,0.550843,7.0
+"secondary, 8 models on 8 products",3,Coffee Ice Cream 1 L,SARIMA-alt,0.53616,5.0
+"secondary, 8 models on 8 products",3,Fruit & Nut Ice Cream 2 L,seasonal naive,0.432902,3.0
+"secondary, 8 models on 8 products",3,Fruit & Nut Ice Cream 2 L,HW-selected,0.396836,1.5
+"secondary, 8 models on 8 products",3,Fruit & Nut Ice Cream 2 L,SARIMA,0.438402,4.0
+"secondary, 8 models on 8 products",3,Fruit & Nut Ice Cream 2 L,Prophet,0.440871,5.0
+"secondary, 8 models on 8 products",3,Fruit & Nut Ice Cream 2 L,HW-additive,0.544162,6.0
+"secondary, 8 models on 8 products",3,Fruit & Nut Ice Cream 2 L,HW-multiplicative,0.396836,1.5
+"secondary, 8 models on 8 products",3,Fruit & Nut Ice Cream 2 L,Prophet-no-regressor,0.803618,8.0
+"secondary, 8 models on 8 products",3,Fruit & Nut Ice Cream 2 L,SARIMA-alt,0.748864,7.0
+"secondary, 8 models on 8 products",3,Plastic Container (Vanilla/Strawberry) 1 L,seasonal naive,0.449314,2.0
+"secondary, 8 models on 8 products",3,Plastic Container (Vanilla/Strawberry) 1 L,HW-selected,0.560931,4.0
+"secondary, 8 models on 8 products",3,Plastic Container (Vanilla/Strawberry) 1 L,SARIMA,0.731589,7.0
+"secondary, 8 models on 8 products",3,Plastic Container (Vanilla/Strawberry) 1 L,Prophet,0.438472,1.0
+"secondary, 8 models on 8 products",3,Plastic Container (Vanilla/Strawberry) 1 L,HW-additive,0.554997,3.0
+"secondary, 8 models on 8 products",3,Plastic Container (Vanilla/Strawberry) 1 L,HW-multiplicative,0.593929,6.0
+"secondary, 8 models on 8 products",3,Plastic Container (Vanilla/Strawberry) 1 L,Prophet-no-regressor,0.578258,5.0
+"secondary, 8 models on 8 products",3,Plastic Container (Vanilla/Strawberry) 1 L,SARIMA-alt,0.760509,8.0
+"secondary, 8 models on 8 products",3,UHT Milk Vanilla 180 ml,seasonal naive,0.302415,1.0
+"secondary, 8 models on 8 products",3,UHT Milk Vanilla 180 ml,HW-selected,0.492174,2.0
+"secondary, 8 models on 8 products",3,UHT Milk Vanilla 180 ml,SARIMA,0.597141,4.0
+"secondary, 8 models on 8 products",3,UHT Milk Vanilla 180 ml,Prophet,0.730623,7.0
+"secondary, 8 models on 8 products",3,UHT Milk Vanilla 180 ml,HW-additive,0.646091,5.0
+"secondary, 8 models on 8 products",3,UHT Milk Vanilla 180 ml,HW-multiplicative,0.544146,3.0
+"secondary, 8 models on 8 products",3,UHT Milk Vanilla 180 ml,Prophet-no-regressor,0.835361,8.0
+"secondary, 8 models on 8 products",3,UHT Milk Vanilla 180 ml,SARIMA-alt,0.682094,6.0
+"secondary, 8 models on 8 products",3,Set Yoghurt Flavoured 80 g,seasonal naive,0.968598,6.0
+"secondary, 8 models on 8 products",3,Set Yoghurt Flavoured 80 g,HW-selected,0.716792,4.5
+"secondary, 8 models on 8 products",3,Set Yoghurt Flavoured 80 g,SARIMA,1.410862,8.0
+"secondary, 8 models on 8 products",3,Set Yoghurt Flavoured 80 g,Prophet,0.646118,2.0
+"secondary, 8 models on 8 products",3,Set Yoghurt Flavoured 80 g,HW-additive,0.716792,4.5
+"secondary, 8 models on 8 products",3,Set Yoghurt Flavoured 80 g,HW-multiplicative,0.697087,3.0
+"secondary, 8 models on 8 products",3,Set Yoghurt Flavoured 80 g,Prophet-no-regressor,0.523983,1.0
+"secondary, 8 models on 8 products",3,Set Yoghurt Flavoured 80 g,SARIMA-alt,1.025202,7.0
