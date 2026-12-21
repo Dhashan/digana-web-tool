@@ -1,0 +1,39 @@
+"# Sheet range: 'Band sensitivity'!A1:H38 (Experiment Log 1LOdlDZ50Iy62R7digRlNW-_tvnaz4mtSt7LzhlYSnB4), exported 2026-12-21 11:15 +0530; row numbers = sheet rows"
+1,"FR-24 band sensitivity: events caught and false alarms at ±5%, ±10% and ±15%, against sales and against the forecast"
+2,"RUN-018 (notebook 16 @ 820210c), based on RUN-017 (notebook 15 @ 459a59a). Descriptive, not part of the evaluation protocol; no model fitted; the band is not chosen from these results. Researcher-simulated data in MILCO record structures with 9 injected events. Source: docs/band_sensitivity.md."
+3
+4,1. Events caught and false alarms per band
+5,Method (scope),Band,Events caught,False alarms,Per 100 other product-months,Flags over / under,False alarms without Sterilised Milk,Most false alarms
+6,"Against sales, 2023–2025 (9 events, 864 product-months)",±5%,9 of 9,81,9.5,"81 over, 0 under",76,"Fruit & Nut 2 L, Processed Cheese 50 g (6 each)"
+7,"Against sales, 2023–2025 (9 events, 864 product-months)",±10%,9 of 9,0,0.0,"0 over, 0 under",0,–
+8,"Against sales, 2023–2025 (9 events, 864 product-months)",±15%,4 of 9,0,0.0,"0 over, 0 under",0,–
+9,"Against sales, 2025 only (4 events, 288 product-months)",±5%,4 of 4,31,10.9,"31 over, 0 under",29,"Coffee 1 L, Fruit & Nut 2 L, Passion Fruit (3 each)"
+10,"Against sales, 2025 only (4 events, 288 product-months)",±10%,4 of 4,0,0.0,"0 over, 0 under",0,–
+11,"Against sales, 2025 only (4 events, 288 product-months)",±15%,2 of 4,0,0.0,"0 over, 0 under",0,–
+12,"Against HW forecast, 2025 (4 events, 288 product-months)",±5%,0 of 4,101,35.6,"55 over, 46 under",90,Sterilised Milk (11)
+13,"Against HW forecast, 2025 (4 events, 288 product-months)",±10%,0 of 4,23,8.1,"14 over, 9 under",12,Sterilised Milk (11)
+14,"Against HW forecast, 2025 (4 events, 288 product-months)",±15%,0 of 4,14,4.9,"9 over, 5 under",4,Sterilised Milk (10)
+15,"Against best-model forecast, 2025 (4 events, 288 product-months)",±5%,0 of 4,102,35.9,"69 over, 33 under",94,"Mixed Berry, Container (Choc) 4 L, Sterilised Milk (8 each)"
+16,"Against best-model forecast, 2025 (4 events, 288 product-months)",±10%,0 of 4,23,8.1,"18 over, 5 under",17,Sterilised Milk (6)
+17,"Against best-model forecast, 2025 (4 events, 288 product-months)",±15%,0 of 4,8,2.8,"7 over, 1 under",3,Sterilised Milk (5)
+18,"Event caught = the event's product-month is flagged (every caught event was flagged “over”). False alarm = a flag in a non-event product-month. Only 2025 has out-of-sample forecasts, so the forecast check is scored on 4 of the 9 events; the sales check is also shown for 2025 alone so both are compared on the same months."
+19
+20,2. Can a band separate the events from every other month?
+21,Method,Smallest event ratio,Smallest event deviation,Largest deviation of any other month,"Band range: all events caught, no false alarms",Gap (smallest event deviation − largest other deviation)
+22,"Against sales, 2023–2025",1.136,13.6%,6.4%,±6.4% to just under ±13.6%,7.3 points (clear gap)
+23,"Against sales, 2025 only",1.136,13.6%,6.4%,±6.4% to just under ±13.6%,7.3 points (clear gap)
+24,"Against HW forecast, 2025",0.979,1.9%,288.2%,none,−286.3 points (overlap)
+25,"Against best-model forecast, 2025",0.979,2.1%,362.3%,none,−360.2 points (overlap)
+26
+27,"3. Echo months (the month a year after an event), at ±10%"
+28,Method,Echo months flagged
+29,Against sales,0 of 3
+30,Against HW forecast,2 of 3
+31,Against best-model forecast,1 of 3
+32
+33,4. What this means for FR-24
+34,1. ±10% stays for the over-production flag against sales: it catches all 9 events with no false alarms and lies inside the range (±6.4% to just under ±13.6%) that separates every event from every other month. The exact value within that range makes no difference here.
+35,"2. ±5% is too narrow (81 false alarms against sales); ±15% is too wide (misses 5 of 9 events, all those below +15%)."
+36,"3. No band makes the forecast check detect over-production: event months sit within 0.98–1.05 of the forecast because production was normal and demand fell. Catching all 4 would need about ±1% (HW) or ±2% (best model), with 245 or 205 false alarms. Its false alarms come mainly from forecast error (Sterilised Milk) and from events a year earlier."
+37,4. Design: flag over-production against sales after the month; use the forecast only as a planning prompt before the month; let users mark confirmed events so they don't distort next year's forecast.
+38,"Cautions: this is consistent with ±10%, not a validation for MILCO. The events were planted at +14% to +25%, and every other month lies between 0.952 and 1.064 with no outliers in 855 product-months, which looks like a limit of the simulation; real records would probably give some false alarms. Only 4 events can be scored against the forecast. Choosing a band from these results would fit it to 9 planted events. Recheck the band on real MILCO records."

@@ -1,0 +1,46 @@
+"# Sheet range: 'Interview vs data'!A1:J50 (Experiment Log 1LOdlDZ50Iy62R7digRlNW-_tvnaz4mtSt7LzhlYSnB4), exported 2026-12-21 11:15 +0530; row numbers = sheet rows"
+1,"Interview seasonality claims vs data (theme T6; notebook 06, commit 161d3d4)"
+2,"SIMULATED DATA. This tests whether the constructed series reflects the patterns staff reported, not whether the reports are correct; agreement is partly by construction. Monthly units sold, 2023–2025, injected events excluded. Rule: seasonal index (STL, period 12, seasonal 35, seasonal_deg 0, robust) ≥ +5% for a peak or ≤ −5% for a low, AND met in at least 2 of 3 years. Index values (% of mean sales) in brackets; * = answer changes at 3% or 10%; (2/3) = met in 2 of 3 years (otherwise 3 of 3)."
+3,"C2 = May–June elevated (above average). C2b = separate May–June peak: sales rise from April into May or from May into June (added after seeing C2). Thresholds fixed before this comparison, but notebook 05's seasonal profiles had already been seen, so it isn't a blind test."
+4
+5,Product,Section,C1 April peak,C2 May–June elevated,C2b separate May–June peak,C3 December peak,C4 Oct–Nov low,Claims supported (C1–C4),Seasonality label (nb 05),Note
+6,UHT Milk Chocolate 180 ml,UHT Milk,YES (+19.5),YES (+19.2),YES (2/3),YES (+15.5),YES (−20.5),4,stable,Rises 6.0 points April→May: the clearest separate May–June peak
+7,UHT Milk Full Cream 450 ml,UHT Milk,YES (+28.0),YES (+11.9),NO,YES (+16.2),YES (−16.7),4,stable
+8,UHT Milk Vanilla 180 ml,UHT Milk,YES (+16.1),YES (+12.1),NO,YES (+24.4),YES (−16.3),4,moderate
+9,Sterilised Milk Flavoured 250 ml,Sterilised Milk,NO (−30.7),NO (+1.5),YES,NO (−30.3),NO (+42.2),0,not seasonal,"C2b YES is noise (May −29.5% to June +32.6%); irregular series, not a Dansal peak"
+10,Set Yoghurt Flavoured 80 g,Yoghurt,NO (+1.1),NO (+3.4)*,NO*,NO (+2.0),NO (−2.9),0,"not seasonal with events; stable without them (Fs 0.76, nb05 @ 573cec1)","Seasonal once the injected events are removed, but the pattern is small (amplitude ~7%), so it still supports no claim at ±5%"
+11,Set Yoghurt Plain 80 g,Yoghurt,YES (+6.4)*,NO (+0.9),NO,YES (+5.1)* (2/3),NO (−3.8)*,2,"stable (weak, Fs 0.57)",Both YES fail at 10%
+12,Cheese Spread 170 g,Processed Cheese,YES (+21.6),YES (+15.7),NO,YES (+16.2),YES (−19.4),4,stable
+13,Processed Cheese 1 kg,Processed Cheese,YES (+21.2),YES (+17.8),NO,YES (+16.2),YES (−19.1),4,stable,"Small rise April→May on average, but in only 1 of 3 years"
+14,Processed Cheese 100 g,Processed Cheese,YES (+29.0),YES (+14.3),NO,YES (+16.2),YES (−21.4),4,stable
+15,Processed Cheese 200 g,Processed Cheese,YES (+34.5),YES (+14.2),NO,YES (+15.6),YES (−22.2),4,moderate
+16,Processed Cheese 50 g,Processed Cheese,YES (+17.4),YES (+13.9),YES (2/3),YES (+14.4),YES (−15.2),4,stable,C2b marginal: rise of only 1.9 points
+17,Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,YES (+31.9),YES (+13.1),NO,YES (+15.5),YES (−26.1),4,stable
+18,Coffee Ice Cream 1 L,Ice Cream,YES (+29.3),YES (+17.6),NO,YES (+12.6),YES (−33.5),4,stable
+19,Fruit & Nut Ice Cream 2 L,Ice Cream,YES (+25.5),YES (+20.0),NO,YES (+16.6),YES (−29.8),4,stable
+20,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,YES (+30.5),YES (+12.8),NO,YES (+10.4),YES (−28.8),4,stable
+21,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,YES (+24.1),YES (+15.7),NO,YES (+16.6),YES (−28.6),4,moderate
+22,Passion Fruit Ice Cream 500 ml,Ice Cream,YES (+25.2),YES (+14.7),NO,YES (+16.9),YES (−22.6),4,stable
+23,Plastic Container (Chocolate) 1 L,Ice Cream,YES (+26.5),YES (+18.8),NO,YES (+10.9),YES (−27.3),4,moderate,"Small rise April→May on average, but in only 1 of 3 years"
+24,Plastic Container (Chocolate) 4 L,Ice Cream,YES (+27.3),YES (+12.6),NO,YES (+17.3),YES (−28.7),4,moderate
+25,Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,YES (+34.3),YES (+17.2),NO,YES (+13.2),YES (−30.5),4,stable
+26,Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,YES (+27.0),YES (+12.1),NO,YES (+13.6),YES (−27.7),4,stable
+27,Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,YES (+28.5),YES (+16.7),NO,YES (+18.6) (2/3),YES (−27.9),4,stable
+28,Real Strawberry Ice Cream 500 ml,Ice Cream,YES (+32.2),YES (+5.7)*,NO,YES (+21.1) (2/3),YES (−29.4),4,moderate
+29,Real Wood Apple Ice Cream 500 ml,Ice Cream,YES (+26.8),YES (+13.0),NO,YES (+18.5),YES (−27.1),4,stable
+30
+31,Summary: products with YES
+32,Section,Products,C1 April peak,C2 May–June elevated,C2b separate May–June peak,C3 December peak,C4 Oct–Nov low
+33,UHT Milk,3,3,3,1,3,3
+34,Sterilised Milk,1,0,0,1,0,0
+35,Yoghurt,2,1,0,0,1,0
+36,Processed Cheese,5,5,5,1,5,5
+37,Ice Cream,13,13,13,0,13,13
+38,Total,24,22,21,3,22,21
+39
+40,Reading
+41,1,"April peak, December peak and October–November low: supported for all UHT, cheese and ice cream products (21–22 of 24), in 3 of 3 years for nearly all."
+42,2,"May–June: elevated in 21 products, but that is the decline after April (April > May > June in 17). A separate peak appears clearly only in UHT Chocolate; Processed Cheese 50 g is marginal; Sterilised Milk is noise. Check how extracts P1-05 to P1-09 word the claim before calling it a disagreement."
+43,3,Sterilised Milk supports no claim and is not seasonal. Set Yoghurt Flavoured also supports no claim: with the injected events removed it is seasonal (Fs 0.76) but its pattern is too small (~7%) to pass ±5%. Set Yoghurt Plain's two YES answers fail at 10%.
+44,4,"Sensitivity: 91 of 96 C1–C4 answers are the same at 3%, 5% and 10%. Lead into festivals: March is above average in 18 products (all ice creams); a November rise before December can't show in monthly data because November is in the rainy-season low."
+45,Source: results/tables/interview_vs_data.csv in the repository (master copy).

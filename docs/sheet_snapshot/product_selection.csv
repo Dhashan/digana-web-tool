@@ -1,0 +1,25 @@
+"# Sheet range: 'Product selection'!A1:K40 (Experiment Log 1LOdlDZ50Iy62R7digRlNW-_tvnaz4mtSt7LzhlYSnB4), exported 2026-12-21 11:15 +0530; row numbers = sheet rows"
+1,Focus products for model comparison (RO1) – selected 19 Dec 2026
+2,"SIMULATED DATA. Purpose: a small set of products for detailed model comparison, plots and the report. All 24 products are still forecast and scored; these 6 are the ones examined and discussed in depth."
+3
+4,Selection criteria (written before choosing)
+5,K1,"Coverage: at least one product from each of the 5 sections (UHT Milk, Sterilised Milk, Yoghurt, Processed Cheese, Ice Cream)."
+6,K2,"Seasonality contrast: include strongly seasonal products (Fs ≥ 0.9, stable) and weak or non-seasonal ones (Fs < 0.64 with events, or 'not seasonal'), using notebook 05 and 08 results."
+7,K3,Volume contrast: include high-volume products (top 5 of 24 by mean monthly sales) and at least one low-volume product (bottom third).
+8,K4,"Perishability contrast: include the short shelf-life product (set yoghurt, 14 days) and long-life products (UHT, cheese, ice cream; batched and stored, theme T5)."
+9,K5,"Test value: prefer products that exercise the tool – an injected event (flag test), a price change (April 2025), or a borderline differencing choice (candidate orders (1,1) vs (0,1) or (0,1) vs (0,0))."
+10,K6,"Keep it to 4–6 products, one per section unless a second adds a contrast the first can't (here: a low-volume, event-affected ice cream)."
+11
+12,Product,Section,Mean monthly sales (rank of 24),"Seasonality (Fs, nb05/08)","Reliability (nb05, events excluded)",Shelf life,Injected event,"Differencing candidates (d, D)",Waste rate %,Criteria met,Why chosen
+13,Set Yoghurt Plain 80 g,Yoghurt,"856,931 (1)",0.57 with events; 0.78 without; small pattern (~10%),stable,Short (14 days),"Aug 2023, Nov 2024, Jul 2025","(0,1); (0,0)",4.29 (0.73 without expired-yoghurt assumption),"K1, K2, K3, K4, K5","Highest-volume product and the only short shelf-life section, so it carries most waste and the expired-yoghurt assumption. Weak seasonality with three injected events tests whether models and flags cope with spikes. Also tests the yoghurt D choice."
+14,UHT Milk Full Cream 450 ml,UHT Milk,"147,634 (5)",0.939,stable,Long,Oct 2024 (surplus held in stock),"(0,1)",0.88,"K1, K2, K3, K4, K5","High-volume, strongly seasonal long-life product with an injected event and the April 2025 price cut (Rs 153 → 136), so it tests forecasting across a price change and a stock-carry event. The clean reference case."
+15,Sterilised Milk Flavoured 250 ml,Sterilised Milk,"36,637 (8)",0.07,not seasonal,Long,none,"(0,0)",0.59,"K1, K2, K5","The only sterilised-milk product and the only non-seasonal one, with an irregular series (month-to-month changes SD 131%). Tests whether seasonal models do worse than a simple baseline; a stress case, not a typical product."
+16,Processed Cheese 100 g,Processed Cheese,"31,218 (9)",0.957,stable,Long,none,"(1,1); (0,1)",0.48,"K1, K2, K4, K5","Strongly and stably seasonal mid-volume cheese with a borderline differencing choice ((1,1) vs (0,1)), so it tests whether the extra difference helps the holdout error."
+17,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,"151,336 (4)",0.973,stable,Long,none,"(0,1)",0.41,"K1, K2, K3, K4","Highest-volume ice cream with one of the strongest seasonal patterns (April peak, November trough), so it shows how well models capture festival seasonality on a large, clean series."
+18,Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,"4,059 (19)",0.93,moderate,Long,Nov 2025 (surplus held in stock),"(1,1); (0,1)",0.38,"K2, K3, K5, K6","Second ice cream added for contrast: low volume, an injected event in the last holdout months, moderate reliability and a borderline differencing choice. Tests small-volume forecasting and an event inside the evaluation window."
+19
+20,Coverage check
+21,Sections,"All 5 covered (Ice Cream twice, for the low-volume contrast)"
+22,Seasonality,"Strong and stable: UHT Full Cream, Cheese 100 g, Ice Cup. Moderate: Mixed Berry. Weak: Yoghurt Plain. Not seasonal: Sterilised Milk."
+23,Volume,"High (top 5): Yoghurt Plain (1), Ice Cup (4), UHT Full Cream (5). Mid: Sterilised Milk (8), Cheese 100 g (9). Low: Mixed Berry (19)."
+24,Perishable vs long-life / test cases,"Short-life: Yoghurt Plain. Events: Yoghurt Plain, UHT Full Cream, Mixed Berry. Price change: UHT Full Cream (and Yoghurt Plain). Borderline differencing: Cheese 100 g, Mixed Berry, Yoghurt Plain."

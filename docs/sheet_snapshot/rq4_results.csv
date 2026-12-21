@@ -1,0 +1,45 @@
+"# Sheet range: 'RQ4 results'!A1:G44 (Experiment Log 1LOdlDZ50Iy62R7digRlNW-_tvnaz4mtSt7LzhlYSnB4), exported 2026-12-21 11:15 +0530; row numbers = sheet rows"
+1,"RQ4 results: change in error from rounding and from shortening, compared with the size of the rounding"
+2,"Post-hoc summary of RUN-012 (notebook 10 @ b0fe5bb, rerun after the Holt-Winters fitting fix; protocol v1.1), computed in RUN-013 (notebook 11 @ f96e5a4). Not pre-specified in protocol section 12. Public reference series (milk, lb per cow, 1962–1975), not MILCO data. Source: docs/rq4_results.md."
+3
+4,1. Size of the rounding (recorded vs clean values)
+5,Rounding,How values are recorded,Mean error (12 short windows),Max error,Distinct values in full series (clean: 142)
+6,25 lb,Nearest 25 lb,0.88%,2.04%,18
+7,5% steps,Nearest 5% step on the log scale,1.20%,2.36%,13
+8
+9,"2. Change in error: MASE ratio against the reference condition (above 1 = less accurate). Median (min–max), then windows worse"
+10,Model,Rounding,a. Shortening (short-clean vs long-clean),"b. Rounding, long history (long-rounded vs long-clean)","c. Rounding, short history (short-rounded vs short-clean)",d. Short and rounded (short-rounded vs long-clean)
+11,Seasonal naive,25 lb,"1.00, 0 of 11","1.06 (0.95–1.22), 9 of 11","1.06 (0.95–1.22), 9 of 12","1.06 (0.95–1.22), 9 of 11"
+12,Seasonal naive,5% steps,"1.00, 0 of 11","1.00 (0.80–2.11), 5 of 11","0.99 (0.80–2.11), 5 of 12","1.00 (0.80–2.11), 5 of 11"
+13,SARIMA,25 lb,"1.09 (0.59–1.86), 7 of 11","1.54 (0.92–1.88), 9 of 11","1.77 (1.14–6.37), 12 of 12","2.32 (1.32–3.76), 11 of 11"
+14,SARIMA,5% steps,"1.09 (0.59–1.86), 7 of 11","1.60 (0.91–2.48), 10 of 11","1.69 (0.97–6.17), 11 of 12","2.13 (1.53–3.64), 11 of 11"
+15,HW-selected,25 lb,"1.13 (0.51–1.94), 7 of 11","1.21 (0.96–1.71), 10 of 11","1.54 (0.96–4.53), 11 of 12","1.95 (1.18–2.30), 11 of 11"
+16,HW-selected,5% steps,"1.13 (0.51–1.94), 7 of 11","1.56 (0.98–1.92), 10 of 11","1.75 (1.05–6.16), 12 of 12","1.91 (1.12–3.13), 11 of 11"
+17,Prophet,25 lb,"0.97 (0.73–1.24), 4 of 11","0.98 (0.87–1.14), 3 of 11","1.00 (0.82–1.14), 6 of 12","0.92 (0.69–1.27), 4 of 11"
+18,Prophet,5% steps,"0.97 (0.73–1.24), 4 of 11","1.01 (0.93–1.04), 6 of 11","1.05 (0.92–1.17), 9 of 12","1.00 (0.73–1.26), 5 of 11"
+19,"Windows 2–12 for a, b and d; windows 1–12 for c (protocol 12.6). Shortening (a) uses clean data, so it is the same for both rounding types. Seasonal naive uses only the value 12 months earlier, so history length cannot change it."
+20
+21,"3. Error change compared with the size of the rounding, and the FR-24 tolerance band (±10%)"
+22,Model,Rounding,e. MAPE points added per 1% rounding error (short history),"f. Same, in MASE units","P95 absolute forecast error, short + rounded","Band margin (10% − P95, points)",Verdict
+23,Seasonal naive,25 lb,0.26,0.29,6.9%,3.1,inside band
+24,Seasonal naive,5% steps,-0.04,-0.02,7.0%,3.0,inside band
+25,SARIMA,25 lb,1.15,0.99,4.5%,5.5,inside band with margin
+26,SARIMA,5% steps,0.55,0.69,4.6%,5.4,inside band with margin
+27,HW-selected,25 lb,0.67,0.56–0.63 (both roundings),3.8%,6.2,inside band with margin
+28,HW-selected,5% steps,0.59,0.56–0.63 (both roundings),4.0%,6.0,inside band with margin
+29,Prophet,25 lb,0.02,0.01,6.5%,3.5,inside band
+30,Prophet,5% steps,0.09,0.10,6.3%,3.7,inside band
+31,"e: near 1 = rounding error passes into forecast error unchanged; below 1 = absorbed; above 1 = amplified. e uses test-month rounding, f uses training-month rounding. Verdict by rule: P95 ≤ 5% = inside band with margin; ≤ 10% = inside band; otherwise band too narrow. Long-history and clean conditions give the same verdict per model."
+32
+33,4. Recording noise in a production-to-sales ratio
+34,Rounding,Largest ratio shift from rounding alone,Forecasts more than 10% off (all conditions),Largest forecast error (all conditions)
+35,25 lb,4.2%,"0 of 3,456",9.2%
+36,5% steps,4.8%,"0 of 3,456",9.2%
+37
+38,5. Evidence for the tolerance band
+39,"1. Rounding passes into SARIMA and Holt-Winters forecast error at most about one-for-one (0.55–1.15 MAPE points per 1% rounding error). It is not amplified: SARIMA's 1.15 is above 1 only for 25 lb, in 7 of 12 windows, and is 0.99 in MASE units."
+40,"2. Shortening alone costs less than rounding (MASE ratio 0.97–1.13). For Holt-Winters it costs about 13%, and not in every window (worse in 7 of 11). Rounding drives most of the loss, and it hurts more with a short history: together they roughly double SARIMA and HW error (1.91–2.32)."
+41,"3. Even with short, rounded records, 95% of SARIMA and HW forecasts are within 3.8–4.6% of the true value, about 5–6 points inside the ±10% band. No forecast in any condition was more than 10% off (largest 9.2%)."
+42,"4. Rounding alone moves a production-to-sales ratio by at most 4.2–4.8%, under half the band. A flag outside 0.90–1.10 is therefore unlikely to come from recording precision or forecast error alone."
+43,"5. Low values of e for Prophet and seasonal naive are not robustness: their baseline error is already larger, which hides the rounding effect."
+44,"Limits: worst forecast error plus worst rounding (about 14%) is a bound, not an observed case. This shows ±10% is wide enough for errors from recording precision, not that it is the right business threshold for MILCO. One public series; windows not independent; post-hoc summary; SARIMA order limitation (RUN-012); MILCO's real recording precision is unknown."

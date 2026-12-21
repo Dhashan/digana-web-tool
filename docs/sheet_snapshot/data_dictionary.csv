@@ -1,0 +1,34 @@
+"# Sheet range: 'Data dictionary'!A1:G38 (Experiment Log 1LOdlDZ50Iy62R7digRlNW-_tvnaz4mtSt7LzhlYSnB4), exported 2026-12-21 11:15 +0530; row numbers = sheet rows"
+1,Data dictionary – Digana monthly dataset (clean)
+2,"SIMULATED DATA. Researcher-constructed in the record structures provided by MILCO Digana's Production, Marketing and Quality & Waste departments. These are not MILCO's records and must not be cited as factory figures."
+3,"File: data/processed/digana_monthly_clean.csv · 864 rows, one row per product per month · 24 products × 36 months, 2023-01-01 to 2025-12-01 · dataset version unified_2023-2025_cost-basis_2026-12-14 · SHA-256 0c698f87063026d2c955747e823fe9b11ea6307e0c1de10a2d8cb8df143976ce · made 18 Dec 2026 by notebooks/03_clean_dataset.ipynb (commit 3eaea6a; dictionary updated at c2af51a after the production checks). All source fields verified against the raw files (notebook 02, 58bd297). Master copy: docs/data_dictionary.md in the repository."
+4,"Value basis: all money values are at cost, 0.68 × the shop price (e.g. UHT Milk Full Cream 450 ml: Rs 153 cost vs Rs 225 shop). They are not revenue, income, profit or margin."
+5,Data rule: damage is already included in waste_units; never add them together.
+6
+7,Column,Description,Type,Unit,Allowed values / range,Missing values,Source file and field
+8,date,First day of the month the row covers,date (yyyy-mm-dd),–,2023-01-01 to 2025-12-01; 1st of each month; 36 dates,none,Derived in notebook 01 from Year + Month
+9,period_type,Grain of the row (decision D-06),text,–,"""month""",none,Derived in notebook 01
+10,year,Calendar year,whole number,–,2023 to 2025,none,Unified Long Format: Year
+11,month,Month name,text,–,12 English month names,none,Unified Long Format: Month
+12,section,Product section,text,–,"Ice Cream, Processed Cheese, Sterilised Milk, UHT Milk, Yoghurt",none,Unified Long Format: Section
+13,product,Product name (without size),text,–,19 distinct values,none,Unified Long Format: Product
+14,size,Pack size,text,–,14 distinct values,none,Unified Long Format: Size
+15,product_id,"Product + "" "" + Size; the product key",text,–,24 distinct values,none,Derived in notebook 01
+16,net_products,"Units produced, net of lab samples and damage",whole number,units,"1,065 to 949,098",none,"Digana_Production_Data_2023–2025.xlsx: Net Products (block sheets) or the single quantity column (Processed Cheese, Ice Cream). Verified: 864/864 match (notebook 02, 58bd297)."
+17,lab_sample,Units taken for laboratory testing,whole number (nullable),units,28 to 720,"648 rows (18 cheese and ice cream products): empty, never 0","Digana_Production_Data_2023–2025.xlsx: Lab Sample. Verified: 216/216 match (notebook 02, 58bd297)."
+18,damage,Units damaged at the factory. Already included in waste_units.,whole number (nullable),units,"49 to 7,676","648 rows (same 18 products): empty, never 0","Digana_Production_Data_2023–2025.xlsx: Damage. Verified: 216/216 match (notebook 02, 58bd297)."
+19,units_sold,Units sold in the month,whole number,units,"1,003 to 930,281",none,Digana_Sales_Data_2023–2025.xlsx: Monthly Quantity (14 Dec 2026 cost-basis version)
+20,unit_cost_rs,Cost per unit (0.68 × shop price),decimal (2 places),Rs per unit,"47.60 to 2,720.00",none,Digana_Sales_Data_2023–2025.xlsx: Unit Value (Rs) (14 Dec cost basis)
+21,sales_cost_rs,"units_sold × unit_cost_rs; cost of goods sold, not revenue",decimal (2 places),Rs,"540,498.00 to 50,086,515.20",none,Digana_Sales_Data_2023–2025.xlsx: Sales Value (Rs) (14 Dec cost basis; recalculated)
+22,waste_units,Units removed as waste in the month (includes damage),whole number,units,"3 to 128,089",none,"Digana_Waste_Data_2023–2025.xlsx: Waste Records Quantity, summed per product-month (14 Dec cost basis)"
+23,waste_cost_rs,waste_units × unit_cost_rs; waste at cost,decimal (2 places),Rs,"2,499.00 to 6,968,041.60",none,"Digana_Waste_Data_2023–2025.xlsx: Waste Records Value (Rs), summed per product-month (14 Dec cost basis; recalculated)"
+24,expired_unsold_units,"Waste units with reason ""Expired (unsold stock)""",whole number,units,"0 to 119,975",none,"Digana_Waste_Data_2023–2025.xlsx: Waste Records rows with that reason, summed per product-month"
+25,data_origin,Label for every row,text,–,"""simulated""",none,Added in notebook 03
+26,dataset_version,Source dataset version,text,–,"""unified_2023-2025_cost-basis_2026-12-14""",none,Added in notebook 03
+27
+28,Known limitations
+29,1,Monthly grain only; the factory's own records are daily.
+30,2,"Demand is censored: unfilled orders aren't recorded, so sales understate demand when supply ran short."
+31,3,"The Unit Values sheets in the waste files are titled ""factory price"" although the values are cost basis."
+32,4,"The 2024 and 2025 production workbooks' Notes sheets are titled ""Ice Cream Production"" (cell A1); contents unaffected. (Production fields themselves are verified against the source files.)"
+33,5,"The Events file holds injected test scenarios, not real MILCO incidents."
