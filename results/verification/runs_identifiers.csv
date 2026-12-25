@@ -1,0 +1,165 @@
+run,sheet_row,column,identifier,kind
+RUN-001,2,Settings,D-06,name or reference
+RUN-003,4,Settings,2026-12-14,date
+RUN-003,4,Metrics,SHA-256,name or reference
+RUN-003,4,Metrics,0c698f87063026d2c955747e823fe9b11ea6307e0c1de10a2d8cb8df143976ce,commit or file hash
+RUN-003,4,Notes,RUN-004,run ID
+RUN-003,4,Notes,2023,year
+RUN-003,4,Notes,2025,year
+RUN-004,5,Settings,2023,year
+RUN-004,5,Settings,2025,year
+RUN-004,5,Notes,RUN-002,run ID
+RUN-005,6,Settings,notebook 03,notebook number
+RUN-005,6,Settings,RUN-004,run ID
+RUN-005,6,Settings,2024,year
+RUN-005,6,Settings,2025,year
+RUN-005,6,Settings,6b52123,commit or file hash
+RUN-005,6,Metrics,SHA-256,name or reference
+RUN-005,6,Metrics,0c698f87063026d2c955747e823fe9b11ea6307e0c1de10a2d8cb8df143976ce,commit or file hash
+RUN-005,6,Metrics,RUN-003,run ID
+RUN-005,6,Notes,RO1,requirement / question name
+RUN-005,6,Notes,notebook 04,notebook number
+RUN-005,6,Notes,RUN-006,run ID
+RUN-005,6,Notes,2023,year
+RUN-005,6,Notes,2025,year
+RUN-006,7,Metrics,2023,year
+RUN-006,7,Metrics,2025,year
+RUN-007,8,Settings,2026,year
+RUN-008,9,Notes,notebook 05,notebook number
+RUN-009,10,Notes,FR-24,requirement / question name
+RUN-010,11,Settings,D = 1,"model label (horizon, differencing, lag)"
+RUN-010,11,Settings,FPP3,name or reference
+RUN-010,11,Metrics,"(0,1)","order label (d, D)"
+RUN-010,11,Metrics,"(1,1)","order label (d, D)"
+RUN-010,11,Metrics,"(0,0)","order label (d, D)"
+RUN-010,11,Metrics,lag-1,"model label (horizon, differencing, lag)"
+RUN-010,11,Metrics,1 L,pack size (part of a product name)
+RUN-010,11,Notes,D = 1,"model label (horizon, differencing, lag)"
+RUN-010,11,Notes,nb05,notebook number
+RUN-010,11,Notes,"(1,1)","order label (d, D)"
+RUN-010,11,Notes,"(0,1)","order label (d, D)"
+RUN-010,11,Notes,"(0,1)","order label (d, D)"
+RUN-010,11,Notes,"(0,0)","order label (d, D)"
+RUN-011,12,Settings,RQ4,requirement / question name
+RUN-011,12,Settings,25 lb,"rounding scheme name (V2a nearest 25 lb, V2b 5% steps)"
+RUN-011,12,Settings,5% steps,"rounding scheme name (V2a nearest 25 lb, V2b 5% steps)"
+RUN-011,12,Settings,1962,year
+RUN-011,12,Settings,1973,year
+RUN-011,12,Notes,v1.1,section reference
+RUN-011,12,Notes,section 12,section reference
+RUN-012,13,Settings,RQ4,requirement / question name
+RUN-012,13,Settings,v1.1,section reference
+RUN-012,13,Settings,"sections 3–8, 10, 12",section reference
+RUN-012,13,Settings,f65809e3,commit or file hash
+RUN-012,13,Settings,…0771f,commit or file hash
+RUN-012,13,Settings,25 lb,"rounding scheme name (V2a nearest 25 lb, V2b 5% steps)"
+RUN-012,13,Settings,5% steps,"rounding scheme name (V2a nearest 25 lb, V2b 5% steps)"
+RUN-012,13,Settings,"(0, 1)","order label (d, D)"
+RUN-012,13,Settings,b0fe5bb,commit or file hash
+RUN-012,13,Metrics,25 lb,"rounding scheme name (V2a nearest 25 lb, V2b 5% steps)"
+RUN-012,13,Metrics,(5%),"rounding scheme name (V2a nearest 25 lb, V2b 5% steps)"
+RUN-012,13,Notes,FPP3,name or reference
+RUN-012,13,Notes,Eq. 5.1,section reference
+RUN-012,13,Notes,441dee7,commit or file hash
+RUN-012,13,Notes,RUN-014,run ID
+RUN-012,13,Notes,b0fe5bb,commit or file hash
+RUN-012,13,Notes,1962,year
+RUN-012,13,Notes,1973,year
+RUN-013,14,Settings,RUN-012,run ID
+RUN-013,14,Settings,b0fe5bb,commit or file hash
+RUN-013,14,Settings,441dee7,commit or file hash
+RUN-013,14,Settings,v1.1,section reference
+RUN-013,14,Settings,section 12,section reference
+RUN-013,14,Settings,FR-24,requirement / question name
+RUN-013,14,Metrics,25 lb,"rounding scheme name (V2a nearest 25 lb, V2b 5% steps)"
+RUN-013,14,Metrics,(5%),"rounding scheme name (V2a nearest 25 lb, V2b 5% steps)"
+RUN-013,14,Notes,25 lb,"rounding scheme name (V2a nearest 25 lb, V2b 5% steps)"
+RUN-014,15,Settings,RQ1,requirement / question name
+RUN-014,15,Settings,v1.0,section reference
+RUN-014,15,Settings,2024,year
+RUN-014,15,Settings,2025,year
+RUN-014,15,Settings,h = 1,"model label (horizon, differencing, lag)"
+RUN-014,15,Settings,h = 3,"model label (horizon, differencing, lag)"
+RUN-014,15,Settings,2025,year
+RUN-014,15,Settings,AT-04,requirement / question name
+RUN-014,15,Settings,a9b8665,commit or file hash
+RUN-014,15,Settings,rule 9.1/9.5,section reference
+RUN-014,15,Settings,h = 1,"model label (horizon, differencing, lag)"
+RUN-014,15,Metrics,h = 1,"model label (horizon, differencing, lag)"
+RUN-014,15,Metrics,AT-04,requirement / question name
+RUN-014,15,Notes,FR-21,requirement / question name
+RUN-014,15,Notes,AT-04,requirement / question name
+RUN-014,15,Notes,AT-04,requirement / question name
+RUN-014,15,Notes,RQ4,requirement / question name
+RUN-015,16,Settings,RQ1,requirement / question name
+RUN-015,16,Settings,h = 1,"model label (horizon, differencing, lag)"
+RUN-015,16,Settings,FPP3,name or reference
+RUN-015,16,Settings,FPP3,name or reference
+RUN-015,16,Settings,protocol 4.2,section reference
+RUN-015,16,Settings,v1.0,section reference
+RUN-015,16,Metrics,nb12,notebook number
+RUN-015,16,Notes,h = 3,"model label (horizon, differencing, lag)"
+RUN-015,16,Notes,RUN-007,run ID
+RUN-016,17,Settings,RUN-014,run ID
+RUN-016,17,Settings,v1.2,section reference
+RUN-016,17,Settings,section 13,section reference
+RUN-016,17,Settings,21 Dec 2026,date
+RUN-016,17,Settings,"(0,0)","order label (d, D)"
+RUN-016,17,Settings,RQ1,requirement / question name
+RUN-016,17,Settings,RUN-014,run ID
+RUN-016,17,Metrics,h = 3,"model label (horizon, differencing, lag)"
+RUN-016,17,Metrics,h = 3,"model label (horizon, differencing, lag)"
+RUN-016,17,Notes,RUN-014,run ID
+RUN-016,17,Notes,RUN-008,run ID
+RUN-017,18,Settings,FR-24,requirement / question name
+RUN-017,18,Settings,h = 1,"model label (horizon, differencing, lag)"
+RUN-017,18,Settings,RUN-014,run ID
+RUN-017,18,Settings,2025,year
+RUN-017,18,Metrics,2025,year
+RUN-017,18,Metrics,2025,year
+RUN-017,18,Metrics,2023,year
+RUN-017,18,Metrics,2025,year
+RUN-017,18,Metrics,RUN-009,run ID
+RUN-017,18,Metrics,2025,year
+RUN-017,18,Notes,AT-05,requirement / question name
+RUN-017,18,Notes,AT-24,requirement / question name
+RUN-018,19,Settings,FR-24,requirement / question name
+RUN-018,19,Settings,459a59a,commit or file hash
+RUN-018,19,Settings,2025,year
+RUN-018,19,Settings,2025,year
+RUN-018,19,Metrics,2023,year
+RUN-018,19,Metrics,2025,year
+RUN-018,19,Metrics,2025,year
+RUN-018,19,Metrics,RUN-017,run ID
+RUN-019,20,Settings,FR-24,requirement / question name
+RUN-019,20,Settings,e509323,commit or file hash
+RUN-019,20,Settings,0c698f87,commit or file hash
+RUN-019,20,Settings,2025,year
+RUN-019,20,Settings,2026,year
+RUN-019,20,Settings,170 g,pack size (part of a product name)
+RUN-019,20,Settings,2025,year
+RUN-019,20,Settings,500 ml,pack size (part of a product name)
+RUN-019,20,Settings,2025,year
+RUN-019,20,Settings,80 ml,pack size (part of a product name)
+RUN-019,20,Settings,2025,year
+RUN-019,20,Settings,RUN-014,run ID
+RUN-019,20,Settings,h = 1,"model label (horizon, differencing, lag)"
+RUN-019,20,Metrics,FR-24,requirement / question name
+RUN-019,20,Notes,2025,year
+RUN-019,20,Notes,SHA-256,name or reference
+RUN-019,20,Notes,573fff35,commit or file hash
+RUN-020,21,Settings,RUN-014,run ID
+RUN-020,21,Settings,protocol 9.3,section reference
+RUN-020,21,Settings,h = 1,"model label (horizon, differencing, lag)"
+RUN-020,21,Settings,h = 3,"model label (horizon, differencing, lag)"
+RUN-020,21,Settings,(10),notebook number
+RUN-020,21,Settings,Demšar 2006,name or reference
+RUN-020,21,Metrics,h = 1,"model label (horizon, differencing, lag)"
+RUN-020,21,Metrics,h = 3,"model label (horizon, differencing, lag)"
+RUN-020,21,Metrics,h = 1,"model label (horizon, differencing, lag)"
+RUN-020,21,Metrics,h = 3,"model label (horizon, differencing, lag)"
+RUN-020,21,Metrics,h = 3,"model label (horizon, differencing, lag)"
+RUN-020,21,Metrics,h = 1,"model label (horizon, differencing, lag)"
+RUN-020,21,Notes,rule 9.1,section reference
+RUN-020,21,Notes,h = 3,"model label (horizon, differencing, lag)"
+RUN-020,21,Notes,RUN-015,run ID

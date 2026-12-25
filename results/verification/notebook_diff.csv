@@ -1,0 +1,100 @@
+notebook,kind,class,detail
+01_reshape_unified.ipynb,summary,"execution metadata (execution counts, timestamps) differs in every notebook","0 printed lines differ; 0 images before, 0 after, 0 byte-identical; new cells []; edited cells []"
+02_data_quality.ipynb,summary,"execution metadata (execution counts, timestamps) differs in every notebook","0 printed lines differ; 0 images before, 0 after, 0 byte-identical; new cells []; edited cells []"
+03_clean_dataset.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)",- **Made:** 18 Dec 2026
+03_clean_dataset.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)",- **Made:** 25 Dec 2026
+03_clean_dataset.ipynb,summary,"execution metadata (execution counts, timestamps) differs in every notebook","2 printed lines differ; 0 images before, 0 after, 0 byte-identical; new cells []; edited cells []"
+04_trends_by_section.ipynb,summary,"execution metadata (execution counts, timestamps) differs in every notebook","0 printed lines differ; 3 images before, 3 after, 3 byte-identical; new cells []; edited cells []"
+05_product_decomposition.ipynb,summary,"execution metadata (execution counts, timestamps) differs in every notebook","0 printed lines differ; 3 images before, 3 after, 3 byte-identical; new cells []; edited cells []"
+06_interview_vs_data.ipynb,summary,"execution metadata (execution counts, timestamps) differs in every notebook","0 printed lines differ; 1 images before, 1 after, 1 byte-identical; new cells []; edited cells []"
+07_ratio_and_waste.ipynb,summary,"execution metadata (execution counts, timestamps) differs in every notebook","0 printed lines differ; 6 images before, 6 after, 6 byte-identical; new cells []; edited cells []"
+08_stationarity.ipynb,summary,"execution metadata (execution counts, timestamps) differs in every notebook","0 printed lines differ; 1 images before, 1 after, 1 byte-identical; new cells []; edited cells []"
+09_reference_versions.ipynb,summary,"execution metadata (execution counts, timestamps) differs in every notebook","0 printed lines differ; 1 images before, 1 after, 1 byte-identical; new cells []; edited cells []"
+10_rq4_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)","Run on top of commit: 7894fff2af70f595ed5f0fa89c4ccf024ed2a52b | protocol v1.1 | {'pandas': '3.1.2', 'numpy': '2.5.5', 'scipy': '1.18.1', 'statsmodels': '0.15.0', 'prophet': '1.6.0', 'joblib': '1.6.0'}"
+10_rq4_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)","Run on top of commit: 76e0c0392047fb7590bdce9d2dccbe50a95671df | protocol v1.1 | {'pandas': '3.1.2', 'numpy': '2.5.5', 'scipy': '1.18.1', 'statsmodels': '0.15.0', 'prophet': '1.6.0', 'joblib': '1.6.0'}"
+10_rq4_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)","32 cores, 3.7 GB free memory → 9 parallel jobs"
+10_rq4_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)","32 cores, 4.8 GB free memory → 12 parallel jobs"
+10_rq4_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)",  6/6 done after 234 s
+10_rq4_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)","Trial: 234 s of fitting, 3.3 s per origin. Estimate for all 936 origins: 51 min on one core, about 6 min on 9"
+10_rq4_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)","All other blocks: 69 blocks, 0 from the cache, 9 jobs"
+10_rq4_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)",  10/69 done after 90 s
+10_rq4_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)",  20/69 done after 127 s
+10_rq4_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)",  30/69 done after 170 s
+10_rq4_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)",  40/69 done after 221 s
+10_rq4_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)",  50/69 done after 259 s
+10_rq4_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)",  60/69 done after 313 s
+10_rq4_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)",  69/69 done after 351 s
+10_rq4_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)",Fitting time: 54.1 core-minutes; wall time in this run: 9.8 min
+10_rq4_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)",  6/6 done after 313 s
+10_rq4_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)","Trial: 313 s of fitting, 4.3 s per origin. Estimate for all 936 origins: 68 min on one core, about 6 min on 12"
+10_rq4_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)","All other blocks: 69 blocks, 0 from the cache, 12 jobs"
+10_rq4_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)",  10/69 done after 109 s
+10_rq4_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)",  20/69 done after 123 s
+10_rq4_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)",  30/69 done after 176 s
+10_rq4_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)",  40/69 done after 229 s
+10_rq4_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)",  50/69 done after 274 s
+10_rq4_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)",  60/69 done after 330 s
+10_rq4_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)",  69/69 done after 366 s
+10_rq4_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)",Fitting time: 72.5 core-minutes; wall time in this run: 11.3 min
+10_rq4_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)",Notebook run time: 9.8 min
+10_rq4_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)",Notebook run time: 11.4 min
+10_rq4_models.ipynb,summary,"execution metadata (execution counts, timestamps) differs in every notebook","28 printed lines differ; 2 images before, 2 after, 2 byte-identical; new cells []; edited cells []"
+11_rq4_results_table.ipynb,summary,"execution metadata (execution counts, timestamps) differs in every notebook","0 printed lines differ; 2 images before, 2 after, 2 byte-identical; new cells []; edited cells []"
+12_rq1_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)","Run on top of commit: b0fe5bbf141dcb1d05e58f7d93f0e533b1d6891f | protocol v1.0 | {'pandas': '3.1.2', 'numpy': '2.5.5', 'scipy': '1.18.1', 'statsmodels': '0.15.0', 'prophet': '1.6.0', 'joblib': '1.6.0'}"
+12_rq1_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)",src/models.py SHA-256: 4735d8f2d94e689c662e0ba66888dd132b5fdd1e565505aaa64afd2a5243da5a
+12_rq1_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)","Run on top of commit: 76e0c0392047fb7590bdce9d2dccbe50a95671df | protocol v1.0 | {'pandas': '3.1.2', 'numpy': '2.5.5', 'scipy': '1.18.1', 'statsmodels': '0.15.0', 'prophet': '1.6.0', 'joblib': '1.6.0'}"
+12_rq1_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)",src/models.py SHA-256: a87569685b2bd5ccfdaec282e6165a0ac9f608096a7aeb64ad8b001a667df7c9
+12_rq1_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)","32 cores, 3.0 GB free memory → 7 parallel jobs"
+12_rq1_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)","32 cores, 5.3 GB free memory → 13 parallel jobs"
+12_rq1_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)",  1/1 done after 94 s
+12_rq1_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)","Trial: 7.8 s per origin. Estimate for all 312 origins: 41 min on one core, about 6 min on 7"
+12_rq1_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)","All other blocks: 47 blocks, 0 from the cache, 7 jobs"
+12_rq1_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)",  8/47 done after 87 s
+12_rq1_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)",  16/47 done after 134 s
+12_rq1_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)",  24/47 done after 155 s
+12_rq1_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)",  32/47 done after 161 s
+12_rq1_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)",  40/47 done after 169 s
+12_rq1_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)",  47/47 done after 192 s
+12_rq1_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)",Fitting time: 22.2 core-minutes; wall time in this run: 4.8 min
+12_rq1_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)",  1/1 done after 140 s
+12_rq1_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)","Trial: 11.7 s per origin. Estimate for all 312 origins: 61 min on one core, about 5 min on 13"
+12_rq1_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)","All other blocks: 47 blocks, 0 from the cache, 13 jobs"
+12_rq1_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)",  8/47 done after 73 s
+12_rq1_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)",  16/47 done after 103 s
+12_rq1_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)",  24/47 done after 114 s
+12_rq1_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)",  32/47 done after 123 s
+12_rq1_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)",  40/47 done after 131 s
+12_rq1_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)",  47/47 done after 172 s
+12_rq1_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)",Fitting time: 31.7 core-minutes; wall time in this run: 5.2 min
+12_rq1_models.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)",Notebook run time: 4.8 min
+12_rq1_models.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)",Notebook run time: 5.3 min
+12_rq1_models.ipynb,summary,"execution metadata (execution counts, timestamps) differs in every notebook","28 printed lines differ; 2 images before, 2 after, 2 byte-identical; new cells []; edited cells []"
+13_best_model_diagnostics.ipynb,printed line added,expected: notebook 13 check cell / Run notes,Changed for the full rerun of 25 Dec 2026:
+13_best_model_diagnostics.ipynb,printed line added,expected: notebook 13 check cell / Run notes,"- *Check on `src/models.py`.* Commit 430559c gave `sarima()` an optional `exog` argument after this notebook was first run, so the check on `src/models.py` now names 430559c instead of 7894fff. The cell after the setup refits every SARIMA and SARIMA-alt forecast of RUN-014 without `exog` and stops u"
+13_best_model_diagnostics.ipynb,printed line removed,expected: notebook 13 check cell / Run notes,  4735d8f2d94e689c662e0ba66888dd132b5fdd1e565505aaa64afd2a5243da5a  src/models.py
+13_best_model_diagnostics.ipynb,printed line added,expected: notebook 13 check cell / Run notes,  a87569685b2bd5ccfdaec282e6165a0ac9f608096a7aeb64ad8b001a667df7c9  src/models.py
+13_best_model_diagnostics.ipynb,printed line removed,expected: notebook 13 check cell / Run notes,PASS the RQ1 tables and src/models.py are the ones committed with RUN-014 (7894fff)
+13_best_model_diagnostics.ipynb,printed line added,expected: notebook 13 check cell / Run notes,PASS the RQ1 tables are the ones committed with RUN-014 (7894fff)
+13_best_model_diagnostics.ipynb,printed line added,expected: notebook 13 check cell / Run notes,PASS src/models.py is the version committed in 430559c
+13_best_model_diagnostics.ipynb,printed line added,expected: notebook 13 check cell / Run notes,"PASS sarima() without exog: all 1216 saved SARIMA and SARIMA-alt forecasts are reproduced (416 fits, 6 decimals), with the same orders"
+13_best_model_diagnostics.ipynb,printed line added,expected: notebook 13 check cell / Run notes,     largest difference: 0.0e+00
+13_best_model_diagnostics.ipynb,printed line removed,expected: notebook 13 check cell / Run notes,PASS the RQ1 tables are still unchanged
+13_best_model_diagnostics.ipynb,printed line added,expected: notebook 13 check cell / Run notes,PASS the RQ1 tables and src/models.py are still unchanged
+13_best_model_diagnostics.ipynb,summary,"execution metadata (execution counts, timestamps) differs in every notebook","11 printed lines differ; 3 images before, 3 after, 3 byte-identical; new cells ['nb13-sarima-check']; edited cells ['nb13-01', 'nb13-02', 'nb13-13']"
+14_festival_ablation.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)","26 blocks, 0 from the cache, 9 jobs"
+14_festival_ablation.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)",  10/26 done after 5 s
+14_festival_ablation.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)",  20/26 done after 7 s
+14_festival_ablation.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)",  26/26 done after 57 s
+14_festival_ablation.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)",Fitting time: 2.1 core-minutes
+14_festival_ablation.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)","26 blocks, 0 from the cache, 12 jobs"
+14_festival_ablation.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)",  10/26 done after 8 s
+14_festival_ablation.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)",  20/26 done after 12 s
+14_festival_ablation.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)",  26/26 done after 92 s
+14_festival_ablation.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)",Fitting time: 4.1 core-minutes
+14_festival_ablation.ipynb,printed line removed,"expected: run information (commit, timing, memory, jobs, input hash, date)",Notebook run time: 1.0 min
+14_festival_ablation.ipynb,printed line added,"expected: run information (commit, timing, memory, jobs, input hash, date)",Notebook run time: 1.6 min
+14_festival_ablation.ipynb,summary,"execution metadata (execution counts, timestamps) differs in every notebook","12 printed lines differ; 1 images before, 1 after, 1 byte-identical; new cells []; edited cells []"
+15_production_deviation.ipynb,summary,"execution metadata (execution counts, timestamps) differs in every notebook","0 printed lines differ; 2 images before, 2 after, 2 byte-identical; new cells []; edited cells []"
+16_band_sensitivity.ipynb,summary,"execution metadata (execution counts, timestamps) differs in every notebook","0 printed lines differ; 2 images before, 2 after, 2 byte-identical; new cells []; edited cells []"
+17_shortfall_band_decision.ipynb,summary,"execution metadata (execution counts, timestamps) differs in every notebook","0 printed lines differ; 2 images before, 2 after, 2 byte-identical; new cells []; edited cells []"
+18_model_comparison.ipynb,summary,"execution metadata (execution counts, timestamps) differs in every notebook","0 printed lines differ; 2 images before, 2 after, 2 byte-identical; new cells []; edited cells []"

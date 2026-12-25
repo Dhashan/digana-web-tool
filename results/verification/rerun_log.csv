@@ -1,0 +1,19 @@
+notebook,start,end,runtime_s,result
+01_reshape_unified.ipynb,2026-12-25 22:36:11,2026-12-25 22:36:19,7.9,PASS
+02_data_quality.ipynb,2026-12-25 22:36:19,2026-12-25 22:36:25,6.5,PASS
+03_clean_dataset.ipynb,2026-12-25 22:36:25,2026-12-25 22:36:30,4.5,PASS
+04_trends_by_section.ipynb,2026-12-25 22:36:30,2026-12-25 22:36:39,8.9,PASS
+05_product_decomposition.ipynb,2026-12-25 22:36:39,2026-12-25 22:37:04,25.1,PASS
+06_interview_vs_data.ipynb,2026-12-25 22:37:04,2026-12-25 22:37:11,7.4,PASS
+07_ratio_and_waste.ipynb,2026-12-25 22:37:11,2026-12-25 22:37:22,10.4,PASS
+08_stationarity.ipynb,2026-12-25 22:37:22,2026-12-25 22:37:30,7.9,PASS
+09_reference_versions.ipynb,2026-12-25 22:37:30,2026-12-25 22:37:35,5.8,PASS
+10_rq4_models.ipynb,2026-12-25 22:37:35,2026-12-25 22:49:04,688.6,PASS
+11_rq4_results_table.ipynb,2026-12-25 22:49:04,2026-12-25 22:49:10,5.8,PASS
+12_rq1_models.ipynb,2026-12-25 22:49:10,2026-12-25 22:54:33,323.4,PASS
+13_best_model_diagnostics.ipynb,2026-12-25 22:54:33,2026-12-25 22:59:48,314.8,PASS
+14_festival_ablation.ipynb,2026-12-25 22:59:48,2026-12-25 23:01:29,101.0,PASS
+15_production_deviation.ipynb,2026-12-25 23:01:29,2026-12-25 23:01:37,7.6,PASS
+16_band_sensitivity.ipynb,2026-12-25 23:01:37,2026-12-25 23:01:43,6.1,PASS
+17_shortfall_band_decision.ipynb,2026-12-25 23:01:43,2026-12-25 23:01:49,6.4,PASS
+18_model_comparison.ipynb,2026-12-25 23:01:49,2026-12-25 23:02:00,10.3,PASS
