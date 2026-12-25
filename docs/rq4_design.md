@@ -12,7 +12,7 @@ They follow the evaluation protocol, `docs/evaluation_protocol.md` ([evaluation_
 | Input file | `data/raw/Reference_Monthly_Milk_Production_1962-1975.xlsx` |
 | SHA-256 | `287c07b2035e420e47f8e27c2e255b095414464e82d8d66dcd36e7fac71ed506` |
 | Notebook | `notebooks/09_reference_versions.ipynb` |
-| Run on top of commit | `a9886f026c56238751397db76bc95a61b82c2de5` |
+| Run on top of commit | `76e0c0392047fb7590bdce9d2dccbe50a95671df` |
 | Notebook's own commit | `git log -1 --format=%H -- notebooks/09_reference_versions.ipynb` (a commit can't contain its own hash) |
 | Range and mean | 553 to 969 lb, mean 754.7 lb |
 

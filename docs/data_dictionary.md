@@ -8,7 +8,7 @@
 - **Date range:** 2023-01-01 to 2025-12-01 (36 months, 24 products)
 - **Dataset version:** `unified_2023-2025_cost-basis_2026-12-14`
 - **SHA-256 of the clean CSV:** `0c698f87063026d2c955747e823fe9b11ea6307e0c1de10a2d8cb8df143976ce`
-- **Made:** 18 Dec 2026
+- **Made:** 25 Dec 2026
 - **Made by:** `notebooks/03_clean_dataset.ipynb`
 
 **Value basis.** All money values are at cost: 0.68 × the shop price (e.g. UHT Milk Full Cream 450 ml: Rs 153 cost vs Rs 225 shop). They are not revenue, income, profit or margin.

@@ -5,6 +5,8 @@ top of commit `76e0c03`, from a clean tree: the earlier 21 Dec rerun is kept in 
 clean rerun". All caches under `results/cache/` were deleted before the rerun. No analysis code or protocol setting was
 changed. The only edit is notebook 13's check (see below).
 
+Rerun executed 25 Dec 2026; the commit message's 21 Dec refers to the snapshot date.
+
 ## 1. Rerun log
 
 Each notebook ran in a new `digana-venv` kernel ("Python (Digana .venv)") with `jupyter nbconvert --execute --inplace`,
