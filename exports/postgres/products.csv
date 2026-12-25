@@ -1,0 +1,25 @@
+product_key,product,size,section,shelf_life,unit_cost_rs,best_model,default_model,data_origin
+Cheese Spread 170 g,Cheese Spread,170 g,Processed Cheese,long,564.40,Prophet,HW-selected,simulated
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Coffee & Cookies with Dark Chocolate Ice Cream,500 ml,Ice Cream,long,414.80,HW-selected,HW-selected,simulated
+Coffee Ice Cream 1 L,Coffee Ice Cream,1 L,Ice Cream,long,578.00,HW-selected,HW-selected,simulated
+Fruit & Nut Ice Cream 2 L,Fruit & Nut Ice Cream,2 L,Ice Cream,long,1224.00,HW-selected,HW-selected,simulated
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cup (Vanilla/Strawberry/Chocolate),80 ml,Ice Cream,long,68.00,HW-selected,HW-selected,simulated
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Mixed Berry with White Chocolate Chips Ice Cream,500 ml,Ice Cream,long,414.80,seasonal naive,HW-selected,simulated
+Passion Fruit Ice Cream 500 ml,Passion Fruit Ice Cream,500 ml,Ice Cream,long,408.00,HW-selected,HW-selected,simulated
+Plastic Container (Chocolate) 1 L,Plastic Container (Chocolate),1 L,Ice Cream,long,442.00,HW-selected,HW-selected,simulated
+Plastic Container (Chocolate) 4 L,Plastic Container (Chocolate),4 L,Ice Cream,long,1604.80,seasonal naive,HW-selected,simulated
+Plastic Container (Vanilla/Strawberry) 1 L,Plastic Container (Vanilla/Strawberry),1 L,Ice Cream,long,476.00,seasonal naive,HW-selected,simulated
+Plastic Container (Vanilla/Strawberry) 4 L,Plastic Container (Vanilla/Strawberry),4 L,Ice Cream,long,1489.20,HW-selected,HW-selected,simulated
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Plastic Container (Vanilla/Strawberry/Chocolate),500 ml,Ice Cream,long,217.60,HW-selected,HW-selected,simulated
+Processed Cheese 1 kg,Processed Cheese,1 kg,Processed Cheese,long,2720.00,HW-selected,HW-selected,simulated
+Processed Cheese 100 g,Processed Cheese,100 g,Processed Cheese,long,323.00,HW-selected,HW-selected,simulated
+Processed Cheese 200 g,Processed Cheese,200 g,Processed Cheese,long,612.00,HW-selected,HW-selected,simulated
+Processed Cheese 50 g,Processed Cheese,50 g,Processed Cheese,long,170.00,HW-selected,HW-selected,simulated
+Real Strawberry Ice Cream 500 ml,Real Strawberry Ice Cream,500 ml,Ice Cream,long,414.80,HW-selected,HW-selected,simulated
+Real Wood Apple Ice Cream 500 ml,Real Wood Apple Ice Cream,500 ml,Ice Cream,long,414.80,HW-selected,HW-selected,simulated
+Set Yoghurt Flavoured 80 g,Set Yoghurt Flavoured,80 g,Yoghurt,short,47.60,Prophet,HW-selected,simulated
+Set Yoghurt Plain 80 g,Set Yoghurt Plain,80 g,Yoghurt,short,47.60,Prophet,HW-selected,simulated
+Sterilised Milk Flavoured 250 ml,Sterilised Milk Flavoured,250 ml,Sterilised Milk,long,51.00,seasonal naive,HW-selected,simulated
+UHT Milk Chocolate 180 ml,UHT Milk Chocolate,180 ml,UHT Milk,long,81.60,Prophet,HW-selected,simulated
+UHT Milk Full Cream 450 ml,UHT Milk Full Cream,450 ml,UHT Milk,long,136.00,HW-selected,HW-selected,simulated
+UHT Milk Vanilla 180 ml,UHT Milk Vanilla,180 ml,UHT Milk,long,81.60,seasonal naive,HW-selected,simulated
