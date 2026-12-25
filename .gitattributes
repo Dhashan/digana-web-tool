@@ -1,2 +1,4 @@
 *.ipynb text eol=lf
 *.py text eol=lf
+exports/** -text
+models/** binary

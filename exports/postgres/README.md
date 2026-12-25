@@ -33,7 +33,7 @@ psql -d digana -v ON_ERROR_STOP=1 -f schema.sql
 - **Shelf life** is a category. `short` means yoghurt, the only section with expired unsold stock in the data. `long` means every other section. No data file gives shelf life in days.
 - **Format.** UTF-8, comma-separated, header row, ISO dates, empty string for NULL, booleans `true`/`false`. Forecast units and money have 2 decimals; actual and production units are whole; `ratio` has 6 decimals and `deviation_pct` 4.
 - **Cost basis.** Money is at cost (0.68 × the shop price), not revenue.
-- `created_at` is the time of the run, so the CSV hashes below change whenever the notebook is rerun, even if no value changes.
+- `created_at` is the RUN-022 export time and the commit above is the one RUN-022 ran on. Both are fixed in the notebook (`RUN_TIMESTAMP`, `RUN_COMMIT`), so a rerun gives byte-identical files.
 
 ## SHA-256
 
