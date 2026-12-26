@@ -71,9 +71,9 @@ Each row is a product (the six focus products first, in bold, then by section); 
 
 ### Figure 6.2
 
-**Figure 6.2.** One-month-ahead forecasts for 2025 with 80% prediction intervals, six focus products. Researcher-simulated data in MILCO record structures.
+**Figure 6.2.** One-month-ahead forecasts for 2025 with 80% prediction intervals, six focus products. Intervals below zero are shown clipped at zero. Researcher-simulated data in MILCO record structures.
 
-Black is actual units sold from January 2024; coloured lines are the 12 rolling one-month-ahead forecasts of each product's best model and of the default HW-selected, with their own 80% intervals shaded. Ice Cup and Mixed Berry are shortened names; the dotted line marks the first forecast origin (December 2024).
+Black is actual units sold from January 2024; coloured lines are the 12 rolling one-month-ahead forecasts of each product's best model and of the default HW-selected, with their own 80% intervals shaded; red dots on the units-sold line mark injected event months. Ice Cup and Mixed Berry are shortened names; the dotted line marks the first forecast origin (December 2024).
 
 - File: `report/figures/fig_6_02_forecasts_2025_focus.png` (data: `report/figures/fig_6_02_forecasts_2025_focus_data.csv`)
 - Source: `12_rq1_models.ipynb`, RUN-014; section 6.1 Forecast accuracy (RQ1); main
@@ -145,7 +145,7 @@ Panel (a) shows the share of injected over-production events that each check fla
 
 **Figure 6.10.** FR-24 band decision: false alarms and the decision-rule criteria for bands ±5% to ±15%, with three injected shortfall scenarios in 2025. Descriptive; design and rule fixed before the draw, not part of the evaluation protocol (RUN-019). The band result is consistent with ±10% on simulated data; not validated for MILCO. Researcher-simulated data in MILCO record structures.
 
-Panel (a) counts false alarms per band; panel (b) shows which criteria each band meets: catch all 9 over-production events and both shortfalls S1 and S2 against sales, with no false alarms. Bands ±7% to ±10% qualify and ±10% is kept; the S3 stockout is invisible against sales and only the forecast check shows it.
+Panel (a) shows false alarms per 100 other product-months (not events or shortfall months) for each band; panel (b) shows which criteria each band meets: catch all 9 over-production events and both shortfalls S1 and S2 against sales, with no false alarms. Bands ±7% to ±10% qualify and ±10% is kept; the S3 stockout is invisible against sales and only the forecast check shows it.
 
 - File: `report/figures/fig_6_10_band_decision.png` (data: `report/figures/fig_6_10_band_decision_data.csv`)
 - Source: `17_shortfall_band_decision.ipynb`, RUN-019; section 6.6 Production deviation flags (FR-24); main
