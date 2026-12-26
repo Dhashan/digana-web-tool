@@ -1,0 +1,289 @@
+product,month,r_sales,r_fc_hw,flag_sales,flag_fc_hw,event_flag
+Cheese Spread 170 g,2025-01-01,0.965197,0.90774,within,within,False
+Cheese Spread 170 g,2025-02-01,1.021165,0.943484,within,within,False
+Cheese Spread 170 g,2025-03-01,1.032682,1.036039,within,within,False
+Cheese Spread 170 g,2025-04-01,0.962794,1.042771,within,within,False
+Cheese Spread 170 g,2025-05-01,1.046899,0.95246,within,within,False
+Cheese Spread 170 g,2025-06-01,1.017853,1.00586,within,within,False
+Cheese Spread 170 g,2025-07-01,0.984342,0.983657,within,within,False
+Cheese Spread 170 g,2025-08-01,0.993849,1.018479,within,within,False
+Cheese Spread 170 g,2025-09-01,0.972459,1.01305,within,within,False
+Cheese Spread 170 g,2025-10-01,1.05501,0.968432,within,within,False
+Cheese Spread 170 g,2025-11-01,1.052397,1.073893,within,within,False
+Cheese Spread 170 g,2025-12-01,0.988631,0.973962,within,within,False
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-01-01,1.000701,1.021275,within,within,False
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-02-01,1.0,1.025136,within,within,False
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-03-01,1.0429,0.967188,within,within,False
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-04-01,0.989516,0.999112,within,within,False
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-05-01,0.986446,0.966827,within,within,False
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-06-01,1.050797,1.044166,within,within,False
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-07-01,0.976131,1.062715,within,within,False
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-08-01,1.015536,1.038517,within,within,False
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-09-01,0.968433,0.956816,within,within,False
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-10-01,1.021683,0.921402,within,within,False
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-11-01,1.25,0.978593,over,within,True
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,2025-12-01,1.027032,1.09868,within,within,False
+Coffee Ice Cream 1 L,2025-01-01,0.971103,0.990676,within,within,False
+Coffee Ice Cream 1 L,2025-02-01,0.978327,0.947267,within,within,False
+Coffee Ice Cream 1 L,2025-03-01,1.013743,0.975669,within,within,False
+Coffee Ice Cream 1 L,2025-04-01,0.988748,0.985364,within,within,False
+Coffee Ice Cream 1 L,2025-05-01,0.969998,0.997561,within,within,False
+Coffee Ice Cream 1 L,2025-06-01,1.055143,1.036254,within,within,False
+Coffee Ice Cream 1 L,2025-07-01,1.018095,0.99711,within,within,False
+Coffee Ice Cream 1 L,2025-08-01,1.03979,0.949334,within,within,False
+Coffee Ice Cream 1 L,2025-09-01,0.988529,0.992769,within,within,False
+Coffee Ice Cream 1 L,2025-10-01,1.052777,0.999066,within,within,False
+Coffee Ice Cream 1 L,2025-11-01,1.063597,0.999744,within,within,False
+Coffee Ice Cream 1 L,2025-12-01,0.995067,0.976568,within,within,False
+Fruit & Nut Ice Cream 2 L,2025-01-01,0.980321,0.971788,within,within,False
+Fruit & Nut Ice Cream 2 L,2025-02-01,1.000326,0.94376,within,within,False
+Fruit & Nut Ice Cream 2 L,2025-03-01,1.044458,1.023709,within,within,False
+Fruit & Nut Ice Cream 2 L,2025-04-01,1.060062,0.968906,within,within,False
+Fruit & Nut Ice Cream 2 L,2025-05-01,1.009286,1.01214,within,within,False
+Fruit & Nut Ice Cream 2 L,2025-06-01,0.955174,0.99768,within,within,False
+Fruit & Nut Ice Cream 2 L,2025-07-01,1.06179,0.974156,within,within,False
+Fruit & Nut Ice Cream 2 L,2025-08-01,1.01626,0.9983,within,within,False
+Fruit & Nut Ice Cream 2 L,2025-09-01,0.962077,0.970616,within,within,False
+Fruit & Nut Ice Cream 2 L,2025-10-01,1.062142,0.9688,within,within,False
+Fruit & Nut Ice Cream 2 L,2025-11-01,1.00555,1.023249,within,within,False
+Fruit & Nut Ice Cream 2 L,2025-12-01,0.979531,1.031249,within,within,False
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-01-01,1.047739,1.01745,within,within,False
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-02-01,1.008857,0.957706,within,within,False
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-03-01,0.953194,0.982159,within,within,False
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-04-01,0.955282,0.986635,within,within,False
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-05-01,1.022441,1.036102,within,within,False
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-06-01,0.978106,0.925977,within,within,False
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-07-01,0.957856,0.996443,within,within,False
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-08-01,1.063113,1.067145,within,within,False
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-09-01,0.955644,1.039428,within,within,False
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-10-01,1.017873,0.980011,within,within,False
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-11-01,1.04966,1.021401,within,within,False
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-12-01,0.981751,1.007005,within,within,False
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-01-01,0.992295,0.947531,within,within,False
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-02-01,1.006152,0.987019,within,within,False
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-03-01,0.969369,0.960445,within,within,False
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-04-01,1.042763,0.971309,within,within,False
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-05-01,0.959351,0.887006,within,under,False
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-06-01,1.047299,0.986219,within,within,False
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-07-01,1.011823,0.948639,within,within,False
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-08-01,1.043149,0.96605,within,within,False
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-09-01,0.983926,0.97249,within,within,False
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-10-01,1.057108,1.083825,within,within,False
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-11-01,1.249901,1.035184,over,within,True
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,2025-12-01,0.997743,1.165241,within,over,False
+Passion Fruit Ice Cream 500 ml,2025-01-01,1.045308,1.008026,within,within,False
+Passion Fruit Ice Cream 500 ml,2025-02-01,1.060317,0.957301,within,within,False
+Passion Fruit Ice Cream 500 ml,2025-03-01,1.036571,1.113634,within,over,False
+Passion Fruit Ice Cream 500 ml,2025-04-01,1.040742,1.027038,within,within,False
+Passion Fruit Ice Cream 500 ml,2025-05-01,1.024671,1.098235,within,within,False
+Passion Fruit Ice Cream 500 ml,2025-06-01,1.052523,1.021413,within,within,False
+Passion Fruit Ice Cream 500 ml,2025-07-01,0.995344,1.017769,within,within,False
+Passion Fruit Ice Cream 500 ml,2025-08-01,1.050146,1.054399,within,within,False
+Passion Fruit Ice Cream 500 ml,2025-09-01,1.003402,0.955486,within,within,False
+Passion Fruit Ice Cream 500 ml,2025-10-01,1.000893,1.054474,within,within,False
+Passion Fruit Ice Cream 500 ml,2025-11-01,0.983886,1.024689,within,within,False
+Passion Fruit Ice Cream 500 ml,2025-12-01,1.001552,0.999127,within,within,False
+Plastic Container (Chocolate) 1 L,2025-01-01,0.952696,0.964804,within,within,False
+Plastic Container (Chocolate) 1 L,2025-02-01,1.045049,0.922089,within,within,False
+Plastic Container (Chocolate) 1 L,2025-03-01,1.013652,0.908572,within,within,False
+Plastic Container (Chocolate) 1 L,2025-04-01,0.991626,0.990623,within,within,False
+Plastic Container (Chocolate) 1 L,2025-05-01,0.993125,0.98144,within,within,False
+Plastic Container (Chocolate) 1 L,2025-06-01,1.061143,1.042448,within,within,False
+Plastic Container (Chocolate) 1 L,2025-07-01,1.006252,1.016391,within,within,False
+Plastic Container (Chocolate) 1 L,2025-08-01,1.037511,1.027827,within,within,False
+Plastic Container (Chocolate) 1 L,2025-09-01,0.956445,0.918355,within,within,False
+Plastic Container (Chocolate) 1 L,2025-10-01,1.000571,1.032855,within,within,False
+Plastic Container (Chocolate) 1 L,2025-11-01,0.966215,1.084043,within,within,False
+Plastic Container (Chocolate) 1 L,2025-12-01,0.98589,1.097997,within,within,False
+Plastic Container (Chocolate) 4 L,2025-01-01,0.968786,0.926522,within,within,False
+Plastic Container (Chocolate) 4 L,2025-02-01,1.057341,0.931811,within,within,False
+Plastic Container (Chocolate) 4 L,2025-03-01,1.040745,0.962291,within,within,False
+Plastic Container (Chocolate) 4 L,2025-04-01,1.054067,0.969571,within,within,False
+Plastic Container (Chocolate) 4 L,2025-05-01,0.955575,1.174267,within,over,False
+Plastic Container (Chocolate) 4 L,2025-06-01,1.009772,0.994489,within,within,False
+Plastic Container (Chocolate) 4 L,2025-07-01,0.967662,1.025437,within,within,False
+Plastic Container (Chocolate) 4 L,2025-08-01,1.048667,0.934836,within,within,False
+Plastic Container (Chocolate) 4 L,2025-09-01,0.999371,1.077882,within,within,False
+Plastic Container (Chocolate) 4 L,2025-10-01,1.0,1.045805,within,within,False
+Plastic Container (Chocolate) 4 L,2025-11-01,1.047986,1.039975,within,within,False
+Plastic Container (Chocolate) 4 L,2025-12-01,1.034209,1.010833,within,within,False
+Plastic Container (Vanilla/Strawberry) 1 L,2025-01-01,1.024738,0.844583,within,under,False
+Plastic Container (Vanilla/Strawberry) 1 L,2025-02-01,1.041235,1.078123,within,within,False
+Plastic Container (Vanilla/Strawberry) 1 L,2025-03-01,0.971042,1.009866,within,within,False
+Plastic Container (Vanilla/Strawberry) 1 L,2025-04-01,0.981721,0.971507,within,within,False
+Plastic Container (Vanilla/Strawberry) 1 L,2025-05-01,1.009923,1.090016,within,within,False
+Plastic Container (Vanilla/Strawberry) 1 L,2025-06-01,1.00743,0.988013,within,within,False
+Plastic Container (Vanilla/Strawberry) 1 L,2025-07-01,1.014103,0.944056,within,within,False
+Plastic Container (Vanilla/Strawberry) 1 L,2025-08-01,1.019833,1.036846,within,within,False
+Plastic Container (Vanilla/Strawberry) 1 L,2025-09-01,1.059398,1.142139,within,over,False
+Plastic Container (Vanilla/Strawberry) 1 L,2025-10-01,1.003187,0.973345,within,within,False
+Plastic Container (Vanilla/Strawberry) 1 L,2025-11-01,0.958407,1.088341,within,within,False
+Plastic Container (Vanilla/Strawberry) 1 L,2025-12-01,1.02732,0.944815,within,within,False
+Plastic Container (Vanilla/Strawberry) 4 L,2025-01-01,0.998555,1.001949,within,within,False
+Plastic Container (Vanilla/Strawberry) 4 L,2025-02-01,1.041133,0.959984,within,within,False
+Plastic Container (Vanilla/Strawberry) 4 L,2025-03-01,1.043727,0.965287,within,within,False
+Plastic Container (Vanilla/Strawberry) 4 L,2025-04-01,1.049587,1.089819,within,within,False
+Plastic Container (Vanilla/Strawberry) 4 L,2025-05-01,0.998479,0.990869,within,within,False
+Plastic Container (Vanilla/Strawberry) 4 L,2025-06-01,0.99679,1.016531,within,within,False
+Plastic Container (Vanilla/Strawberry) 4 L,2025-07-01,1.003454,1.038944,within,within,False
+Plastic Container (Vanilla/Strawberry) 4 L,2025-08-01,0.956989,0.96707,within,within,False
+Plastic Container (Vanilla/Strawberry) 4 L,2025-09-01,0.962608,0.963236,within,within,False
+Plastic Container (Vanilla/Strawberry) 4 L,2025-10-01,1.0,1.02471,within,within,False
+Plastic Container (Vanilla/Strawberry) 4 L,2025-11-01,0.978051,0.986307,within,within,False
+Plastic Container (Vanilla/Strawberry) 4 L,2025-12-01,1.018736,1.06506,within,within,False
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-01-01,1.01715,0.897158,within,under,False
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-02-01,0.989593,0.981514,within,within,False
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-03-01,1.012504,1.084169,within,within,False
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-04-01,1.044528,0.935791,within,within,False
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-05-01,0.994802,1.003513,within,within,False
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-06-01,0.962657,1.049202,within,within,False
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-07-01,0.994492,1.070311,within,within,False
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-08-01,1.054449,0.959165,within,within,False
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-09-01,0.954475,0.967013,within,within,False
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-10-01,1.005565,1.008145,within,within,False
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-11-01,0.974985,0.982565,within,within,False
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,2025-12-01,0.985383,1.009716,within,within,False
+Processed Cheese 1 kg,2025-01-01,1.006337,0.982474,within,within,False
+Processed Cheese 1 kg,2025-02-01,1.009753,0.917895,within,within,False
+Processed Cheese 1 kg,2025-03-01,0.977363,1.003304,within,within,False
+Processed Cheese 1 kg,2025-04-01,0.979177,0.995271,within,within,False
+Processed Cheese 1 kg,2025-05-01,0.973466,1.004779,within,within,False
+Processed Cheese 1 kg,2025-06-01,0.989199,0.984238,within,within,False
+Processed Cheese 1 kg,2025-07-01,1.016144,1.035579,within,within,False
+Processed Cheese 1 kg,2025-08-01,1.002753,0.994935,within,within,False
+Processed Cheese 1 kg,2025-09-01,0.99806,1.076303,within,within,False
+Processed Cheese 1 kg,2025-10-01,0.983366,1.075931,within,within,False
+Processed Cheese 1 kg,2025-11-01,1.022504,1.001892,within,within,False
+Processed Cheese 1 kg,2025-12-01,1.035053,1.025662,within,within,False
+Processed Cheese 100 g,2025-01-01,0.97364,0.954511,within,within,False
+Processed Cheese 100 g,2025-02-01,1.03152,0.964131,within,within,False
+Processed Cheese 100 g,2025-03-01,0.982783,0.980517,within,within,False
+Processed Cheese 100 g,2025-04-01,0.993317,0.973755,within,within,False
+Processed Cheese 100 g,2025-05-01,0.968574,0.970744,within,within,False
+Processed Cheese 100 g,2025-06-01,0.96016,0.959894,within,within,False
+Processed Cheese 100 g,2025-07-01,1.025165,1.022085,within,within,False
+Processed Cheese 100 g,2025-08-01,0.979549,0.961211,within,within,False
+Processed Cheese 100 g,2025-09-01,1.037313,0.926864,within,within,False
+Processed Cheese 100 g,2025-10-01,1.058448,0.919705,within,within,False
+Processed Cheese 100 g,2025-11-01,0.98904,1.030999,within,within,False
+Processed Cheese 100 g,2025-12-01,0.978768,0.957723,within,within,False
+Processed Cheese 200 g,2025-01-01,1.003488,0.971749,within,within,False
+Processed Cheese 200 g,2025-02-01,1.041995,1.060638,within,within,False
+Processed Cheese 200 g,2025-03-01,0.995576,1.003174,within,within,False
+Processed Cheese 200 g,2025-04-01,0.957599,1.042794,within,within,False
+Processed Cheese 200 g,2025-05-01,0.963823,0.966559,within,within,False
+Processed Cheese 200 g,2025-06-01,1.05515,0.945014,within,within,False
+Processed Cheese 200 g,2025-07-01,1.00827,0.979319,within,within,False
+Processed Cheese 200 g,2025-08-01,1.012663,1.0221,within,within,False
+Processed Cheese 200 g,2025-09-01,0.961307,1.046247,within,within,False
+Processed Cheese 200 g,2025-10-01,0.992096,1.027621,within,within,False
+Processed Cheese 200 g,2025-11-01,1.030199,1.019072,within,within,False
+Processed Cheese 200 g,2025-12-01,1.021276,1.041442,within,within,False
+Processed Cheese 50 g,2025-01-01,1.031161,1.003574,within,within,False
+Processed Cheese 50 g,2025-02-01,1.000577,0.99032,within,within,False
+Processed Cheese 50 g,2025-03-01,0.971364,0.925119,within,within,False
+Processed Cheese 50 g,2025-04-01,1.052522,1.091236,within,within,False
+Processed Cheese 50 g,2025-05-01,1.006341,1.012438,within,within,False
+Processed Cheese 50 g,2025-06-01,0.997917,1.028734,within,within,False
+Processed Cheese 50 g,2025-07-01,0.962808,1.078434,within,within,False
+Processed Cheese 50 g,2025-08-01,1.060569,0.986884,within,within,False
+Processed Cheese 50 g,2025-09-01,0.968393,0.924885,within,within,False
+Processed Cheese 50 g,2025-10-01,0.959936,0.969231,within,within,False
+Processed Cheese 50 g,2025-11-01,1.043215,0.927105,within,within,False
+Processed Cheese 50 g,2025-12-01,0.994991,0.983149,within,within,False
+Real Strawberry Ice Cream 500 ml,2025-01-01,0.954444,1.001851,within,within,False
+Real Strawberry Ice Cream 500 ml,2025-02-01,1.02029,0.971465,within,within,False
+Real Strawberry Ice Cream 500 ml,2025-03-01,1.038007,0.853295,within,under,False
+Real Strawberry Ice Cream 500 ml,2025-04-01,0.954115,0.998212,within,within,False
+Real Strawberry Ice Cream 500 ml,2025-05-01,0.985231,1.093958,within,within,False
+Real Strawberry Ice Cream 500 ml,2025-06-01,1.033051,0.978725,within,within,False
+Real Strawberry Ice Cream 500 ml,2025-07-01,1.006881,0.875675,within,under,False
+Real Strawberry Ice Cream 500 ml,2025-08-01,0.953439,0.962037,within,within,False
+Real Strawberry Ice Cream 500 ml,2025-09-01,0.956772,1.02872,within,within,False
+Real Strawberry Ice Cream 500 ml,2025-10-01,1.0346,0.941813,within,within,False
+Real Strawberry Ice Cream 500 ml,2025-11-01,1.025133,0.916829,within,within,False
+Real Strawberry Ice Cream 500 ml,2025-12-01,1.022834,1.017891,within,within,False
+Real Wood Apple Ice Cream 500 ml,2025-01-01,0.99929,0.950548,within,within,False
+Real Wood Apple Ice Cream 500 ml,2025-02-01,1.037058,1.060301,within,within,False
+Real Wood Apple Ice Cream 500 ml,2025-03-01,0.955529,0.909517,within,within,False
+Real Wood Apple Ice Cream 500 ml,2025-04-01,0.957543,0.923329,within,within,False
+Real Wood Apple Ice Cream 500 ml,2025-05-01,1.033027,0.959158,within,within,False
+Real Wood Apple Ice Cream 500 ml,2025-06-01,1.001209,0.963075,within,within,False
+Real Wood Apple Ice Cream 500 ml,2025-07-01,0.995054,1.030232,within,within,False
+Real Wood Apple Ice Cream 500 ml,2025-08-01,1.050797,0.943807,within,within,False
+Real Wood Apple Ice Cream 500 ml,2025-09-01,0.959019,0.924534,within,within,False
+Real Wood Apple Ice Cream 500 ml,2025-10-01,1.00896,1.057339,within,within,False
+Real Wood Apple Ice Cream 500 ml,2025-11-01,0.984717,1.039925,within,within,False
+Real Wood Apple Ice Cream 500 ml,2025-12-01,0.95509,0.941391,within,within,False
+Set Yoghurt Flavoured 80 g,2025-01-01,1.024524,1.035363,within,within,False
+Set Yoghurt Flavoured 80 g,2025-02-01,1.007416,1.031572,within,within,False
+Set Yoghurt Flavoured 80 g,2025-03-01,1.042985,1.038453,within,within,False
+Set Yoghurt Flavoured 80 g,2025-04-01,1.028152,1.036687,within,within,False
+Set Yoghurt Flavoured 80 g,2025-05-01,1.024757,1.025213,within,within,False
+Set Yoghurt Flavoured 80 g,2025-06-01,1.02186,1.025837,within,within,False
+Set Yoghurt Flavoured 80 g,2025-07-01,1.136364,1.036714,over,within,True
+Set Yoghurt Flavoured 80 g,2025-08-01,1.035527,1.076464,within,within,False
+Set Yoghurt Flavoured 80 g,2025-09-01,1.039821,1.007278,within,within,False
+Set Yoghurt Flavoured 80 g,2025-10-01,1.046801,0.997404,within,within,False
+Set Yoghurt Flavoured 80 g,2025-11-01,1.032541,1.089461,within,within,False
+Set Yoghurt Flavoured 80 g,2025-12-01,1.025122,1.010687,within,within,False
+Set Yoghurt Plain 80 g,2025-01-01,1.025303,1.043398,within,within,False
+Set Yoghurt Plain 80 g,2025-02-01,1.013603,1.025461,within,within,False
+Set Yoghurt Plain 80 g,2025-03-01,1.046789,0.988083,within,within,False
+Set Yoghurt Plain 80 g,2025-04-01,1.020227,1.027785,within,within,False
+Set Yoghurt Plain 80 g,2025-05-01,1.046703,1.059122,within,within,False
+Set Yoghurt Plain 80 g,2025-06-01,1.04549,1.033166,within,within,False
+Set Yoghurt Plain 80 g,2025-07-01,1.149425,1.0191,over,within,True
+Set Yoghurt Plain 80 g,2025-08-01,1.024743,1.093904,within,within,False
+Set Yoghurt Plain 80 g,2025-09-01,1.043426,1.062828,within,within,False
+Set Yoghurt Plain 80 g,2025-10-01,1.03502,1.049391,within,within,False
+Set Yoghurt Plain 80 g,2025-11-01,1.025437,1.105831,within,over,False
+Set Yoghurt Plain 80 g,2025-12-01,1.022839,1.015178,within,within,False
+Sterilised Milk Flavoured 250 ml,2025-01-01,1.038363,1.029445,within,within,False
+Sterilised Milk Flavoured 250 ml,2025-02-01,1.059541,1.584206,within,over,False
+Sterilised Milk Flavoured 250 ml,2025-03-01,1.058854,0.807267,within,under,False
+Sterilised Milk Flavoured 250 ml,2025-04-01,0.955548,3.88201,within,over,False
+Sterilised Milk Flavoured 250 ml,2025-05-01,1.020218,0.804699,within,under,False
+Sterilised Milk Flavoured 250 ml,2025-06-01,1.030522,1.466254,within,over,False
+Sterilised Milk Flavoured 250 ml,2025-07-01,0.961947,3.601772,within,over,False
+Sterilised Milk Flavoured 250 ml,2025-08-01,1.034654,1.624808,within,over,False
+Sterilised Milk Flavoured 250 ml,2025-09-01,0.96123,1.260463,within,over,False
+Sterilised Milk Flavoured 250 ml,2025-10-01,0.988435,1.141196,within,over,False
+Sterilised Milk Flavoured 250 ml,2025-11-01,0.998496,1.347644,within,over,False
+Sterilised Milk Flavoured 250 ml,2025-12-01,1.01413,0.525656,within,under,False
+UHT Milk Chocolate 180 ml,2025-01-01,1.037741,0.984675,within,within,False
+UHT Milk Chocolate 180 ml,2025-02-01,1.056282,1.051465,within,within,False
+UHT Milk Chocolate 180 ml,2025-03-01,1.024908,0.953132,within,within,False
+UHT Milk Chocolate 180 ml,2025-04-01,0.966949,1.072973,within,within,False
+UHT Milk Chocolate 180 ml,2025-05-01,0.973862,0.947338,within,within,False
+UHT Milk Chocolate 180 ml,2025-06-01,1.00167,0.995632,within,within,False
+UHT Milk Chocolate 180 ml,2025-07-01,1.049137,1.063845,within,within,False
+UHT Milk Chocolate 180 ml,2025-08-01,1.008882,0.91434,within,within,False
+UHT Milk Chocolate 180 ml,2025-09-01,0.972723,0.998735,within,within,False
+UHT Milk Chocolate 180 ml,2025-10-01,1.058008,1.096226,within,within,False
+UHT Milk Chocolate 180 ml,2025-11-01,1.042066,0.953082,within,within,False
+UHT Milk Chocolate 180 ml,2025-12-01,0.955806,1.061964,within,within,False
+UHT Milk Full Cream 450 ml,2025-01-01,0.993022,0.968597,within,within,False
+UHT Milk Full Cream 450 ml,2025-02-01,0.987882,0.950089,within,within,False
+UHT Milk Full Cream 450 ml,2025-03-01,1.044875,1.004483,within,within,False
+UHT Milk Full Cream 450 ml,2025-04-01,1.013633,0.959703,within,within,False
+UHT Milk Full Cream 450 ml,2025-05-01,0.961071,0.93797,within,within,False
+UHT Milk Full Cream 450 ml,2025-06-01,1.002213,1.093966,within,within,False
+UHT Milk Full Cream 450 ml,2025-07-01,0.993823,0.965534,within,within,False
+UHT Milk Full Cream 450 ml,2025-08-01,1.059607,1.026456,within,within,False
+UHT Milk Full Cream 450 ml,2025-09-01,1.032105,1.067885,within,within,False
+UHT Milk Full Cream 450 ml,2025-10-01,0.955282,1.149903,within,over,False
+UHT Milk Full Cream 450 ml,2025-11-01,0.985961,1.028827,within,within,False
+UHT Milk Full Cream 450 ml,2025-12-01,1.01859,1.053701,within,within,False
+UHT Milk Vanilla 180 ml,2025-01-01,1.009066,0.953087,within,within,False
+UHT Milk Vanilla 180 ml,2025-02-01,0.986843,0.916751,within,within,False
+UHT Milk Vanilla 180 ml,2025-03-01,0.981712,0.839711,within,under,False
+UHT Milk Vanilla 180 ml,2025-04-01,0.982749,0.963184,within,within,False
+UHT Milk Vanilla 180 ml,2025-05-01,1.029247,0.901613,within,within,False
+UHT Milk Vanilla 180 ml,2025-06-01,1.051729,1.087918,within,within,False
+UHT Milk Vanilla 180 ml,2025-07-01,0.955995,0.957674,within,within,False
+UHT Milk Vanilla 180 ml,2025-08-01,1.046646,0.998759,within,within,False
+UHT Milk Vanilla 180 ml,2025-09-01,1.002288,0.999564,within,within,False
+UHT Milk Vanilla 180 ml,2025-10-01,1.052606,0.961295,within,within,False
+UHT Milk Vanilla 180 ml,2025-11-01,1.035137,1.070055,within,within,False
+UHT Milk Vanilla 180 ml,2025-12-01,1.005246,1.036606,within,within,False

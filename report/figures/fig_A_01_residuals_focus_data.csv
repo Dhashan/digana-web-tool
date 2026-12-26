@@ -1,0 +1,265 @@
+product,model,fit,residual_scale,kind,date,lag,value
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2023-01-01,,-11628.104322819738
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2023-02-01,,-22598.34211453772
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2023-03-01,,37227.982544685365
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2023-04-01,,-10886.635685467627
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2023-05-01,,-6979.001099598128
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2023-06-01,,19598.820356864715
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2023-07-01,,42734.05156445212
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2023-08-01,,-53082.88159821427
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2023-09-01,,-7171.170907382038
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2023-10-01,,-5783.066239030799
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2023-11-01,,16330.358300615568
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2023-12-01,,9938.713443672052
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2024-01-01,,-1047.898651761352
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2024-02-01,,-12756.61325078155
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2024-03-01,,33587.66176243394
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2024-04-01,,-14254.432033384219
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2024-05-01,,-1012.6770369955339
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2024-06-01,,7227.183238736237
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2024-07-01,,12845.916187317926
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2024-08-01,,20560.107965867268
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2024-09-01,,10144.000962921884
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2024-10-01,,2330.630415518768
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2024-11-01,,-74903.45450416463
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2024-12-01,,19299.17520245863
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2025-01-01,,7284.925926379743
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2025-02-01,,-5446.697669190937
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2025-03-01,,-10815.360653659678
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2025-04-01,,-10537.143861843506
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2025-05-01,,3557.9959718405735
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2025-06-01,,1429.0766784785083
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2025-07-01,,-73570.85047709174
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2025-08-01,,27691.16828858247
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2025-09-01,,10724.547214883496
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2025-10-01,,4870.293884143117
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2025-11-01,,28759.015436069923
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,residual,2025-12-01,,6164.338483816595
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2023-01-01,,1162.9349807668768
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2023-02-01,,8257.597049072021
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2023-03-01,,-3547.75465424906
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2023-04-01,,-2670.3518837690644
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2023-05-01,,7527.232738303224
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2023-06-01,,-9136.98052899228
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2023-07-01,,-2961.6675771020236
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2023-08-01,,-1276.198828718043
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2023-09-01,,-1589.7087406387873
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2023-10-01,,-206.39625106423046
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2023-11-01,,3666.4000509235484
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2023-12-01,,-868.6433278527402
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2024-01-01,,1778.0016778998834
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2024-02-01,,-4176.107145440183
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2024-03-01,,8529.965073396743
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2024-04-01,,8056.0723542455235
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2024-05-01,,-4894.435416012042
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2024-06-01,,1241.259768989461
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2024-07-01,,7559.917354322475
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2024-08-01,,6872.16523599191
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2024-09-01,,1318.8715758358885
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2024-10-01,,-13011.245398807761
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2024-11-01,,-6980.556013529655
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2024-12-01,,-3173.081291964714
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2025-01-01,,-2929.470511658088
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2025-02-01,,-4078.5132205715345
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2025-03-01,,-4986.721226397727
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2025-04-01,,-5371.2147423286515
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2025-05-01,,-2613.084578274371
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2025-06-01,,7882.769224998541
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2025-07-01,,-4610.86894808439
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2025-08-01,,-5610.334902640898
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2025-09-01,,243.17540268454468
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2025-10-01,,13200.59931844598
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2025-11-01,,3304.0647008937376
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,residual,2025-12-01,,4058.1303384166677
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,residual,2024-01-01,,-18972.0
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,residual,2024-02-01,,1222.0
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,residual,2024-03-01,,12888.0
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,residual,2024-04-01,,3669.0
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,residual,2024-05-01,,-22630.0
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,residual,2024-06-01,,1952.0
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,residual,2024-07-01,,-9354.0
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,residual,2024-08-01,,-32575.0
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,residual,2024-09-01,,28188.0
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,residual,2024-10-01,,-6721.0
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,residual,2024-11-01,,39594.0
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,residual,2024-12-01,,-29624.0
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,residual,2025-01-01,,-94.0
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,residual,2025-02-01,,1054.0
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,residual,2025-03-01,,-11847.0
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,residual,2025-04-01,,42076.0
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,residual,2025-05-01,,1395.0
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,residual,2025-06-01,,4283.0
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,residual,2025-07-01,,41376.0
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,residual,2025-08-01,,38548.0
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,residual,2025-09-01,,4192.0
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,residual,2025-10-01,,18764.0
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,residual,2025-11-01,,780.0
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,residual,2025-12-01,,59.0
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2023-01-01,,0.03204498080135876
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2023-02-01,,-0.0006170566772992769
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2023-03-01,,-0.05422464661756643
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2023-04-01,,0.010251439021957909
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2023-05-01,,-0.041859870783808484
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2023-06-01,,0.03355890828726382
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2023-07-01,,-0.048594895301363183
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2023-08-01,,-0.045497750501100276
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2023-09-01,,0.06415131293233389
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2023-10-01,,0.07501531753798463
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2023-11-01,,0.011418676668303984
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2023-12-01,,0.018013194288356793
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2024-01-01,,-0.03550442731491554
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2024-02-01,,0.03491485136634109
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2024-03-01,,0.041477320630272985
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2024-04-01,,-0.004376507742172797
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2024-05-01,,0.03066238237375707
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2024-06-01,,-0.03976003230766956
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2024-07-01,,0.043536908743091685
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2024-08-01,,0.050036362175154725
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2024-09-01,,0.0030486467919919047
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2024-10-01,,-0.004666299592261169
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2024-11-01,,-0.02939482895073231
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2024-12-01,,-0.004479351603058568
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2025-01-01,,0.0025019147948546205
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2025-02-01,,-0.03411334610939332
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2025-03-01,,0.010222485846768103
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2025-04-01,,-0.0039552399200578625
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2025-05-01,,0.010169415865699749
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2025-06-01,,0.005029642112997834
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2025-07-01,,0.0024609336092085154
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2025-08-01,,-0.008402132845905408
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2025-09-01,,-0.07232435385532499
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2025-10-01,,-0.0798205618566955
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2025-11-01,,0.018958331376117243
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,residual,2025-12-01,,-0.011777549278305988
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2023-01-01,,628.4162645458127
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2023-02-01,,4450.934554437787
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2023-03-01,,5956.150859149988
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2023-04-01,,-3842.7853615003696
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2023-05-01,,-3370.7592838483106
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2023-06-01,,-45.678397737647174
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2023-07-01,,575.6380533358752
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2023-08-01,,-8311.08572436322
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2023-09-01,,-714.6203994989191
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2023-10-01,,2029.135554515451
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2023-11-01,,4747.561940261774
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2023-12-01,,-4121.268858656054
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2024-01-01,,1792.2130427483062
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2024-02-01,,1431.232747904316
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2024-03-01,,-8637.399445038493
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2024-04-01,,-112.89633034754661
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2024-05-01,,762.7097078931693
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2024-06-01,,5924.044878311426
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2024-07-01,,-2214.2977220272296
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2024-08-01,,9631.146151608438
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2024-09-01,,-4228.942422458305
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2024-10-01,,1043.890545568138
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2024-11-01,,-2538.8564198188833
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2024-12-01,,1176.9282301751082
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2025-01-01,,-2421.7110174824484
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2025-02-01,,-5883.233823659277
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2025-03-01,,2680.8722675742756
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2025-04-01,,3956.3911518309324
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2025-05-01,,2608.5026305862702
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2025-06-01,,-5878.862957538746
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2025-07-01,,1638.788506464538
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2025-08-01,,-1319.337372304697
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2025-09-01,,4944.055063893145
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2025-10-01,,-3073.556498471764
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2025-11-01,,-2209.5334391851065
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,residual,2025-12-01,,2944.8467750106647
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,residual,2024-01-01,,610.0
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,residual,2024-02-01,,649.0
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,residual,2024-03-01,,243.0
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,residual,2024-04-01,,651.0
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,residual,2024-05-01,,1067.0
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,residual,2024-06-01,,653.0
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,residual,2024-07-01,,491.0
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,residual,2024-08-01,,282.0
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,residual,2024-09-01,,28.0
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,residual,2024-10-01,,498.0
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,residual,2024-11-01,,213.0
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,residual,2024-12-01,,738.0
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,residual,2025-01-01,,241.0
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,residual,2025-02-01,,322.0
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,residual,2025-03-01,,628.0
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,residual,2025-04-01,,151.0
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,residual,2025-05-01,,-139.0
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,residual,2025-06-01,,73.0
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,residual,2025-07-01,,37.0
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,residual,2025-08-01,,-30.0
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,residual,2025-09-01,,230.0
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,residual,2025-10-01,,44.0
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,residual,2025-11-01,,-527.0
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,residual,2025-12-01,,342.0
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,acf,,1.0,-0.2198766051898412
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,acf,,2.0,-0.16962926671744274
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,acf,,3.0,0.0020607829429610627
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,acf,,4.0,0.050413500212789245
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,acf,,5.0,-0.08487834814814846
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,acf,,6.0,0.009447426817671233
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,acf,,7.0,-0.1178100230620532
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,acf,,8.0,0.23786263782476724
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,acf,,9.0,-0.01141881793420152
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,acf,,10.0,-0.0994298168352475
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,acf,,11.0,-0.136546268484297
+Set Yoghurt Plain 80 g,Prophet,with festival regressor,units sold,acf,,12.0,-0.09569455317288843
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,acf,,1.0,0.157355974860336
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,acf,,2.0,-0.14284773174336318
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,acf,,3.0,0.029442907730962142
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,acf,,4.0,0.1304861600467687
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,acf,,5.0,0.10950620493708613
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,acf,,6.0,-0.07737394161083908
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,acf,,7.0,-0.3099190463202423
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,acf,,8.0,-0.17979244773054584
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,acf,,9.0,-0.1114375744667461
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,acf,,10.0,0.0003389272990874651
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,acf,,11.0,-0.08292734866392097
+UHT Milk Full Cream 450 ml,HW-selected,"HW-additive, undamped",units sold,acf,,12.0,-0.44013311482347145
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,acf,,1.0,-0.12927365267632804
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,acf,,2.0,0.1511247993172904
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,acf,,3.0,0.10480335344093035
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,acf,,4.0,-0.07621750673604054
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,acf,,5.0,0.1197323932841756
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,acf,,6.0,-0.06306765858989173
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,acf,,7.0,0.1337878572088376
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,acf,,8.0,-0.12593063609661886
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,acf,,9.0,0.038302048134569694
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,acf,,10.0,-0.03069211497095141
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,acf,,11.0,-0.011114261271295034
+Sterilised Milk Flavoured 250 ml,seasonal naive,m = 12,units sold,acf,,12.0,-0.17937875043032236
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,acf,,1.0,0.08860400875910208
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,acf,,2.0,-0.07452488287069063
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,acf,,3.0,-0.05507995544999502
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,acf,,4.0,-0.06837747017948481
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,acf,,5.0,0.28443300058736676
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,acf,,6.0,-0.08815106559373959
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,acf,,7.0,-0.21689647656368863
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,acf,,8.0,0.12495609650960171
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,acf,,9.0,-0.027964344924355997
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,acf,,10.0,0.2732659879494135
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,acf,,11.0,0.0922936593714198
+Processed Cheese 100 g,HW-selected,"HW-multiplicative, undamped",relative error,acf,,12.0,-0.2621739114957693
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,acf,,1.0,-0.20228842106055134
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,acf,,2.0,-0.06755690791854503
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,acf,,3.0,-0.2016354730525886
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,acf,,4.0,0.22650750885627638
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,acf,,5.0,-0.26200286934824263
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,acf,,6.0,-0.21824526440545125
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,acf,,7.0,0.1795240023164905
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,acf,,8.0,0.006694143192015122
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,acf,,9.0,0.19384325097338848
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,acf,,10.0,-0.14826616265233827
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,acf,,11.0,0.2947195139121486
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,"HW-additive, undamped",units sold,acf,,12.0,-0.4054715571239082
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,acf,,1.0,0.37906869507598595
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,acf,,2.0,0.2198402002316759
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,acf,,3.0,0.3006576149934182
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,acf,,4.0,0.1389425416407153
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,acf,,5.0,0.13445318332070466
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,acf,,6.0,0.15142825230677842
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,acf,,7.0,0.024824255534276207
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,acf,,8.0,-0.05938725983623402
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,acf,,9.0,0.038362993581552526
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,acf,,10.0,0.07391557650687701
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,acf,,11.0,-0.12951494767362415
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,m = 12,units sold,acf,,12.0,-0.1789390088891739

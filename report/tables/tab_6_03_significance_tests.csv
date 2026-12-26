@@ -1,0 +1,7 @@
+Pair,"Wilcoxon, Holm p (9.3)",Wilcoxon result,"Pooled DM, Holm p",Pooled DM result,Rank difference (CD 0.957),Nemenyi result,All three agree
+HW-selected vs seasonal naive,0.001,HW-selected,< 0.001,HW-selected,1.54,HW-selected,yes
+SARIMA vs seasonal naive,0.129,no difference,0.290,no difference,0.5,no difference,yes
+Prophet vs seasonal naive,0.021,Prophet,0.023,Prophet,0.79,no difference,no
+HW-selected vs SARIMA,< 0.001,HW-selected,0.023,HW-selected,1.04,HW-selected,yes
+HW-selected vs Prophet,0.032,HW-selected,0.435,no difference,0.75,no difference,no
+SARIMA vs Prophet,0.264,no difference,0.479,no difference,-0.29,no difference,yes

@@ -1,0 +1,97 @@
+product,focus,model,mase,mape
+Set Yoghurt Plain 80 g,True,seasonal naive,1.109362,3.387761
+Set Yoghurt Plain 80 g,True,SARIMA,1.277371,3.898295
+Set Yoghurt Plain 80 g,True,HW-selected,1.142058,3.521922
+Set Yoghurt Plain 80 g,True,Prophet,0.997497,3.072295
+UHT Milk Full Cream 450 ml,True,seasonal naive,1.087335,7.760733
+UHT Milk Full Cream 450 ml,True,SARIMA,0.797408,5.699355
+UHT Milk Full Cream 450 ml,True,HW-selected,0.720164,5.076994
+UHT Milk Full Cream 450 ml,True,Prophet,0.81647,5.748507
+Sterilised Milk Flavoured 250 ml,True,seasonal naive,0.887077,31.317447
+Sterilised Milk Flavoured 250 ml,True,SARIMA,1.349478,47.463564
+Sterilised Milk Flavoured 250 ml,True,HW-selected,1.099415,38.550805
+Sterilised Milk Flavoured 250 ml,True,Prophet,1.082992,44.362181
+Processed Cheese 100 g,True,seasonal naive,0.612615,5.748769
+Processed Cheese 100 g,True,SARIMA,0.460252,4.797633
+Processed Cheese 100 g,True,HW-selected,0.367534,3.913612
+Processed Cheese 100 g,True,Prophet,0.509376,5.257887
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,True,seasonal naive,0.936616,7.187936
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,True,SARIMA,0.472573,3.688487
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,True,HW-selected,0.456395,3.570163
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,True,Prophet,0.592524,4.479338
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,True,seasonal naive,0.537745,5.731481
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,True,SARIMA,0.796595,8.291784
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,True,HW-selected,0.684572,6.891388
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,True,Prophet,0.921959,9.794084
+UHT Milk Chocolate 180 ml,False,seasonal naive,1.192622,8.003126
+UHT Milk Chocolate 180 ml,False,SARIMA,0.820027,5.77542
+UHT Milk Chocolate 180 ml,False,HW-selected,0.784636,5.317619
+UHT Milk Chocolate 180 ml,False,Prophet,0.758661,5.405189
+UHT Milk Vanilla 180 ml,False,seasonal naive,0.395971,4.964618
+UHT Milk Vanilla 180 ml,False,SARIMA,0.702131,8.779049
+UHT Milk Vanilla 180 ml,False,HW-selected,0.464765,5.914459
+UHT Milk Vanilla 180 ml,False,Prophet,0.580802,7.14241
+Set Yoghurt Flavoured 80 g,False,seasonal naive,0.994746,3.852843
+Set Yoghurt Flavoured 80 g,False,SARIMA,1.110026,4.358853
+Set Yoghurt Flavoured 80 g,False,HW-selected,0.695533,2.777628
+Set Yoghurt Flavoured 80 g,False,Prophet,0.608455,2.43218
+Cheese Spread 170 g,False,seasonal naive,0.772003,5.322086
+Cheese Spread 170 g,False,SARIMA,0.759644,5.561989
+Cheese Spread 170 g,False,HW-selected,0.61129,4.383898
+Cheese Spread 170 g,False,Prophet,0.533386,3.986526
+Processed Cheese 1 kg,False,seasonal naive,1.012584,8.154712
+Processed Cheese 1 kg,False,SARIMA,0.462769,3.854229
+Processed Cheese 1 kg,False,HW-selected,0.40049,3.480639
+Processed Cheese 1 kg,False,Prophet,0.597561,5.068287
+Processed Cheese 200 g,False,seasonal naive,1.008279,8.010371
+Processed Cheese 200 g,False,SARIMA,0.61728,5.142422
+Processed Cheese 200 g,False,HW-selected,0.47042,3.697637
+Processed Cheese 200 g,False,Prophet,0.539817,4.378424
+Processed Cheese 50 g,False,seasonal naive,0.926861,7.540126
+Processed Cheese 50 g,False,SARIMA,0.569223,4.966353
+Processed Cheese 50 g,False,HW-selected,0.507328,4.459064
+Processed Cheese 50 g,False,Prophet,0.526405,4.59243
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,False,seasonal naive,1.110881,8.648172
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,False,SARIMA,0.901964,7.545269
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,False,HW-selected,0.666528,6.052755
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,False,Prophet,0.653528,5.646008
+Coffee Ice Cream 1 L,False,seasonal naive,0.682162,5.620749
+Coffee Ice Cream 1 L,False,SARIMA,0.539232,4.641255
+Coffee Ice Cream 1 L,False,HW-selected,0.363062,3.316966
+Coffee Ice Cream 1 L,False,Prophet,0.548294,4.67025
+Fruit & Nut Ice Cream 2 L,False,seasonal naive,0.499281,4.948703
+Fruit & Nut Ice Cream 2 L,False,SARIMA,0.465987,4.548344
+Fruit & Nut Ice Cream 2 L,False,HW-selected,0.43181,4.241938
+Fruit & Nut Ice Cream 2 L,False,Prophet,0.537894,5.299723
+Passion Fruit Ice Cream 500 ml,False,seasonal naive,0.98211,6.83322
+Passion Fruit Ice Cream 500 ml,False,SARIMA,0.71914,4.768654
+Passion Fruit Ice Cream 500 ml,False,HW-selected,0.587172,4.11547
+Passion Fruit Ice Cream 500 ml,False,Prophet,0.812913,5.358371
+Plastic Container (Chocolate) 1 L,False,seasonal naive,0.833122,6.693204
+Plastic Container (Chocolate) 1 L,False,SARIMA,0.757807,6.277143
+Plastic Container (Chocolate) 1 L,False,HW-selected,0.583868,4.961102
+Plastic Container (Chocolate) 1 L,False,Prophet,0.597911,4.734861
+Plastic Container (Chocolate) 4 L,False,seasonal naive,0.817561,7.059678
+Plastic Container (Chocolate) 4 L,False,SARIMA,0.990233,8.109243
+Plastic Container (Chocolate) 4 L,False,HW-selected,0.884444,7.301553
+Plastic Container (Chocolate) 4 L,False,Prophet,0.848254,7.263431
+Plastic Container (Vanilla/Strawberry) 1 L,False,seasonal naive,0.433126,4.231995
+Plastic Container (Vanilla/Strawberry) 1 L,False,SARIMA,0.588002,5.838092
+Plastic Container (Vanilla/Strawberry) 1 L,False,HW-selected,0.657532,6.5836
+Plastic Container (Vanilla/Strawberry) 1 L,False,Prophet,0.719086,7.199774
+Plastic Container (Vanilla/Strawberry) 4 L,False,seasonal naive,0.920274,6.920246
+Plastic Container (Vanilla/Strawberry) 4 L,False,SARIMA,0.495349,3.889691
+Plastic Container (Vanilla/Strawberry) 4 L,False,HW-selected,0.396425,2.953427
+Plastic Container (Vanilla/Strawberry) 4 L,False,Prophet,0.553297,4.119122
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,False,seasonal naive,0.924124,8.339873
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,False,SARIMA,0.591883,5.298094
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,False,HW-selected,0.596824,5.274675
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,False,Prophet,0.719001,6.111469
+Real Strawberry Ice Cream 500 ml,False,seasonal naive,0.816508,8.624729
+Real Strawberry Ice Cream 500 ml,False,SARIMA,0.763246,8.970013
+Real Strawberry Ice Cream 500 ml,False,HW-selected,0.668309,8.027787
+Real Strawberry Ice Cream 500 ml,False,Prophet,0.657877,8.070281
+Real Wood Apple Ice Cream 500 ml,False,seasonal naive,0.634048,6.856214
+Real Wood Apple Ice Cream 500 ml,False,SARIMA,0.477528,5.156365
+Real Wood Apple Ice Cream 500 ml,False,HW-selected,0.451306,4.79713
+Real Wood Apple Ice Cream 500 ml,False,Prophet,0.522337,5.350454

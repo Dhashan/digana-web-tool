@@ -1,0 +1,6 @@
+Study,Data,Horizon,Best model,Reported accuracy,Read in full
+Bala et al. (2026),"California milk production, monthly",12-month holdout,SARIMA,MAPE 1.30%,no (abstract)
+Obaidat et al. (2025),"Jordan dairy plant, 6 products, daily",not stated,SARIMAX,94.27% average accuracy,no (abstract)
+Phumchusri (2024),"Thai condiment maker, monthly",1 and 6 months,Hybrid,MAPE 2.07% / 2.20%,no (abstract)
+"This study, RQ1","24 dairy products, monthly, simulated","1 month, rolling",HW-selected,median MAPE 4.63%,–
+"This study, RQ4","Reference milk series, monthly","1 month, rolling",SARIMA / HW,median MAPE 0.83% / 0.82% (clean),–

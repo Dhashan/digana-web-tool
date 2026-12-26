@@ -1,0 +1,49 @@
+product,focus,horizon,mase_with,mase_without,ratio
+Cheese Spread 170 g,False,1,0.533386,0.901979,0.5913507964154376
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,False,1,0.653528,0.886793,0.7369566516650446
+Coffee Ice Cream 1 L,False,1,0.548294,0.591058,0.9276483864527677
+Fruit & Nut Ice Cream 2 L,False,1,0.537894,0.807063,0.6664832856914515
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,True,1,0.592524,0.782786,0.7569425104690172
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,True,1,0.921959,1.010338,0.912525313310991
+Passion Fruit Ice Cream 500 ml,False,1,0.812913,0.84376,0.9634410258841377
+Plastic Container (Chocolate) 1 L,False,1,0.597911,0.823486,0.7260730601370271
+Plastic Container (Chocolate) 4 L,False,1,0.848254,1.015552,0.8352639746659944
+Plastic Container (Vanilla/Strawberry) 1 L,False,1,0.719086,0.654374,1.0988914596240071
+Plastic Container (Vanilla/Strawberry) 4 L,False,1,0.553297,0.8736,0.633352793040293
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,False,1,0.719001,0.820455,0.876344223632009
+Processed Cheese 1 kg,False,1,0.597561,0.66612,0.8970771032246442
+Processed Cheese 100 g,True,1,0.509376,0.698308,0.7294431683440545
+Processed Cheese 200 g,False,1,0.539817,0.983336,0.5489649519594523
+Processed Cheese 50 g,False,1,0.526405,0.708174,0.7433272048959719
+Real Strawberry Ice Cream 500 ml,False,1,0.657877,0.736505,0.8932417295198268
+Real Wood Apple Ice Cream 500 ml,False,1,0.522337,0.732142,0.7134367376820344
+Set Yoghurt Flavoured 80 g,False,1,0.608455,0.535365,1.1365236801060958
+Set Yoghurt Plain 80 g,True,1,0.997497,1.064326,0.937210027754654
+Sterilised Milk Flavoured 250 ml,True,1,1.082992,1.153117,0.9391865699664474
+UHT Milk Chocolate 180 ml,False,1,0.758661,1.17376,0.6463510428026173
+UHT Milk Full Cream 450 ml,True,1,0.81647,1.184505,0.6892921515738643
+UHT Milk Vanilla 180 ml,False,1,0.580802,0.753791,0.7705080055346907
+Cheese Spread 170 g,False,3,0.369725,0.754744,0.4898680877224596
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,False,3,0.776883,0.96178,0.8077554118405457
+Coffee Ice Cream 1 L,False,3,0.539113,0.550843,0.978705366138809
+Fruit & Nut Ice Cream 2 L,False,3,0.440871,0.803618,0.5486076718042652
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,True,3,0.487961,0.640804,0.7614824501719714
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,True,3,1.012053,1.112563,0.9096590485212973
+Passion Fruit Ice Cream 500 ml,False,3,0.587824,0.63746,0.9221347221786464
+Plastic Container (Chocolate) 1 L,False,3,0.595654,0.822307,0.7243693656991853
+Plastic Container (Chocolate) 4 L,False,3,0.796017,0.972854,0.8182286345124756
+Plastic Container (Vanilla/Strawberry) 1 L,False,3,0.438472,0.578258,0.7582636124359714
+Plastic Container (Vanilla/Strawberry) 4 L,False,3,0.594918,0.83436,0.7130231554724579
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,False,3,0.654878,0.78371,0.8356126628472266
+Processed Cheese 1 kg,False,3,0.503143,0.567472,0.8866393407956693
+Processed Cheese 100 g,True,3,0.517041,0.665054,0.7774421325185623
+Processed Cheese 200 g,False,3,0.56593,1.005458,0.562857921464646
+Processed Cheese 50 g,False,3,0.502999,0.673701,0.7466205334413931
+Real Strawberry Ice Cream 500 ml,False,3,0.674172,0.704282,0.9572472390320923
+Real Wood Apple Ice Cream 500 ml,False,3,0.47844,0.671121,0.7128967801633387
+Set Yoghurt Flavoured 80 g,False,3,0.646118,0.523983,1.2330896231366284
+Set Yoghurt Plain 80 g,True,3,1.081082,1.168208,0.9254191034473315
+Sterilised Milk Flavoured 250 ml,True,3,1.167996,1.187682,0.9834248561483631
+UHT Milk Chocolate 180 ml,False,3,0.765016,1.107096,0.6910114389357381
+UHT Milk Full Cream 450 ml,True,3,0.863087,1.181896,0.7302563000467046
+UHT Milk Vanilla 180 ml,False,3,0.730623,0.835361,0.8746194758912614

@@ -1,0 +1,25 @@
+Product,Section,Focus,Best model,MASE,MAPE (%),Runner-up,Runner-up MASE,Margin (MASE),Tie rule used,Tie rule changed the choice,HW-selected MASE
+Set Yoghurt Plain 80 g,Yoghurt,yes,Prophet,0.997,3.1,seasonal naive,1.109,0.112,no,no,1.142
+UHT Milk Full Cream 450 ml,UHT Milk,yes,HW-selected,0.72,5.1,SARIMA,0.797,0.077,no,no,0.72
+Sterilised Milk Flavoured 250 ml,Sterilised Milk,yes,seasonal naive,0.887,31.3,Prophet,1.083,0.196,no,no,1.099
+Processed Cheese 100 g,Processed Cheese,yes,HW-selected,0.368,3.9,SARIMA,0.46,0.093,no,no,0.368
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,Ice Cream,yes,HW-selected,0.456,3.6,SARIMA,0.473,0.016,yes,no,0.456
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,Ice Cream,yes,seasonal naive,0.538,5.7,HW-selected,0.685,0.147,no,no,0.685
+UHT Milk Chocolate 180 ml,UHT Milk,no,Prophet,0.759,5.4,HW-selected,0.785,0.026,no,no,0.785
+UHT Milk Vanilla 180 ml,UHT Milk,no,seasonal naive,0.396,5.0,HW-selected,0.465,0.069,no,no,0.465
+Set Yoghurt Flavoured 80 g,Yoghurt,no,Prophet,0.608,2.4,HW-selected,0.696,0.087,no,no,0.696
+Cheese Spread 170 g,Processed Cheese,no,Prophet,0.533,4.0,HW-selected,0.611,0.078,no,no,0.611
+Processed Cheese 1 kg,Processed Cheese,no,HW-selected,0.4,3.5,SARIMA,0.463,0.062,no,no,0.4
+Processed Cheese 200 g,Processed Cheese,no,HW-selected,0.47,3.7,Prophet,0.54,0.069,no,no,0.47
+Processed Cheese 50 g,Processed Cheese,no,HW-selected,0.507,4.5,Prophet,0.526,0.019,yes,no,0.507
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,Ice Cream,no,HW-selected,0.667,6.1,Prophet,0.654,-0.013,yes,yes,0.667
+Coffee Ice Cream 1 L,Ice Cream,no,HW-selected,0.363,3.3,SARIMA,0.539,0.176,no,no,0.363
+Fruit & Nut Ice Cream 2 L,Ice Cream,no,HW-selected,0.432,4.2,SARIMA,0.466,0.034,no,no,0.432
+Passion Fruit Ice Cream 500 ml,Ice Cream,no,HW-selected,0.587,4.1,SARIMA,0.719,0.132,no,no,0.587
+Plastic Container (Chocolate) 1 L,Ice Cream,no,HW-selected,0.584,5.0,Prophet,0.598,0.014,yes,no,0.584
+Plastic Container (Chocolate) 4 L,Ice Cream,no,seasonal naive,0.818,7.1,Prophet,0.848,0.031,no,no,0.884
+Plastic Container (Vanilla/Strawberry) 1 L,Ice Cream,no,seasonal naive,0.433,4.2,SARIMA,0.588,0.155,no,no,0.658
+Plastic Container (Vanilla/Strawberry) 4 L,Ice Cream,no,HW-selected,0.396,3.0,SARIMA,0.495,0.099,no,no,0.396
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,Ice Cream,no,HW-selected,0.597,5.3,SARIMA,0.592,-0.005,yes,yes,0.597
+Real Strawberry Ice Cream 500 ml,Ice Cream,no,HW-selected,0.668,8.0,Prophet,0.658,-0.01,yes,yes,0.668
+Real Wood Apple Ice Cream 500 ml,Ice Cream,no,HW-selected,0.451,4.8,SARIMA,0.478,0.026,no,no,0.451

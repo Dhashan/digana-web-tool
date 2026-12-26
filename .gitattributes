@@ -2,3 +2,4 @@
 *.py text eol=lf
 exports/** -text
 models/** binary
+report/** -text

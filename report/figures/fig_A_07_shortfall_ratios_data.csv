@@ -1,0 +1,13 @@
+scenario,description,product,month,check,ratio_before,ratio,caught_below_band_pct
+S1,raw-milk shortage,Cheese Spread 170 g,2025-03-01,against sales,1.032682,0.774481,22.551857
+S1,raw-milk shortage,Cheese Spread 170 g,2025-03-01,against the HW forecast,1.036039,0.776999,22.300071
+S1,raw-milk shortage,Cheese Spread 170 g,2025-03-01,against the best-model forecast,1.080626,0.810438,18.956207
+S2,line breakdown,Real Strawberry Ice Cream 500 ml,2025-01-01,against sales,0.954444,0.839841,16.015873
+S2,line breakdown,Real Strawberry Ice Cream 500 ml,2025-01-01,against the HW forecast,1.001851,0.881556,11.844427
+S2,line breakdown,Real Strawberry Ice Cream 500 ml,2025-01-01,against the best-model forecast,1.001851,0.881556,11.844427
+S2,line breakdown,Real Strawberry Ice Cream 500 ml,2025-02-01,against sales,1.02029,0.897888,10.211151
+S2,line breakdown,Real Strawberry Ice Cream 500 ml,2025-02-01,against the HW forecast,0.971465,0.854921,14.507905
+S2,line breakdown,Real Strawberry Ice Cream 500 ml,2025-02-01,against the best-model forecast,0.971465,0.854921,14.507905
+S3,stockout with lost sales,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-12-01,against sales,0.981751,0.981753,1.824655
+S3,stockout with lost sales,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-12-01,against the HW forecast,1.007005,0.805605,19.439526
+S3,stockout with lost sales,Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,2025-12-01,against the best-model forecast,1.007005,0.805605,19.439526

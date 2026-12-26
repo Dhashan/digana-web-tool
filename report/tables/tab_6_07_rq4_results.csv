@@ -1,0 +1,9 @@
+Model,Rounding,(a) Short history only,"(b) Rounding, long history","(c) Rounding, short history",(d) Short and rounded,(e) Amplification,"P95 absolute error, short and rounded (%)",Against the ±10% band
+seasonal naive,25 lb,1.00 (0/11),1.06 (9/11),1.06 (9/12),1.06 (9/11),0.26,6.9,inside band
+seasonal naive,5% steps,1.00 (0/11),1.00 (5/11),0.99 (5/12),1.00 (5/11),-0.04,7.0,inside band
+SARIMA,25 lb,1.09 (7/11),1.54 (9/11),1.77 (12/12),2.32 (11/11),1.15,4.5,inside band with margin
+SARIMA,5% steps,1.09 (7/11),1.60 (10/11),1.69 (11/12),2.13 (11/11),0.55,4.6,inside band with margin
+HW-selected,25 lb,1.13 (7/11),1.21 (10/11),1.54 (11/12),1.95 (11/11),0.67,3.8,inside band with margin
+HW-selected,5% steps,1.13 (7/11),1.56 (10/11),1.75 (12/12),1.91 (11/11),0.59,4.0,inside band with margin
+Prophet,25 lb,0.97 (4/11),0.98 (3/11),1.00 (6/12),0.92 (4/11),0.02,6.5,inside band
+Prophet,5% steps,0.97 (4/11),1.01 (6/11),1.05 (9/12),1.00 (5/11),0.09,6.3,inside band

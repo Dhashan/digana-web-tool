@@ -1,0 +1,12 @@
+Band,"Over-events caught, sales (of 9)","S1 caught, sales","S2 caught, sales","S3 caught, sales","False alarms, sales","S1 / S2 / S3 caught, HW forecast","False alarms, HW forecast",Qualifies,Chosen
+±5%,9,yes,yes,no,81,yes / yes / yes,101,no,no
+±6%,9,yes,yes,no,28,yes / yes / yes,82,no,no
+±7%,9,yes,yes,no,0,yes / yes / yes,69,yes,no
+±8%,9,yes,yes,no,0,yes / yes / yes,49,yes,no
+±9%,9,yes,yes,no,0,yes / yes / yes,36,yes,no
+±10%,9,yes,yes,no,0,yes / yes / yes,23,yes,yes
+±11%,9,yes,no,no,0,yes / yes / yes,21,no,no
+±12%,9,yes,no,no,0,yes / no / yes,19,no,no
+±13%,9,yes,no,no,0,yes / no / yes,18,no,no
+±14%,7,yes,no,no,0,yes / no / yes,18,no,no
+±15%,4,yes,no,no,0,yes / no / yes,14,no,no

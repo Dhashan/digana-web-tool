@@ -1,0 +1,4 @@
+Comparison,Products compared,Median MASE with,Median MASE without,"Median MASE ratio, h = 1",Products improved,Wilcoxon p,Verdict (rule 13.5),"Median MASE ratio, h = 3"
+Prophet vs Prophet-no-regressor,24,0.603,0.822,0.764,22,< 0.001,helps,0.793
+SARIMA-festival vs SARIMA,1,1.207,1.349,0.895,1,,"descriptive only: 1 identifiable product, fewer than 6",1.019
+Prophet-May-June vs Prophet,24,0.589,0.603,0.93,19,,"descriptive only: sensitivity, no decision (13.6)",0.972

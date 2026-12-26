@@ -1,0 +1,7 @@
+Result,Checks,Which
+PASS,70,
+FAIL,0,
+WARNING,3,6. Waste 2023 Unit Values title matches the values; 6. Waste 2024 Unit Values title matches the values; 6. Waste 2025 Unit Values title matches the values
+NOT CHECKED,0,
+Total,73,
+INFO (not counted),5,Production: total rows dropped; 1. Formula columns read as empty by pandas (recalculated in step 5); 3. Waste Records: identical rows listed; 4b. Unit value changes; 4i. How the production Totals were read

@@ -1,0 +1,7 @@
+Product,seasonal naive,SARIMA,HW-selected,Prophet,Best model (rule 9.4),Tie rule used
+Set Yoghurt Plain 80 g,1.109,1.277,1.142,0.997,Prophet,no
+UHT Milk Full Cream 450 ml,1.087,0.797,0.72,0.816,HW-selected,no
+Sterilised Milk Flavoured 250 ml,0.887,1.349,1.099,1.083,seasonal naive,no
+Processed Cheese 100 g,0.613,0.46,0.368,0.509,HW-selected,no
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,0.937,0.473,0.456,0.593,HW-selected,yes
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,0.538,0.797,0.685,0.922,seasonal naive,no

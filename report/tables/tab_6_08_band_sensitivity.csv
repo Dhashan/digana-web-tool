@@ -1,0 +1,13 @@
+Check,Scope,Band,Events caught,False alarms,Per 100 other product-months,False alarms without Sterilised Milk
+"sales, 2023–2025","9 events, 864 product-months",±5%,9 of 9,81,9.5,76
+"sales, 2023–2025","9 events, 864 product-months",±10%,9 of 9,0,0.0,0
+"sales, 2023–2025","9 events, 864 product-months",±15%,4 of 9,0,0.0,0
+"sales, 2025","4 events, 288 product-months",±5%,4 of 4,31,10.9,29
+"sales, 2025","4 events, 288 product-months",±10%,4 of 4,0,0.0,0
+"sales, 2025","4 events, 288 product-months",±15%,2 of 4,0,0.0,0
+"forecast HW, 2025","4 events, 288 product-months",±5%,0 of 4,101,35.6,90
+"forecast HW, 2025","4 events, 288 product-months",±10%,0 of 4,23,8.1,12
+"forecast HW, 2025","4 events, 288 product-months",±15%,0 of 4,14,4.9,4
+"forecast best, 2025","4 events, 288 product-months",±5%,0 of 4,102,35.9,94
+"forecast best, 2025","4 events, 288 product-months",±10%,0 of 4,23,8.1,17
+"forecast best, 2025","4 events, 288 product-months",±15%,0 of 4,8,2.8,3

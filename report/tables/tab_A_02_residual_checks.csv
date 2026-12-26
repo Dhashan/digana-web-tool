@@ -1,0 +1,34 @@
+Product,Model,Best model,Default model,Fit,Residuals,Ljung-Box lag,Parameters removed,Ljung-Box statistic,Ljung-Box p,Holm p (best models),Holm p (HW on all),Mean-zero p,Largest |ACF|,At lag,Verdict,Simulated false rejection (%)
+Set Yoghurt Plain 80 g,Prophet,yes,no,with festival regressor,36,7,0,4.133,0.764,1.0,,0.999,0.238,8,no evidence of remaining structure,15.0
+Set Yoghurt Plain 80 g,HW-selected,no,yes,"HW-additive, undamped",36,7,3,4.927,0.295,,1.0,1.0,0.267,12,no evidence of remaining structure,47.5
+UHT Milk Full Cream 450 ml,HW-selected,yes,yes,"HW-additive, undamped",36,7,3,7.886,0.096,1.0,1.0,0.999,0.44,12,no evidence of remaining structure,32.5
+Sterilised Milk Flavoured 250 ml,seasonal naive,yes,no,m = 12,24,4,0,1.609,0.807,1.0,,0.312,0.179,12,no evidence of remaining structure,5.0
+Sterilised Milk Flavoured 250 ml,HW-selected,no,yes,"HW-additive, undamped",36,7,3,6.333,0.176,,1.0,1.0,0.276,12,no evidence of remaining structure,50.0
+Processed Cheese 100 g,HW-selected,yes,yes,"HW-multiplicative, undamped",36,7,3,7.0,0.136,1.0,1.0,0.921,0.284,5,no evidence of remaining structure,22.5
+Ice Cup (Vanilla/Strawberry/Chocolate) 80 ml,HW-selected,yes,yes,"HW-additive, undamped",36,7,3,12.383,0.015,0.25,0.28,1.0,0.405,12,remaining autocorrelation,37.5
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,seasonal naive,yes,no,m = 12,24,4,0,8.558,0.073,0.878,,0.0,0.379,1,no evidence of remaining structure,5.0
+Mixed Berry with White Chocolate Chips Ice Cream 500 ml,HW-selected,no,yes,"HW-multiplicative, undamped",36,7,3,7.12,0.13,,1.0,0.278,0.367,1,no evidence of remaining structure,35.0
+Cheese Spread 170 g,Prophet,yes,no,with festival regressor,36,7,0,5.839,0.559,1.0,,0.996,0.248,5,no evidence of remaining structure,15.0
+Cheese Spread 170 g,HW-selected,no,yes,"HW-multiplicative, undamped",36,7,3,4.682,0.321,,1.0,0.999,0.301,12,no evidence of remaining structure,40.0
+Coffee & Cookies with Dark Chocolate Ice Cream 500 ml,HW-selected,yes,yes,"HW-additive, undamped",36,7,3,5.892,0.207,1.0,1.0,1.0,0.289,4,no evidence of remaining structure,40.0
+Coffee Ice Cream 1 L,HW-selected,yes,yes,"HW-additive, damped",36,7,4,7.594,0.055,0.763,0.763,0.999,0.485,12,no evidence of remaining structure,55.0
+Fruit & Nut Ice Cream 2 L,HW-selected,yes,yes,"HW-multiplicative, undamped",36,7,3,19.181,0.001,0.015,0.015,0.334,0.53,4,remaining autocorrelation,45.0
+Passion Fruit Ice Cream 500 ml,HW-selected,yes,yes,"HW-multiplicative, undamped",36,7,3,6.106,0.191,1.0,1.0,1.0,0.501,12,no evidence of remaining structure,52.5
+Plastic Container (Chocolate) 1 L,HW-selected,yes,yes,"HW-multiplicative, undamped",36,7,3,5.072,0.28,1.0,1.0,1.0,0.337,8,no evidence of remaining structure,32.5
+Plastic Container (Chocolate) 4 L,seasonal naive,yes,no,m = 12,24,4,0,4.845,0.304,1.0,,0.0,0.285,3,no evidence of remaining structure,5.0
+Plastic Container (Chocolate) 4 L,HW-selected,no,yes,"HW-multiplicative, undamped",36,7,3,9.723,0.045,,0.68,1.0,0.33,3,remaining autocorrelation,42.5
+Plastic Container (Vanilla/Strawberry) 1 L,seasonal naive,yes,no,m = 12,24,4,0,16.98,0.002,0.039,,0.0,0.478,2,remaining autocorrelation,5.0
+Plastic Container (Vanilla/Strawberry) 1 L,HW-selected,no,yes,"HW-multiplicative, undamped",36,7,3,10.141,0.038,,0.61,1.0,0.375,10,remaining autocorrelation,47.5
+Plastic Container (Vanilla/Strawberry) 4 L,HW-selected,yes,yes,"HW-additive, undamped",36,7,3,7.921,0.095,1.0,1.0,1.0,0.384,10,no evidence of remaining structure,37.5
+Plastic Container (Vanilla/Strawberry/Chocolate) 500 ml,HW-selected,yes,yes,"HW-multiplicative, undamped",36,7,3,21.172,0.0,0.006,0.006,1.0,0.388,5,remaining autocorrelation,32.5
+Processed Cheese 1 kg,HW-selected,yes,yes,"HW-additive, undamped",36,7,3,24.393,0.0,0.002,0.002,1.0,0.482,2,remaining autocorrelation,32.5
+Processed Cheese 200 g,HW-selected,yes,yes,"HW-multiplicative, undamped",36,7,3,9.277,0.055,0.763,0.763,1.0,0.272,5,no evidence of remaining structure,37.5
+Processed Cheese 50 g,HW-selected,yes,yes,"HW-additive, undamped",36,7,3,10.496,0.033,0.493,0.558,1.0,0.412,4,remaining autocorrelation,45.0
+Real Strawberry Ice Cream 500 ml,HW-selected,yes,yes,"HW-multiplicative, undamped",36,7,3,11.904,0.018,0.289,0.325,1.0,0.421,2,remaining autocorrelation,37.5
+Real Wood Apple Ice Cream 500 ml,HW-selected,yes,yes,"HW-multiplicative, undamped",36,7,3,12.966,0.011,0.206,0.229,1.0,0.483,12,remaining autocorrelation,45.0
+Set Yoghurt Flavoured 80 g,Prophet,yes,no,with festival regressor,36,7,0,6.343,0.5,1.0,,1.0,0.288,4,no evidence of remaining structure,15.0
+Set Yoghurt Flavoured 80 g,HW-selected,no,yes,"HW-additive, undamped",36,7,3,4.845,0.304,,1.0,1.0,0.412,12,no evidence of remaining structure,45.0
+UHT Milk Chocolate 180 ml,Prophet,yes,no,with festival regressor,36,7,0,19.495,0.007,0.129,,0.986,0.514,1,remaining autocorrelation,15.0
+UHT Milk Chocolate 180 ml,HW-selected,no,yes,"HW-multiplicative, undamped",36,7,3,40.046,0.0,,0.0,1.0,0.611,4,remaining autocorrelation,47.5
+UHT Milk Vanilla 180 ml,seasonal naive,yes,no,m = 12,24,4,0,21.538,0.0,0.006,,0.0,0.52,2,remaining autocorrelation,5.0
+UHT Milk Vanilla 180 ml,HW-selected,no,yes,"HW-multiplicative, undamped",36,7,3,8.932,0.063,,0.763,0.93,0.372,12,no evidence of remaining structure,30.0

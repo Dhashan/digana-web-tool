@@ -1,0 +1,9 @@
+horizon,model,average_rank,cd,n_products,groups,different_from
+1,HW-selected,1.666667,0.957422,24,HW-selected + Prophet,SARIMA; seasonal naive
+1,Prophet,2.416667,0.957422,24,HW-selected + Prophet; Prophet + SARIMA + seasonal naive,
+1,SARIMA,2.708333,0.957422,24,Prophet + SARIMA + seasonal naive,HW-selected
+1,seasonal naive,3.208333,0.957422,24,Prophet + SARIMA + seasonal naive,HW-selected
+3,HW-selected,1.791667,0.957422,24,HW-selected + Prophet,SARIMA; seasonal naive
+3,Prophet,2.208333,0.957422,24,HW-selected + Prophet; Prophet + SARIMA,seasonal naive
+3,SARIMA,2.833333,0.957422,24,Prophet + SARIMA; SARIMA + seasonal naive,HW-selected
+3,seasonal naive,3.166667,0.957422,24,SARIMA + seasonal naive,HW-selected; Prophet

@@ -1,0 +1,5 @@
+Model,Median MASE,MASE range,Median MAPE (%),Average rank,Products won (of 24),Beats seasonal naive (of 24)
+seasonal naive,0.904,0.396–1.193,6.89,3.21,5,–
+SARIMA,0.711,0.460–1.349,5.23,2.71,0,17
+HW-selected,0.592,0.363–1.142,4.63,1.67,15,18
+Prophet,0.603,0.509–1.083,5.33,2.42,4,18
