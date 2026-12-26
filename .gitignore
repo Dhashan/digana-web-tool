@@ -33,3 +33,6 @@ models/*
 
 # Model-run checkpoints (rebuilt by the notebooks)
 results/cache/
+
+# Local backup archives (copied to Google Drive, not committed)
+backups/
